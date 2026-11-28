@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI 人生解答所｜人生很難，還好可以問 AI</title>
+<style>
+:root{--cream:#fffaf0;--yellow:#ffd84d;--ink:#202020;--muted:#666;--card:#fff;--line:#eee4cf}
+*{box-sizing:border-box}body{margin:0;background:var(--cream);color:var(--ink);font-family:system-ui,-apple-system,"Noto Sans TC",sans-serif}
+header{padding:18px 6%;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line)}
+.logo{font-weight:900;font-size:20px}.logo span{background:var(--yellow);padding:5px 9px;border-radius:9px}
+nav a{color:var(--ink);text-decoration:none;margin-left:18px;font-size:14px}
+.hero{max-width:1050px;margin:62px auto 35px;padding:0 22px;text-align:center}
+.tag{display:inline-block;background:#fff0b8;border-radius:30px;padding:7px 14px;font-size:13px;font-weight:700}
+h1{font-size:clamp(36px,7vw,62px);line-height:1.15;margin:20px 0 14px;letter-spacing:-1.5px}
+.hero p{color:var(--muted);line-height:1.9;font-size:17px;margin:0 auto 25px}
+.btn{display:inline-block;background:var(--yellow);color:var(--ink);border:0;border-radius:13px;padding:14px 24px;font-weight:900;font-size:16px;cursor:pointer;box-shadow:0 4px 0 #d7ad24}
+.wrap{max-width:1050px;margin:0 auto;padding:20px 22px 70px}
+.section-title{display:flex;justify-content:space-between;align-items:end;margin:28px 0 18px}
+.section-title h2{font-size:25px;margin:0}.section-title small{color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;text-align:left;cursor:pointer;transition:.18s;min-height:160px}
+.card:hover,.card.active{transform:translateY(-3px);border-color:#e2b91e;box-shadow:0 8px 22px #4d3a1010}
+.emoji{font-size:28px}.card h3{margin:12px 0 7px;font-size:18px}.card p{margin:0;color:var(--muted);font-size:14px;line-height:1.6}
+.panel{margin-top:24px;background:#fff;border:1px solid var(--line);border-radius:20px;padding:24px;display:none}
+.panel.show{display:block}.panel h2{margin:0 0 8px}.hint{color:var(--muted);font-size:14px;line-height:1.7}
+label{display:block;font-weight:700;margin:18px 0 8px}
+textarea,select,input{width:100%;padding:13px;border:1px solid #ddd3c0;border-radius:12px;background:#fff;font:inherit}
+textarea{min-height:130px;resize:vertical}
+.actions{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:17px}
+.secondary{background:#fff;border:1px solid #d8cbaF;box-shadow:none}
+.output{display:none;background:#fff8dc;border:1px dashed #d9b52e;padding:18px;border-radius:14px;margin-top:18px;line-height:1.8;white-space:pre-wrap}
+footer{text-align:center;padding:25px;color:#777;font-size:13px;border-top:1px solid var(--line)}
+@media(max-width:720px){nav{display:none}.grid{grid-template-columns:1fr 1fr}.hero{margin-top:42px}.section-title{display:block}.section-title small{display:block;margin-top:7px}}
+@media(max-width:460px){.grid{grid-template-columns:1fr}.card{min-height:auto}}
+</style>
+</head>
+<body>
+<header><div class="logo">🟡 AI <span>人生解答所</span></div><nav><a href="#tools">找解答</a><a href="#about">怎麼使用</a></nav></header>
+<section class="hero">
+<div class="tag">LIFE SOS｜人生問題急救站</div>
+<h1>人生很難，<br>還好可以問 AI。</h1>
+<p>不知道怎麼回？不知道怎麼拒絕？不知道怎麼選？<br>別在腦袋裡開 18 場會議，先把問題交出來整理一下。</p>
+<a class="btn" href="#tools">🔍 我要解決問題</a>
+</section>
+<main class="wrap" id="tools">
+<div class="section-title"><h2>今天遇到什麼人生難題？</h2><small>選一個最接近的情境，開始整理</small></div>
+<div class="grid" id="cards">
+<button class="card" data-type="reply"><div class="emoji">💬</div><h3>不知道怎麼回</h3><p>訊息打了又刪？幫你想出自然又得體的回覆。</p></button>
+<button class="card" data-type="refuse"><div class="emoji">🙅</div><h3>不知道怎麼拒絕</h3><p>不想答應，又不想把關係弄僵。</p></button>
+<button class="card" data-type="work"><div class="emoji">💼</div><h3>職場生存指南</h3><p>主管、同事、工作量，先釐清再出招。</p></button>
+<button class="card" data-type="love"><div class="emoji">❤️</div><h3>感情問題整理</h3><p>整理情緒與不同可能，不急著替你下結論。</p></button>
+<button class="card" data-type="choice"><div class="emoji">🧠</div><h3>選擇困難症</h3><p>A 跟 B 怎麼選？把利弊、風險攤開來看。</p></button>
+<button class="card" data-type="write"><div class="emoji">✍️</div><h3>幫我寫點東西</h3><p>把腦中的意思，變成可以直接使用的文字。</p></button>
+</div>
+<section class="panel" id="panel">
+<h2 id="formTitle">描述你的狀況</h2>
+<p class="hint" id="formHint">不用寫得很完整，像跟朋友說話一樣就可以。</p>
+<label for="details">你的情況是什麼？</label>
+<textarea id="details" placeholder="例如：朋友問我週末要不要幫忙搬家，但我那天想休息，不知道怎麼拒絕……"></textarea>
+<label for="tone">希望 AI 用什麼風格協助？</label>
+<select id="tone"><option>自然、友善</option><option>幽默一點</option><option>冷靜、直接</option><option>高情商、有分寸</option><option>溫柔但有界線</option></select>
+<div class="actions"><button class="btn" id="make">✨ 幫我整理 AI 指令</button><button class="btn secondary" id="clear">清除內容</button></div>
+<div class="output" id="output"></div>
+<div class="actions" id="copyArea" style="display:none"><button class="btn" id="copy">📋 複製指令</button><span class="hint">複製後貼到 ChatGPT，就能開始對話。</span></div>
+</section>
+<section id="about" style="margin-top:45px"><div class="section-title"><h2>怎麼使用？</h2></div><p class="hint">① 選擇困擾　② 描述情況　③ 複製 AI 指令　④ 貼到 ChatGPT 取得建議。<br>目前是網站原型：會幫你整理專屬指令，尚未直接在網站內呼叫 AI。請勿輸入密碼、身分證字號或其他敏感個資。</p></section>
+</main>
+<footer>AI 人生解答所｜人生已經夠難了，AI 不要再講官話。</footer>
+<script>
+const configs={
+reply:["訊息回覆救援","請貼上對方傳來的訊息，並說明你們的關係與你想表達的意思。"],
+refuse:["拒絕話術急救","請說明對方是誰、對方提出什麼要求，以及你希望拒絕到什麼程度。"],
+work:["職場問題拆解","請描述職場事件、涉及的人、你已經嘗試過的方法，以及你最擔心的結果。"],
+love:["感情問題整理","請描述發生的事情、你的感受，以及你希望改善的地方。請不要只憑單一事件武斷判斷任何人。"],
+choice:["選擇分析助手","請列出選項 A、選項 B、你的考量、限制條件，以及最在意的三件事。"],
+write:["文字代筆救援","請說明要寫給誰、使用場合、想傳達的重點，以及希望的長度。"]
+};
+let selected="";
+document.querySelectorAll(".card").forEach(card=>card.addEventListener("click",()=>{
+ selected=card.dataset.type;document.querySelectorAll(".card").forEach(c=>c.classList.remove("active"));card.classList.add("active");
+ document.getElementById("formTitle").textContent=configs[selected][0];document.getElementById("formHint").textContent=configs[selected][1];
+ document.getElementById("panel").classList.add("show");document.getElementById("output").style.display="none";document.getElementById("copyArea").style.display="none";
+ document.getElementById("panel").scrollIntoView({behavior:"smooth",block:"start"});
+}));
+document.getElementById("make").addEventListener("click",()=>{
+ const details=document.getElementById("details").value.trim();if(!selected){alert("請先選擇一個情境！");return}if(!details){alert("先描述一下你的情況喔！");return}
+ const tone=document.getElementById("tone").value;
+ const prompt=`你是一位幽默但理性、善於溝通與分析的生活問題教練。請用繁體中文回答，避免說教、空泛安慰或武斷下結論。\n\n【問題類型】${configs[selected][0]}\n【我的情況】${details}\n【希望的風格】${tone}\n\n請先理解我的處境，再提供具體、可執行的建議。如果涉及溝通，請提供 3 種可直接使用的說法；如果資訊不足，先指出需要確認的關鍵問題。請把事實、推測與建議分開。`;
+ window.currentPrompt=prompt;document.getElementById("output").textContent="已幫你整理好專屬 AI 指令：\n\n"+prompt;document.getElementById("output").style.display="block";document.getElementById("copyArea").style.display="flex";
+});
+document.getElementById("copy").addEventListener("click",async()=>{try{await navigator.clipboard.writeText(window.currentPrompt);document.getElementById("copy").textContent="✅ 已複製！"}catch(e){alert("目前瀏覽器無法直接複製，請長按下方文字手動複製。")}});
+document.getElementById("clear").addEventListener("click",()=>{document.getElementById("details").value="";document.getElementById("output").style.display="none";document.getElementById("copyArea").style.display="none";});
+</script>
+</body></html>
