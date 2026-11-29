@@ -48,7 +48,7 @@
       "inLanguage": "zh-Hant-TW",
       "isAccessibleForFree": true,
       "offers": {"@type": "Offer", "price": "0", "priceCurrency": "TWD"},
-      "featureList": ["高情商回覆救援", "拒絕困難症急救站", "職場生存軍師", "感情清醒指南", "人生決策分析器", "文字代筆救援"],
+      "featureList": ["高情商回覆救援", "拒絕困難症急救站", "職場生存指南", "感情清醒指南", "人生決策分析器", "文字代筆救援"],
       "isPartOf": {"@id": "https://ai-life-sos.vercel.app/#website"}
     },
     {
@@ -57,7 +57,7 @@
       "inLanguage": "zh-Hant-TW",
       "mainEntity": [
         {"@type": "Question", "name": "要收費嗎？要不要註冊？", "acceptedAnswer": {"@type": "Answer", "text": "目前所有功能都免費，本站免註冊，打開網站就能用。"}},
-        {"@type": "Question", "name": "不知道怎麼拒絕別人、婉拒邀約，可以用哪個功能？", "acceptedAnswer": {"@type": "Answer", "text": "可以用「拒絕困難症急救站」：點選對方是誰、你擔心什麼，就會產生一段拒絕話術的 AI 指令，幫你把聚餐邀約、借錢、加班等請求拒絕得清楚又不傷感情。如果是要回覆一則訊息，也可以用「高情商回覆救援」；職場溝通的難題，則適合用「職場生存軍師」。"}},
+        {"@type": "Question", "name": "不知道怎麼拒絕別人、婉拒邀約，可以用哪個功能？", "acceptedAnswer": {"@type": "Answer", "text": "可以用「拒絕困難症急救站」：點選對方是誰、你擔心什麼，就會產生一段拒絕話術的 AI 指令，幫你把聚餐邀約、借錢、加班等請求拒絕得清楚又不傷感情。如果是要回覆一則訊息，也可以用「高情商回覆救援」；職場溝通的難題，則適合用「職場生存指南」。"}},
         {"@type": "Question", "name": "網站會直接給我 AI 的回答嗎？", "acceptedAnswer": {"@type": "Answer", "text": "目前還不會。現在的 AI 人生解答所是「AI 指令產生工具」：幫你把問題整理成一段結構清楚的指令，你複製後貼到 ChatGPT 等 AI 工具，就能得到更精準的回答。未來我們會評估直接在網站內提供 AI 回覆。"}},
         {"@type": "Question", "name": "我輸入的內容會被存起來嗎？", "acceptedAnswer": {"@type": "Answer", "text": "不會。你填的內容只在你自己的瀏覽器裡組成指令，不會傳到我們的伺服器，也沒有資料庫或分析追蹤工具；重新整理頁面後就會清空。不過，貼到 ChatGPT 之後，內容會依照該平台的隱私政策處理，所以請不要輸入身分證字號、密碼、地址、病歷等敏感資料。"}},
         {"@type": "Question", "name": "一定要用 ChatGPT 嗎？", "acceptedAnswer": {"@type": "Answer", "text": "不一定。產生的指令也可以貼到 Claude、Gemini、Copilot 等其他 AI 聊天工具使用，效果差不多。"}},
@@ -202,6 +202,7 @@ section[id],#workspace,#output{scroll-margin-top:84px}
 .tool-card-btn{background:none;border:0;padding:0;margin:0;font:inherit;color:inherit;text-align:left;cursor:pointer}
 .tool-card-btn::after{content:"";position:absolute;inset:0;border-radius:inherit;z-index:1}
 .tool-card-btn:focus-visible{outline:none}
+a.tool-card-btn{text-decoration:none}
 .tool-card:focus-within{outline:3px solid var(--ink);outline-offset:3px}
 .notice{display:flex;gap:12px;align-items:flex-start;background:var(--soft-yellow);border:var(--bd);border-radius:14px;padding:14px 16px;margin-top:28px;font-size:15px}
 .notice svg{flex:none;margin-top:2px}
@@ -563,7 +564,7 @@ section[id],#workspace,#output{scroll-margin-top:84px}
       </div>
 
       <div id="toolGrid">
-        <div class="tool-grid" id="cards"><!-- V2.4.2：先放好靜態卡片讓搜尋引擎讀得到，載入後程式會重新產生同樣內容 --><article class="tool-card" data-type="reply"><span class="tool-go"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" stroke="#202020" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"></path></svg></span><span class="tool-icon" style="--c:#FFD84D"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M5 7h22v14H14l-6 5v-5H5z" fill="#fff" stroke="#202020" stroke-width="2.8" stroke-linejoin="round"></path><circle cx="11" cy="14" r="1.8" fill="#202020"></circle><circle cx="16" cy="14" r="1.8" fill="#202020"></circle><circle cx="21" cy="14" r="1.8" fill="#202020"></circle></svg></span><h3><button type="button" class="tool-card-btn">高情商回覆救援</button></h3><p>訊息打了又刪？別讓一則訊息消耗你半天的腦容量。</p><span class="tool-tags"><span>已讀壓力</span><span>群組訊息</span><span>客戶回覆</span></span></article><article class="tool-card" data-type="refuse"><span class="tool-go"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" stroke="#202020" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"></path></svg></span><span class="tool-icon" style="--c:#FFAD9F"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M10 15V8a2 2 0 0 1 4 0v6V6a2 2 0 0 1 4 0v8V8a2 2 0 0 1 4 0v10c0 5-3 8-8 8-3 0-5-1.5-6.5-4L5 17a2 2 0 0 1 3.4-2z" fill="#fff" stroke="#202020" stroke-width="2.6" stroke-linejoin="round"></path></svg></span><h3><button type="button" class="tool-card-btn">拒絕困難症急救站</button></h3><p>不想答應，不代表你是壞人。</p><span class="tool-tags"><span>借錢</span><span>加班</span><span>推銷</span></span></article><article class="tool-card" data-type="work"><span class="tool-go"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" stroke="#202020" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"></path></svg></span><span class="tool-icon" style="--c:#C5DFB5"><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="4" y="10" width="24" height="17" rx="3" fill="#fff" stroke="#202020" stroke-width="2.8"></rect><path d="M12 10V7a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v3M4 17h24" stroke="#202020" stroke-width="2.8" fill="none"></path></svg></span><h3><button type="button" class="tool-card-btn">職場生存軍師</button></h3><p>上班已經夠累了，別再讓職場鳥事消耗你。</p><span class="tool-tags"><span>主管交辦</span><span>談加薪</span><span>考慮離職</span></span></article><article class="tool-card" data-type="love"><span class="tool-go"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" stroke="#202020" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"></path></svg></span><span class="tool-icon" style="--c:#FFAD9F"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 27S4 20 4 12a6 6 0 0 1 12-2 6 6 0 0 1 12 2c0 8-12 15-12 15z" fill="#fff" stroke="#202020" stroke-width="2.8" stroke-linejoin="round"></path><path d="M16 10l-2 6h4l-2 5" stroke="#202020" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"></path></svg></span><h3><button type="button" class="tool-card-btn">感情清醒指南</button></h3><p>先別急著腦補，讓我們把事情想清楚。</p><span class="tool-tags"><span>已讀不回</span><span>曖昧</span><span>冷戰</span></span></article><article class="tool-card" data-type="choice"><span class="tool-go"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" stroke="#202020" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"></path></svg></span><span class="tool-icon" style="--c:#FFD84D"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 28V17M16 17L8 8M16 17l8-9" stroke="#202020" stroke-width="2.8" fill="none" stroke-linecap="round"></path><circle cx="7" cy="7" r="4" fill="#fff" stroke="#202020" stroke-width="2.6"></circle><circle cx="25" cy="7" r="4" fill="#fff" stroke="#202020" stroke-width="2.6"></circle></svg></span><h3><button type="button" class="tool-card-btn">人生決策分析器</button></h3><p>A 跟 B 想了 47 遍？這次有條理地想。</p><span class="tool-tags"><span>換工作</span><span>搬家</span><span>要不要買</span></span></article><article class="tool-card" data-type="write"><span class="tool-go"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" stroke="#202020" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"></path></svg></span><span class="tool-icon" style="--c:#C5DFB5"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M6 26l2-7L21 6l5 5-13 13z" fill="#fff" stroke="#202020" stroke-width="2.8" stroke-linejoin="round"></path><path d="M18 9l5 5M6 26h20" stroke="#202020" stroke-width="2.6" stroke-linecap="round"></path></svg></span><h3><button type="button" class="tool-card-btn">文字代筆救援</button></h3><p>腦袋有想法，文字卻卡住？交給我。</p><span class="tool-tags"><span>LINE 訊息</span><span>Email</span><span>社群貼文</span></span></article></div>
+        <div class="tool-grid" id="cards"><!-- V2.4.2：先放好靜態卡片讓搜尋引擎讀得到，載入後程式會重新產生同樣內容 --><article class="tool-card" id="tool-reply" data-type="reply"><span class="tool-go"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" stroke="#202020" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"></path></svg></span><span class="tool-icon" style="--c:#FFD84D"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M5 7h22v14H14l-6 5v-5H5z" fill="#fff" stroke="#202020" stroke-width="2.8" stroke-linejoin="round"></path><circle cx="11" cy="14" r="1.8" fill="#202020"></circle><circle cx="16" cy="14" r="1.8" fill="#202020"></circle><circle cx="21" cy="14" r="1.8" fill="#202020"></circle></svg></span><h3><button type="button" class="tool-card-btn">高情商回覆救援</button></h3><p>訊息打了又刪？別讓一則訊息消耗你半天的腦容量。</p><span class="tool-tags"><span>已讀壓力</span><span>群組訊息</span><span>客戶回覆</span></span></article><article class="tool-card" id="tool-refuse" data-type="refuse"><span class="tool-go"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" stroke="#202020" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"></path></svg></span><span class="tool-icon" style="--c:#FFAD9F"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M10 15V8a2 2 0 0 1 4 0v6V6a2 2 0 0 1 4 0v8V8a2 2 0 0 1 4 0v10c0 5-3 8-8 8-3 0-5-1.5-6.5-4L5 17a2 2 0 0 1 3.4-2z" fill="#fff" stroke="#202020" stroke-width="2.6" stroke-linejoin="round"></path></svg></span><h3><button type="button" class="tool-card-btn">拒絕困難症急救站</button></h3><p>不想答應，不代表你是壞人。</p><span class="tool-tags"><span>借錢</span><span>加班</span><span>推銷</span></span></article><article class="tool-card" id="tool-work" data-type="work"><span class="tool-go"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" stroke="#202020" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"></path></svg></span><span class="tool-icon" style="--c:#C5DFB5"><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="4" y="10" width="24" height="17" rx="3" fill="#fff" stroke="#202020" stroke-width="2.8"></rect><path d="M12 10V7a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v3M4 17h24" stroke="#202020" stroke-width="2.8" fill="none"></path></svg></span><h3><a class="tool-card-btn" href="/workplace/">職場生存指南</a></h3><p>上班已經夠累了，別再讓職場鳥事消耗你。</p><span class="tool-tags"><span>主管交辦</span><span>談加薪</span><span>考慮離職</span></span></article><article class="tool-card" id="tool-love" data-type="love"><span class="tool-go"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" stroke="#202020" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"></path></svg></span><span class="tool-icon" style="--c:#FFAD9F"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 27S4 20 4 12a6 6 0 0 1 12-2 6 6 0 0 1 12 2c0 8-12 15-12 15z" fill="#fff" stroke="#202020" stroke-width="2.8" stroke-linejoin="round"></path><path d="M16 10l-2 6h4l-2 5" stroke="#202020" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"></path></svg></span><h3><button type="button" class="tool-card-btn">感情清醒指南</button></h3><p>先別急著腦補，讓我們把事情想清楚。</p><span class="tool-tags"><span>已讀不回</span><span>曖昧</span><span>冷戰</span></span></article><article class="tool-card" id="tool-choice" data-type="choice"><span class="tool-go"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" stroke="#202020" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"></path></svg></span><span class="tool-icon" style="--c:#FFD84D"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 28V17M16 17L8 8M16 17l8-9" stroke="#202020" stroke-width="2.8" fill="none" stroke-linecap="round"></path><circle cx="7" cy="7" r="4" fill="#fff" stroke="#202020" stroke-width="2.6"></circle><circle cx="25" cy="7" r="4" fill="#fff" stroke="#202020" stroke-width="2.6"></circle></svg></span><h3><button type="button" class="tool-card-btn">人生決策分析器</button></h3><p>A 跟 B 想了 47 遍？這次有條理地想。</p><span class="tool-tags"><span>換工作</span><span>搬家</span><span>要不要買</span></span></article><article class="tool-card" id="tool-write" data-type="write"><span class="tool-go"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" stroke="#202020" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"></path></svg></span><span class="tool-icon" style="--c:#C5DFB5"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M6 26l2-7L21 6l5 5-13 13z" fill="#fff" stroke="#202020" stroke-width="2.8" stroke-linejoin="round"></path><path d="M18 9l5 5M6 26h20" stroke="#202020" stroke-width="2.6" stroke-linecap="round"></path></svg></span><h3><button type="button" class="tool-card-btn">文字代筆救援</button></h3><p>腦袋有想法，文字卻卡住？交給我。</p><span class="tool-tags"><span>LINE 訊息</span><span>Email</span><span>社群貼文</span></span></article></div>
         <div class="notice">
           <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="#FFD84D" stroke="#202020" stroke-width="2.5"/><path d="M12 7v6M12 16.5v.5" stroke="#202020" stroke-width="2.8" stroke-linecap="round"/></svg>
           <p><b>先說清楚：</b>這裡是「AI 指令產生工具」，網站本身還沒有直接串接 AI。我們會幫你把問題整理成一段好用的指令，你再複製貼到 ChatGPT（或其他 AI 工具）取得回答。</p>
@@ -726,7 +727,7 @@ section[id],#workspace,#output{scroll-margin-top:84px}
         </details>
         <details>
           <summary>不知道怎麼拒絕別人、婉拒邀約，可以用哪個功能？</summary>
-          <p>可以用「拒絕困難症急救站」：點選對方是誰、你擔心什麼，就會產生一段拒絕話術的 AI 指令，幫你把聚餐邀約、借錢、加班等請求拒絕得清楚又不傷感情。如果是要回覆一則訊息，也可以用「高情商回覆救援」；職場溝通的難題，則適合用「職場生存軍師」。</p>
+          <p>可以用「拒絕困難症急救站」：點選對方是誰、你擔心什麼，就會產生一段拒絕話術的 AI 指令，幫你把聚餐邀約、借錢、加班等請求拒絕得清楚又不傷感情。如果是要回覆一則訊息，也可以用「高情商回覆救援」；職場溝通的難題，則適合用「<a href="/workplace/">職場生存指南</a>」。</p>
         </details>
         <details>
           <summary>網站會直接給我 AI 的回答嗎？</summary>
@@ -822,7 +823,7 @@ section[id],#workspace,#output{scroll-margin-top:84px}
       </div>
       <div>
         <h2>六大功能</h2>
-        <ul class="footer-links" id="footerTools"><li><button type="button" data-open="reply">高情商回覆救援</button></li><li><button type="button" data-open="refuse">拒絕困難症急救站</button></li><li><button type="button" data-open="work">職場生存軍師</button></li><li><button type="button" data-open="love">感情清醒指南</button></li><li><button type="button" data-open="choice">人生決策分析器</button></li><li><button type="button" data-open="write">文字代筆救援</button></li></ul>
+        <ul class="footer-links" id="footerTools"><li><button type="button" data-open="reply">高情商回覆救援</button></li><li><button type="button" data-open="refuse">拒絕困難症急救站</button></li><li><a href="/workplace/">職場生存指南</a></li><li><button type="button" data-open="love">感情清醒指南</button></li><li><button type="button" data-open="choice">人生決策分析器</button></li><li><button type="button" data-open="write">文字代筆救援</button></li></ul>
       </div>
       <div>
         <h2>網站導覽</h2>
@@ -840,7 +841,7 @@ section[id],#workspace,#output{scroll-margin-top:84px}
     </div>
     <div class="copyright">
       <span>© 2026 AI 人生解答所 Life SOS</span>
-      <span>Version 2.4.2</span>
+      <span>Version 2.4.3 A</span>
     </div>
   </div>
 </footer>
@@ -877,7 +878,7 @@ section[id],#workspace,#output{scroll-margin-top:84px}
       intro:"不想答應，不代表你是壞人。點選對方是誰、擔心什麼，幫你把拒絕說得清楚又不傷感情。"
     },
     work:{
-      name:"職場生存軍師", card:"職場生存軍師", color:"#C5DFB5",
+      name:"職場生存指南", card:"職場生存指南", color:"#C5DFB5", href:"/workplace/",
       desc:"上班已經夠累了，別再讓職場鳥事消耗你。",
       tags:["主管交辦","談加薪","考慮離職"],
       intro:"上班已經夠累了，別再讓職場鳥事消耗你。先看清局勢，再決定怎麼出招。"
@@ -986,50 +987,7 @@ section[id],#workspace,#output{scroll-margin-top:84px}
       }
     },
 
-    /* ===== 03 職場生存軍師 ===== */
-    work:{
-      gets:"局勢分析、風險、三種應對策略、軍師首選、職場話術和下一步",
-      steps:[
-        {id:"type",type:"single",title:"遇到哪一種問題？",req:true,options:["主管臨時交辦","同事推卸責任","工作量過多","被主管責備","談加薪","考慮離職","請假","其他"],other:true,otherPh:"簡單說一下是什麼問題（選填）"},
-        {id:"who",type:"multi",title:"涉及哪些人？",req:true,options:["直屬主管","老闆或高層","同事","下屬","跨部門","客戶","人資"]},
-        {id:"story",type:"text",title:"事情經過",req:true,examples:true,maxlen:1500,count:true,hint:"盡量寫事實：誰、做了什麼、多久一次。點一個常見情境帶入範例：",ph:"例如：主管每天下班前才丟新工作，要求隔天早上交。"},
-        {id:"mind",type:"text",title:"你自己的想法與顧慮",req:false,maxlen:800,hint:"寫下你真正卡住的地方，AI 會依這些幫你拿捏。",adds:["怕被貼上不配合的標籤","擔心影響考績","不想把關係搞僵","我可能也有疏失","已經忍很久了","還需要這份收入"],ph:"例如：我其實願意幫忙，但每次都臨時丟，我的私人時間都沒了。"},
-        {id:"goal",type:"multi",title:"希望達成什麼結果？",req:true,options:["把事情說清楚","減輕工作量","保住評價與關係","爭取合理待遇","保護自己、留下紀錄","好好離開"]},
-        {id:"risk",type:"single",title:"可以接受多大的風險？",req:true,def:"適中，有理有據就好",options:["保守，不想得罪人","適中，有理有據就好","積極，願意承擔風險"],
-          desc:{"保守，不想得罪人":"保守：以不得罪人、維持現狀為優先","適中，有理有據就好":"適中：可以有一點摩擦，但要有理有據","積極，願意承擔風險":"積極：為了達成結果，願意承擔較大的風險"}},
-        {id:"voice",type:"single",title:"希望軍師怎麼跟你說話？",req:true,def:"理性直白",options:ADVISOR.options,desc:ADVISOR.desc}
-      ],
-      examples:[
-        {label:"主管臨時交辦",v:{type:"主管臨時交辦",who:["直屬主管"],story:"主管晚上 9 點在群組 tag 我：「明天早上 10 點前把提案改好給我。」這個月已經第三次下班後臨時交辦。"}},
-        {label:"同事推卸責任",v:{type:"同事推卸責任",who:["同事","直屬主管"],story:"專案延誤，同事在會議上說是我資料給太慢，但其實是他拖了一週才回覆我。我有留 Email 紀錄。"}},
-        {label:"工作量過多",v:{type:"工作量過多",who:["直屬主管"],story:"同事離職後，他的工作全部轉給我，人力一直沒補，我每天加班到 9 點還是做不完。"}},
-        {label:"被主管責備",v:{type:"被主管責備",who:["直屬主管"],story:"我在報告裡打錯一個數字，主管在全組會議上當眾說：「這種錯也會犯？」我覺得很丟臉。"}},
-        {label:"談加薪",v:{type:"談加薪",who:["直屬主管"],story:"在公司兩年，負責的客戶從 1 個增加到 5 個，但薪水都沒調整。年度考核快到了，想跟主管談加薪。"}},
-        {label:"考慮離職",v:{type:"考慮離職",who:["直屬主管","人資"],story:"最近一年工作沒有成長，每天都很消耗。有另一家公司在接觸我，但還沒確定錄取。"}},
-        {label:"請假",v:{type:"請假",who:["直屬主管"],story:"下個月想請連續 5 天特休出國，但那段時間接近專案結案，怕主管不准或覺得我不負責。"}}
-      ],
-      sample:{type:"主管臨時交辦",who:["直屬主管"],story:"主管晚上 9 點在群組 tag 我：「明天早上 10 點前把提案改好給我。」這個月已經第三次下班後臨時交辦，每次都要熬夜到一兩點。",mind:"我願意配合急件，但不想每次都在下班後才收到；也怕直接反應會被貼上不配合的標籤。",goal:["把事情說清楚","保住評價與關係"],risk:"適中，有理有據就好",voice:"理性直白"},
-      build:function(v,d){
-        var p="你是「AI 人生解答所」的職場生存軍師：外表幽默、內在理性，熟悉台灣職場文化，講話實際、不打高空。請幫我分析一個職場問題，給我可以馬上用的對策。\n\n";
-        p+="【我的狀況】\n";
-        p+="・問題類型："+v.type+"\n";
-        p+="・涉及的人："+list(v.who)+"\n";
-        p+="・事情經過：\n"+v.story+"\n";
-        p+="・我的想法與顧慮："+orNone(v.mind,"（我沒有特別說明。請不要自行假設我的立場。）")+"\n";
-        p+="・我希望達成的結果："+list(v.goal)+"\n";
-        p+="・我可以接受的風險程度："+d.risk+"\n";
-        p+="・你跟我說話的風格："+d.voice+"\n\n";
-        p+="【請依照以下格式回答】\n";
-        p+="1. 客觀局勢分析：先區分「已知事實」和「還不確定的部分」，說明目前的局勢與我手上的籌碼。不要武斷推測主管或同事的動機，需要解讀時請列出不同的可能。\n";
-        p+="2. 可能的風險：列出採取行動或不處理，可能帶來的風險（例如考績、人際關係、工作量、職涯）。\n";
-        p+="3. 三種應對策略：每種寫出做法、優點、缺點與風險，並標示是否符合我可以接受的風險程度。\n";
-        p+="4. 軍師首選及原因：推薦一種最符合「"+list(v.goal)+"」和我風險程度的策略，用 2～3 句說明原因。\n";
-        p+="5. 可以直接使用的職場話術：針對軍師首選，提供 2～3 句可以直接說出口或傳訊息的話，並標示適合用在當面、LINE 還是 Email。\n";
-        p+="6. 下一步行動建議：列出接下來 3 個具體可執行的步驟，包含建議的時間點，以及需要留下的紀錄。\n\n";
-        p+=rules(["如果涉及工時、加班費、請假、薪資、資遣等勞動權益，請說明一般原則就好，並提醒我向所在地的主管機關確認最新法規（例如台灣可查詢勞動部網站或撥打 1955 勞工諮詢專線），不要把法規細節說得過度肯定。"]);
-        return p;
-      }
-    },
+    /* ===== 03 職場生存指南：V2.4.3 A 起搬到獨立頁面 /workplace/（workplace/index.html），首頁不再重複放一份 ===== */
 
     /* ===== 04 感情清醒指南 ===== */
     love:{
@@ -1516,22 +1474,23 @@ section[id],#workspace,#output{scroll-margin-top:84px}
     var html="";
     ORDER.forEach(function(k){
       var t=TOOLS[k];
-      html+='<article class="tool-card" data-type="'+k+'">'+
+      html+='<article class="tool-card" id="tool-'+k+'" data-type="'+k+'">'+
         '<span class="tool-go">'+ARROW+'</span>'+
         '<span class="tool-icon" style="--c:'+t.color+'">'+ICONS[k]+'</span>'+
-        '<h3><button type="button" class="tool-card-btn">'+esc(t.card)+'</button></h3><p>'+esc(t.desc)+'</p>'+
+        (t.href ? '<h3><a class="tool-card-btn" href="'+t.href+'">'+esc(t.card)+'</a></h3>' : '<h3><button type="button" class="tool-card-btn">'+esc(t.card)+'</button></h3>')+'<p>'+esc(t.desc)+'</p>'+
         '<span class="tool-tags">'+t.tags.map(function(g){return '<span>'+esc(g)+'</span>';}).join("")+'</span>'+
       '</article>';
     });
     $("cards").innerHTML=html;
     var fl="";
-    ORDER.forEach(function(k){ fl+='<li><button type="button" data-open="'+k+'">'+esc(TOOLS[k].name)+'</button></li>'; });
+    ORDER.forEach(function(k){ fl+= TOOLS[k].href ? '<li><a href="'+TOOLS[k].href+'">'+esc(TOOLS[k].name)+'</a></li>' : '<li><button type="button" data-open="'+k+'">'+esc(TOOLS[k].name)+'</button></li>'; });
     $("footerTools").innerHTML=fl;
   }
 
   /* ---------- 開啟功能 ---------- */
   function openTool(k){
     var t=TOOLS[k]; if(!t) return;
+    if(t.href){ window.location.href=t.href; return; } /* V2.4.3 A：已有獨立頁面的功能直接前往該頁 */
     state.tool=k; state.prompt="";
     $("wsHead").style.setProperty("--c",t.color);
     $("wsIcon").innerHTML=ICONS[k];
@@ -1560,6 +1519,7 @@ section[id],#workspace,#output{scroll-margin-top:84px}
     $("workspace").hidden=true;
     $("toolGrid").hidden=false;
     state.tool=null;
+    if(/^#tool-/.test(window.location.hash) && window.history && history.replaceState) history.replaceState(null,"",window.location.pathname+window.location.search);
     scrollToEl($("tools"));
   }
 
@@ -1661,7 +1621,10 @@ section[id],#workspace,#output{scroll-margin-top:84px}
   $("exampleChips").addEventListener("click",function(e){ var c=e.target.closest("[data-ex]"); if(c) useExample(+c.dataset.ex); });
   $("mindChips").addEventListener("click",function(e){ var c=e.target.closest("[data-add]"); if(c) addMind(c.dataset.add); });
   $("rsMsgText").addEventListener("input",function(){ $("rsMsg").classList.remove("invalid"); syncReplyUI(); });
-  $("cards").addEventListener("click",function(e){ var c=e.target.closest(".tool-card"); if(c) openTool(c.dataset.type); });
+  $("cards").addEventListener("click",function(e){
+    if(e.target.closest("a")) return; /* 有獨立頁面的卡片是真正的連結，讓瀏覽器自己換頁 */
+    var c=e.target.closest(".tool-card"); if(c) openTool(c.dataset.type);
+  });
   $("footerTools").addEventListener("click",function(e){ var b=e.target.closest("[data-open]"); if(b) openTool(b.dataset.open); });
   $("toolForm").addEventListener("submit",generate);
   $("exampleBtn").addEventListener("click",fillExample);
@@ -1683,6 +1646,15 @@ section[id],#workspace,#output{scroll-margin-top:84px}
     toggleMenu(false);
     if(a.dataset.scroll==="top") window.scrollTo({top:0,behavior:"smooth"}); else scrollToEl(target);
   });
+
+  /* ---------- V2.4.3 A：網址帶 #tool-功能代號 時，直接打開該功能 ----------
+     例如其他頁面連到 /#tool-reply，就會自動打開「高情商回覆救援」。 */
+  function openFromHash(){
+    var m=/^#tool-([a-z]+)$/.exec(window.location.hash);
+    if(m && TOOLS[m[1]] && state.tool!==m[1]) openTool(m[1]);
+  }
+  window.addEventListener("hashchange",openFromHash);
+  openFromHash();
 })();
 </script>
 </body>
