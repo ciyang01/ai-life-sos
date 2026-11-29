@@ -1,17 +1,24 @@
 <!DOCTYPE html>
-<html lang="zh-Hant">
+<html lang="zh-Hant-TW">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>AI 人生解答所｜人生很難，還好可以問 AI</title>
+<title>AI 人生解答所｜免費高情商回覆、拒絕話術與職場溝通工具</title>
 <meta name="claude:viewport-fit-sides" content="cover">
-<meta name="description" content="AI 人生解答所（Life SOS）把複雜的人生問題，變成簡單的選擇題：高情商回覆、拒絕話術、職場對策、感情整理、人生決策、文字代筆。點選情境就能生成專屬 AI 指令，一鍵複製貼到 ChatGPT。免費、免註冊。">
-<meta name="keywords" content="AI 指令產生器, ChatGPT 指令, 高情商回覆, 拒絕話術, 職場問題, 感情問題, 人生決策, 選擇困難, 文字代筆, 文案產生器, Life SOS">
+<meta name="description" content="不知道怎麼回訊息、拒絕別人或處理職場問題？AI 人生解答所提供六大免費 AI 指令產生工具，免註冊，輕鬆整理人生難題。">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://ai-life-sos.vercel.app/">
 <meta name="theme-color" content="#FFD84D">
+<!-- 社群分享（Open Graph / Twitter Card）。目前尚無公開的分享圖片，因此暫不設定 og:image -->
 <meta property="og:type" content="website">
-<meta property="og:title" content="AI 人生解答所｜人生很難，還好可以問 AI">
-<meta property="og:description" content="不知道怎麼回？不知道怎麼拒絕？不知道怎麼選？選一個情境，幫你生出專屬 AI 指令。">
+<meta property="og:site_name" content="AI 人生解答所 LIFE SOS">
+<meta property="og:title" content="AI 人生解答所｜免費高情商回覆、拒絕話術與職場溝通工具">
+<meta property="og:description" content="不知道怎麼回訊息、拒絕別人或處理職場問題？AI 人生解答所提供六大免費 AI 指令產生工具，免註冊，輕鬆整理人生難題。">
+<meta property="og:url" content="https://ai-life-sos.vercel.app/">
 <meta property="og:locale" content="zh_TW">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="AI 人生解答所｜免費高情商回覆、拒絕話術與職場溝通工具">
+<meta name="twitter:description" content="不知道怎麼回訊息、拒絕別人或處理職場問題？AI 人生解答所提供六大免費 AI 指令產生工具，免註冊，輕鬆整理人生難題。">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect x='3' y='3' width='58' height='58' rx='16' fill='%23FFD84D' stroke='%23202020' stroke-width='5'/%3E%3Ccircle cx='24' cy='30' r='6' fill='%23202020'/%3E%3Ccircle cx='42' cy='30' r='6' fill='%23202020'/%3E%3Cpath d='M22 44 q10 7 20 0' stroke='%23202020' stroke-width='5' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -19,11 +26,45 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
-    {"@type": "Question", "name": "AI 人生解答所要收費嗎？", "acceptedAnswer": {"@type": "Answer", "text": "目前所有功能都免費，本站免註冊。"}},
-    {"@type": "Question", "name": "網站會直接給我 AI 的回答嗎？", "acceptedAnswer": {"@type": "Answer", "text": "目前是 AI 指令產生工具，會幫你整理出一段專屬指令，複製後貼到 ChatGPT 等 AI 工具就能得到回答。網站尚未直接串接 AI。"}},
-    {"@type": "Question", "name": "我輸入的內容會被存起來嗎？", "acceptedAnswer": {"@type": "Answer", "text": "不會。內容只在你的瀏覽器裡組合成指令，不會傳到我們的伺服器或任何分析工具，重新整理頁面後就會清空。複製貼到 ChatGPT 等 AI 平台後，資料會依該平台的政策處理。"}}
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://ai-life-sos.vercel.app/#website",
+      "name": "AI 人生解答所",
+      "alternateName": ["LIFE SOS", "Life SOS"],
+      "url": "https://ai-life-sos.vercel.app/",
+      "description": "不知道怎麼回訊息、拒絕別人或處理職場問題？AI 人生解答所提供六大免費 AI 指令產生工具，免註冊，輕鬆整理人生難題。",
+      "inLanguage": "zh-Hant-TW"
+    },
+    {
+      "@type": "WebApplication",
+      "@id": "https://ai-life-sos.vercel.app/#app",
+      "name": "AI 人生解答所 LIFE SOS",
+      "url": "https://ai-life-sos.vercel.app/",
+      "description": "免費的 AI 指令產生工具：選擇情境、填寫幾個欄位，就能產生一段專屬 AI 指令，複製貼到 ChatGPT 等 AI 工具取得高情商回覆、拒絕話術、職場溝通與人生決策建議。網站本身不直接產生 AI 回答。",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "All",
+      "browserRequirements": "需要支援 JavaScript 的網頁瀏覽器",
+      "inLanguage": "zh-Hant-TW",
+      "isAccessibleForFree": true,
+      "offers": {"@type": "Offer", "price": "0", "priceCurrency": "TWD"},
+      "featureList": ["高情商回覆救援", "拒絕困難症急救站", "職場生存軍師", "感情清醒指南", "人生決策分析器", "文字代筆救援"],
+      "isPartOf": {"@id": "https://ai-life-sos.vercel.app/#website"}
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://ai-life-sos.vercel.app/#faq",
+      "inLanguage": "zh-Hant-TW",
+      "mainEntity": [
+        {"@type": "Question", "name": "要收費嗎？要不要註冊？", "acceptedAnswer": {"@type": "Answer", "text": "目前所有功能都免費，本站免註冊，打開網站就能用。"}},
+        {"@type": "Question", "name": "不知道怎麼拒絕別人、婉拒邀約，可以用哪個功能？", "acceptedAnswer": {"@type": "Answer", "text": "可以用「拒絕困難症急救站」：點選對方是誰、你擔心什麼，就會產生一段拒絕話術的 AI 指令，幫你把聚餐邀約、借錢、加班等請求拒絕得清楚又不傷感情。如果是要回覆一則訊息，也可以用「高情商回覆救援」；職場溝通的難題，則適合用「職場生存軍師」。"}},
+        {"@type": "Question", "name": "網站會直接給我 AI 的回答嗎？", "acceptedAnswer": {"@type": "Answer", "text": "目前還不會。現在的 AI 人生解答所是「AI 指令產生工具」：幫你把問題整理成一段結構清楚的指令，你複製後貼到 ChatGPT 等 AI 工具，就能得到更精準的回答。未來我們會評估直接在網站內提供 AI 回覆。"}},
+        {"@type": "Question", "name": "我輸入的內容會被存起來嗎？", "acceptedAnswer": {"@type": "Answer", "text": "不會。你填的內容只在你自己的瀏覽器裡組成指令，不會傳到我們的伺服器，也沒有資料庫或分析追蹤工具；重新整理頁面後就會清空。不過，貼到 ChatGPT 之後，內容會依照該平台的隱私政策處理，所以請不要輸入身分證字號、密碼、地址、病歷等敏感資料。"}},
+        {"@type": "Question", "name": "一定要用 ChatGPT 嗎？", "acceptedAnswer": {"@type": "Answer", "text": "不一定。產生的指令也可以貼到 Claude、Gemini、Copilot 等其他 AI 聊天工具使用，效果差不多。"}},
+        {"@type": "Question", "name": "為什麼不直接問 AI，還要先產生指令？", "acceptedAnswer": {"@type": "Answer", "text": "因為大多數人問 AI 時只丟一句話，AI 只好回一堆官話。我們的指令會先講清楚你的處境、關係、限制和想要的語氣，還會要求 AI 把事實、推測和建議分開，得到的答案會具體很多。"}},
+        {"@type": "Question", "name": "AI 的建議可以完全相信嗎？", "acceptedAnswer": {"@type": "Answer", "text": "AI 的建議適合當作參考和整理思緒的幫手，最後的決定還是在你。如果遇到醫療、法律、財務或人身安全等重大問題，請務必諮詢專業人士或相關機構。"}}
+      ]
+    }
   ]
 }
 </script>
@@ -157,6 +198,11 @@ section[id],#workspace,#output{scroll-margin-top:84px}
 .tool-tags span{font-size:12px;font-weight:700;border:2px solid var(--ink);border-radius:999px;padding:1px 9px;background:var(--cream)}
 .tool-go{position:absolute;top:20px;right:20px;width:36px;height:36px;border:2px solid var(--ink);border-radius:50%;display:grid;place-items:center;background:var(--cream);transition:transform .15s}
 .tool-card:hover .tool-go{transform:rotate(-45deg);background:var(--yellow)}
+/* V2.4.2：卡片改為 article，標題內的按鈕延伸覆蓋整張卡片，整張卡片仍可點 */
+.tool-card-btn{background:none;border:0;padding:0;margin:0;font:inherit;color:inherit;text-align:left;cursor:pointer}
+.tool-card-btn::after{content:"";position:absolute;inset:0;border-radius:inherit;z-index:1}
+.tool-card-btn:focus-visible{outline:none}
+.tool-card:focus-within{outline:3px solid var(--ink);outline-offset:3px}
 .notice{display:flex;gap:12px;align-items:flex-start;background:var(--soft-yellow);border:var(--bd);border-radius:14px;padding:14px 16px;margin-top:28px;font-size:15px}
 .notice svg{flex:none;margin-top:2px}
 
@@ -241,7 +287,7 @@ section[id],#workspace,#output{scroll-margin-top:84px}
 .site-footer .logo-text strong{color:var(--cream)}
 .site-footer .logo-text small{color:var(--yellow)}
 .footer-tag{margin-top:14px;color:#D9D2C3;max-width:26em}
-.site-footer h4{margin:0 0 12px;font-family:var(--display);color:var(--yellow);font-size:14px;letter-spacing:.14em;text-transform:uppercase}
+.site-footer h2{margin:0 0 12px;line-height:1.7;font-weight:700;font-family:var(--display);color:var(--yellow);font-size:14px;letter-spacing:.14em;text-transform:uppercase}
 .footer-links{list-style:none;margin:0;padding:0;display:grid;gap:8px}
 .footer-links a,.footer-links button{color:var(--cream);text-decoration:none;background:none;border:0;padding:0;cursor:pointer;font-size:15px;text-align:left}
 .footer-links a:hover,.footer-links button:hover{color:var(--yellow);text-decoration:underline}
@@ -512,12 +558,12 @@ section[id],#workspace,#output{scroll-margin-top:84px}
         <div>
           <span class="kicker">六大人生難題</span>
           <h2>今天卡在哪一題？</h2>
-          <p class="section-lead"><span class="only-desktop">選一個最接近的情境，我們會給你對應的欄位和範例。不用寫得很完整，像跟朋友抱怨一樣就好。</span><span class="only-mobile">點一張卡片開始，像跟朋友抱怨一樣寫就好。</span></p>
+          <p class="section-lead"><span class="only-desktop">從高情商回覆、拒絕別人、職場溝通，到感情問題分析和選擇困難，選一個最接近的情境，我們會給你對應的欄位和範例。不用寫得很完整，像跟朋友抱怨一樣就好。</span><span class="only-mobile">點一張卡片開始，像跟朋友抱怨一樣寫就好。</span></p>
         </div>
       </div>
 
       <div id="toolGrid">
-        <div class="tool-grid" id="cards"></div>
+        <div class="tool-grid" id="cards"><!-- V2.4.2：先放好靜態卡片讓搜尋引擎讀得到，載入後程式會重新產生同樣內容 --><article class="tool-card" data-type="reply"><span class="tool-go"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" stroke="#202020" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"></path></svg></span><span class="tool-icon" style="--c:#FFD84D"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M5 7h22v14H14l-6 5v-5H5z" fill="#fff" stroke="#202020" stroke-width="2.8" stroke-linejoin="round"></path><circle cx="11" cy="14" r="1.8" fill="#202020"></circle><circle cx="16" cy="14" r="1.8" fill="#202020"></circle><circle cx="21" cy="14" r="1.8" fill="#202020"></circle></svg></span><h3><button type="button" class="tool-card-btn">高情商回覆救援</button></h3><p>訊息打了又刪？別讓一則訊息消耗你半天的腦容量。</p><span class="tool-tags"><span>已讀壓力</span><span>群組訊息</span><span>客戶回覆</span></span></article><article class="tool-card" data-type="refuse"><span class="tool-go"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" stroke="#202020" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"></path></svg></span><span class="tool-icon" style="--c:#FFAD9F"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M10 15V8a2 2 0 0 1 4 0v6V6a2 2 0 0 1 4 0v8V8a2 2 0 0 1 4 0v10c0 5-3 8-8 8-3 0-5-1.5-6.5-4L5 17a2 2 0 0 1 3.4-2z" fill="#fff" stroke="#202020" stroke-width="2.6" stroke-linejoin="round"></path></svg></span><h3><button type="button" class="tool-card-btn">拒絕困難症急救站</button></h3><p>不想答應，不代表你是壞人。</p><span class="tool-tags"><span>借錢</span><span>加班</span><span>推銷</span></span></article><article class="tool-card" data-type="work"><span class="tool-go"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" stroke="#202020" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"></path></svg></span><span class="tool-icon" style="--c:#C5DFB5"><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="4" y="10" width="24" height="17" rx="3" fill="#fff" stroke="#202020" stroke-width="2.8"></rect><path d="M12 10V7a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v3M4 17h24" stroke="#202020" stroke-width="2.8" fill="none"></path></svg></span><h3><button type="button" class="tool-card-btn">職場生存軍師</button></h3><p>上班已經夠累了，別再讓職場鳥事消耗你。</p><span class="tool-tags"><span>主管交辦</span><span>談加薪</span><span>考慮離職</span></span></article><article class="tool-card" data-type="love"><span class="tool-go"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" stroke="#202020" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"></path></svg></span><span class="tool-icon" style="--c:#FFAD9F"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 27S4 20 4 12a6 6 0 0 1 12-2 6 6 0 0 1 12 2c0 8-12 15-12 15z" fill="#fff" stroke="#202020" stroke-width="2.8" stroke-linejoin="round"></path><path d="M16 10l-2 6h4l-2 5" stroke="#202020" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"></path></svg></span><h3><button type="button" class="tool-card-btn">感情清醒指南</button></h3><p>先別急著腦補，讓我們把事情想清楚。</p><span class="tool-tags"><span>已讀不回</span><span>曖昧</span><span>冷戰</span></span></article><article class="tool-card" data-type="choice"><span class="tool-go"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" stroke="#202020" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"></path></svg></span><span class="tool-icon" style="--c:#FFD84D"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 28V17M16 17L8 8M16 17l8-9" stroke="#202020" stroke-width="2.8" fill="none" stroke-linecap="round"></path><circle cx="7" cy="7" r="4" fill="#fff" stroke="#202020" stroke-width="2.6"></circle><circle cx="25" cy="7" r="4" fill="#fff" stroke="#202020" stroke-width="2.6"></circle></svg></span><h3><button type="button" class="tool-card-btn">人生決策分析器</button></h3><p>A 跟 B 想了 47 遍？這次有條理地想。</p><span class="tool-tags"><span>換工作</span><span>搬家</span><span>要不要買</span></span></article><article class="tool-card" data-type="write"><span class="tool-go"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" stroke="#202020" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"></path></svg></span><span class="tool-icon" style="--c:#C5DFB5"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M6 26l2-7L21 6l5 5-13 13z" fill="#fff" stroke="#202020" stroke-width="2.8" stroke-linejoin="round"></path><path d="M18 9l5 5M6 26h20" stroke="#202020" stroke-width="2.6" stroke-linecap="round"></path></svg></span><h3><button type="button" class="tool-card-btn">文字代筆救援</button></h3><p>腦袋有想法，文字卻卡住？交給我。</p><span class="tool-tags"><span>LINE 訊息</span><span>Email</span><span>社群貼文</span></span></article></div>
         <div class="notice">
           <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="#FFD84D" stroke="#202020" stroke-width="2.5"/><path d="M12 7v6M12 16.5v.5" stroke="#202020" stroke-width="2.8" stroke-linecap="round"/></svg>
           <p><b>先說清楚：</b>這裡是「AI 指令產生工具」，網站本身還沒有直接串接 AI。我們會幫你把問題整理成一段好用的指令，你再複製貼到 ChatGPT（或其他 AI 工具）取得回答。</p>
@@ -679,6 +725,10 @@ section[id],#workspace,#output{scroll-margin-top:84px}
           <p>目前所有功能都免費，本站免註冊，打開網站就能用。</p>
         </details>
         <details>
+          <summary>不知道怎麼拒絕別人、婉拒邀約，可以用哪個功能？</summary>
+          <p>可以用「拒絕困難症急救站」：點選對方是誰、你擔心什麼，就會產生一段拒絕話術的 AI 指令，幫你把聚餐邀約、借錢、加班等請求拒絕得清楚又不傷感情。如果是要回覆一則訊息，也可以用「高情商回覆救援」；職場溝通的難題，則適合用「職場生存軍師」。</p>
+        </details>
+        <details>
           <summary>網站會直接給我 AI 的回答嗎？</summary>
           <p>目前還不會。現在的 AI 人生解答所是「AI 指令產生工具」：幫你把問題整理成一段結構清楚的指令，你複製後貼到 ChatGPT 等 AI 工具，就能得到更精準的回答。未來我們會評估直接在網站內提供 AI 回覆。</p>
         </details>
@@ -771,11 +821,11 @@ section[id],#workspace,#output{scroll-margin-top:84px}
         <p class="footer-tag">人生很難，還好可以問 AI。<br>把複雜的人生問題，變成簡單的選擇題。</p>
       </div>
       <div>
-        <h4>六大功能</h4>
-        <ul class="footer-links" id="footerTools"></ul>
+        <h2>六大功能</h2>
+        <ul class="footer-links" id="footerTools"><li><button type="button" data-open="reply">高情商回覆救援</button></li><li><button type="button" data-open="refuse">拒絕困難症急救站</button></li><li><button type="button" data-open="work">職場生存軍師</button></li><li><button type="button" data-open="love">感情清醒指南</button></li><li><button type="button" data-open="choice">人生決策分析器</button></li><li><button type="button" data-open="write">文字代筆救援</button></li></ul>
       </div>
       <div>
-        <h4>網站導覽</h4>
+        <h2>網站導覽</h2>
         <ul class="footer-links">
           <li><a href="#how" data-scroll="how">使用教學</a></li>
           <li><a href="#faq" data-scroll="faq">常見問題</a></li>
@@ -790,7 +840,7 @@ section[id],#workspace,#output{scroll-margin-top:84px}
     </div>
     <div class="copyright">
       <span>© 2026 AI 人生解答所 Life SOS</span>
-      <span>Version 2.3</span>
+      <span>Version 2.4.2</span>
     </div>
   </div>
 </footer>
@@ -1466,12 +1516,12 @@ section[id],#workspace,#output{scroll-margin-top:84px}
     var html="";
     ORDER.forEach(function(k){
       var t=TOOLS[k];
-      html+='<button type="button" class="tool-card" data-type="'+k+'">'+
+      html+='<article class="tool-card" data-type="'+k+'">'+
         '<span class="tool-go">'+ARROW+'</span>'+
         '<span class="tool-icon" style="--c:'+t.color+'">'+ICONS[k]+'</span>'+
-        '<h3>'+esc(t.card)+'</h3><p>'+esc(t.desc)+'</p>'+
+        '<h3><button type="button" class="tool-card-btn">'+esc(t.card)+'</button></h3><p>'+esc(t.desc)+'</p>'+
         '<span class="tool-tags">'+t.tags.map(function(g){return '<span>'+esc(g)+'</span>';}).join("")+'</span>'+
-      '</button>';
+      '</article>';
     });
     $("cards").innerHTML=html;
     var fl="";
