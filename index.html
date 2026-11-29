@@ -16,10 +16,20 @@
 <meta property="og:description" content="不知道怎麼回訊息、拒絕別人或處理職場問題？AI 人生解答所提供六大免費 AI 指令產生工具，免註冊，輕鬆整理人生難題。">
 <meta property="og:url" content="https://ai-life-sos.vercel.app/">
 <meta property="og:locale" content="zh_TW">
-<meta name="twitter:card" content="summary">
+<meta property="og:image" content="https://ai-life-sos.vercel.app/assets/og/og-home.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="AI 人生解答所分享圖：思考過度的大腦角色，標題「人生很難，還好可以問 AI。」">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="AI 人生解答所｜免費高情商回覆、拒絕話術與職場溝通工具">
 <meta name="twitter:description" content="不知道怎麼回訊息、拒絕別人或處理職場問題？AI 人生解答所提供六大免費 AI 指令產生工具，免註冊，輕鬆整理人生難題。">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect x='3' y='3' width='58' height='58' rx='16' fill='%23FFD84D' stroke='%23202020' stroke-width='5'/%3E%3Ccircle cx='24' cy='30' r='6' fill='%23202020'/%3E%3Ccircle cx='42' cy='30' r='6' fill='%23202020'/%3E%3Cpath d='M22 44 q10 7 20 0' stroke='%23202020' stroke-width='5' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+<meta name="twitter:image" content="https://ai-life-sos.vercel.app/assets/og/og-home.png">
+<meta name="twitter:image:alt" content="AI 人生解答所分享圖：思考過度的大腦角色，標題「人生很難，還好可以問 AI。」">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Space+Grotesk:wght@500;700&display=swap">
@@ -69,7 +79,7 @@
 }
 </script>
 <style>
-/* Layout: sticky bar → hero with overloaded-brain mascot → ticker band → tool grid / workspace swap → steps → FAQ → shop teaser → footer. Neo-brutalist: thick ink borders, hard offset shadows. */
+/* Layout: sticky bar → hero with overloaded-brain mascot → ticker band → tool grid → steps → FAQ → shop teaser → footer. Neo-brutalist: thick ink borders, hard offset shadows. */
 :root{
   --cream:#FFF9ED;
   --yellow:#FFD84D;
@@ -98,7 +108,7 @@ a{color:inherit}
 button,input,select,textarea{font:inherit;color:var(--ink)}
 :focus-visible{outline:3px solid var(--ink);outline-offset:3px}
 .container{max-width:1120px;margin-inline:auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
-section[id],#workspace,#output{scroll-margin-top:84px}
+section[id]{scroll-margin-top:84px}
 
 /* ---------- Buttons ---------- */
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:10px 20px;border:var(--bd);border-radius:14px;background:var(--yellow);box-shadow:var(--sh);font-weight:900;font-size:16px;text-decoration:none;cursor:pointer;transition:transform .12s ease,box-shadow .12s ease;white-space:nowrap}
@@ -207,47 +217,6 @@ a.tool-card-btn{text-decoration:none}
 .notice{display:flex;gap:12px;align-items:flex-start;background:var(--soft-yellow);border:var(--bd);border-radius:14px;padding:14px 16px;margin-top:28px;font-size:15px}
 .notice svg{flex:none;margin-top:2px}
 
-/* ---------- Workspace ---------- */
-.workspace{background:var(--paper);border:var(--bd);border-radius:24px;box-shadow:var(--sh-lg);overflow:hidden}
-.ws-head{background:var(--c,var(--yellow));border-bottom:var(--bd);padding:20px 24px;display:flex;gap:16px;align-items:center;flex-wrap:wrap}
-.ws-head .tool-icon{background:var(--paper)}
-.ws-title{flex:1 1 240px;min-width:0}
-.ws-title h3{font-size:clamp(22px,3vw,28px);font-weight:900}
-.ws-title p{font-size:15px}
-.ws-body{padding:24px;display:grid;gap:26px}
-.ai-badge{display:flex;gap:10px;align-items:flex-start;border:2px dashed var(--ink);border-radius:12px;padding:12px 14px;background:var(--cream);font-size:14px}
-.ai-badge b{background:var(--ink);color:var(--yellow);border-radius:6px;padding:0 6px;font-size:12px;letter-spacing:.06em;flex:none;margin-top:2px}
-.step-block{display:grid;gap:12px}
-.step-label{display:flex;align-items:center;gap:10px;font-weight:900;font-size:18px}
-.step-num{width:30px;height:30px;flex:none;border:2px solid var(--ink);border-radius:50%;display:grid;place-items:center;background:var(--yellow);font-family:var(--display);font-size:15px}
-.step-label small{font-weight:500;font-size:14px;color:var(--muted)}
-.chips{display:flex;flex-wrap:wrap;gap:10px}
-.chip{border:2px solid var(--ink);border-radius:999px;background:var(--paper);padding:7px 15px;font-weight:700;font-size:15px;cursor:pointer;box-shadow:2px 2px 0 var(--ink);transition:transform .1s,background .1s}
-.chip:hover{background:var(--soft-yellow)}
-.chip[aria-pressed="true"]{background:var(--ink);color:var(--yellow);transform:translate(2px,2px);box-shadow:none}
-.fields{display:grid;grid-template-columns:1fr 1fr;gap:18px}
-.field{display:grid;gap:6px;min-width:0}
-.field.full{grid-column:1/-1}
-.field label{font-weight:700;font-size:15px}
-.field label em{font-style:normal;color:#B3261E;margin-left:4px}
-.field label span{font-weight:500;color:var(--muted);font-size:13px;margin-left:6px}
-.field input,.field select,.field textarea{width:100%;border:var(--bd);border-radius:12px;background:var(--cream);padding:12px 14px;font-size:16px;transition:box-shadow .12s,background .12s}
-.field textarea{min-height:120px;resize:vertical;line-height:1.6}
-.field input:focus,.field select:focus,.field textarea:focus{outline:none;background:var(--paper);box-shadow:4px 4px 0 var(--yellow),4px 4px 0 3px var(--ink)}
-.field .tip{font-size:13px;color:var(--muted)}
-.field.invalid input,.field.invalid textarea,.field.invalid select{border-color:#B3261E;background:#FFF1EE}
-.form-error{background:var(--coral);border:var(--bd);border-radius:12px;padding:10px 14px;font-weight:700}
-.ws-actions{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
-.ws-actions .spacer{flex:1}
-.output{border-top:var(--bd);background:var(--soft-yellow);padding:24px;display:grid;gap:16px}
-.output-head{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
-.output-head h4{margin:0;font-family:var(--display);font-size:20px;font-weight:900}
-.output textarea{width:100%;min-height:300px;border:var(--bd);border-radius:14px;background:var(--paper);padding:16px;font-size:15px;line-height:1.75;resize:vertical}
-.output .tip{font-size:14px;color:var(--muted)}
-.howto-mini{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;font-size:14px;font-weight:700}
-.howto-mini div{background:var(--paper);border:2px solid var(--ink);border-radius:12px;padding:10px 12px}
-.privacy-line{font-size:13px;color:var(--muted);display:flex;gap:8px;align-items:flex-start}
-
 /* ---------- Steps ---------- */
 .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;counter-reset:s}
 .step-card{background:var(--paper);border:var(--bd);border-radius:var(--r);box-shadow:var(--sh);padding:24px;display:grid;gap:12px;align-content:start}
@@ -296,10 +265,6 @@ a.tool-card-btn{text-decoration:none}
 .privacy-box strong{color:var(--yellow)}
 .copyright{margin-top:24px;font-size:13px;color:#A8A196;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
 
-/* ---------- Toast ---------- */
-.toast{position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom,0px));transform:translate(-50%,140%);background:var(--ink);color:var(--yellow);border:3px solid var(--ink);border-radius:14px;padding:12px 20px;font-weight:900;box-shadow:4px 4px 0 var(--yellow);z-index:80;transition:transform .25s ease,visibility .25s;visibility:hidden;max-width:calc(100% - 32px);text-align:center}
-.toast.show{transform:translate(-50%,0);visibility:visible}
-
 /* ---------- Responsive ---------- */
 @media (max-width:960px){
   .tool-grid{grid-template-columns:repeat(2,1fr)}
@@ -323,12 +288,6 @@ a.tool-card-btn{text-decoration:none}
   .section{padding-block:52px}
   .tool-grid{grid-template-columns:1fr;gap:16px}
   .tool-card{padding:18px}
-  .fields{grid-template-columns:1fr}
-  .ws-body,.output{padding:18px}
-  .ws-head{padding:16px 18px}
-  .howto-mini{grid-template-columns:1fr}
-  .ws-actions .btn{flex:1 1 auto}
-  .ws-actions .spacer{display:none}
   .hero-cta .btn{flex:1 1 auto}
 }
 @media (max-width:440px){
@@ -377,7 +336,6 @@ a.tool-card-btn{text-decoration:none}
   .tool-go{top:14px;right:14px;width:32px;height:32px}
   /* 按鈕與點擊範圍 */
   .btn.small{min-height:44px}
-  .chip{min-height:44px;padding:8px 15px}
   .faq-list summary{min-height:56px;display:flex;align-items:center}
   .footer-links a,.footer-links button{display:inline-block;padding:6px 0}
   .site-footer .footer-links{gap:2px}
@@ -391,44 +349,8 @@ a.tool-card-btn{text-decoration:none}
   html{scroll-behavior:auto}
 }
 
-/* ---------- V2.2 高情商回覆救援（只影響第一個功能的表單） ---------- */
-.steps-wrap{display:grid;gap:26px}
-.rs-step{display:grid;gap:12px;border:var(--bd);border-radius:16px;background:var(--paper);padding:18px;box-shadow:4px 4px 0 var(--ink)}
-.rs-step .step-label{font-size:17px;flex-wrap:wrap;row-gap:4px}
-.rs-step .step-num{width:auto;min-width:30px;padding:0 8px;border-radius:999px;font-size:13px;letter-spacing:.04em}
-.tag-req,.tag-opt{display:inline-block;font-size:12px;font-weight:900;border:2px solid var(--ink);border-radius:999px;padding:0 8px;line-height:20px}
-.tag-req{background:var(--coral)}
-.tag-opt{background:var(--paper);color:var(--muted);border-color:var(--muted)}
-.rs-hint{font-size:14px;color:var(--muted);margin:-4px 0 0}
-.chips.examples .chip{border-style:dashed;box-shadow:none;background:var(--cream);font-size:14px}
-.chips.examples .chip:hover{background:var(--soft-yellow)}
-.chips.adds .chip{font-size:14px;box-shadow:none;background:var(--cream)}
-.chips.adds .chip::before{content:"＋";margin-right:2px}
-.rs-step textarea,.rs-step input[type=text]{width:100%;border:var(--bd);border-radius:12px;background:var(--cream);padding:12px 14px;font-size:16px;line-height:1.6;transition:box-shadow .12s,background .12s}
-.rs-step textarea{min-height:110px;resize:vertical}
-.rs-step textarea:focus,.rs-step input[type=text]:focus{outline:none;background:var(--paper);box-shadow:4px 4px 0 var(--yellow),4px 4px 0 3px var(--ink)}
-.rs-step.invalid{border-color:#B3261E;background:#FFF1EE}
-.rs-step.invalid textarea{border-color:#B3261E}
-.rs-sub{font-size:13px;font-weight:700;color:var(--muted)}
-.rs-count{font-size:13px;color:var(--muted);text-align:right}
-.rs-privacy{display:flex;gap:10px;align-items:flex-start;border:2px solid var(--ink);border-radius:12px;padding:12px 14px;background:var(--mint);font-size:14px;line-height:1.6}
-.rs-privacy b{flex:none}
-.chips.multi .chip[aria-pressed="true"]::before{content:"✓ "}
-@media (max-width:620px){
-  .rs-step{padding:14px;gap:10px;box-shadow:3px 3px 0 var(--ink)}
-  .rs-step .step-label{font-size:16px}
-  .chips{gap:8px}
-  .chips.single .chip,.chips.multi .chip{flex:1 1 auto;justify-content:center;text-align:center}
-}
 
-/* ---------- V2.3 五大功能步驟表單（沿用高情商回覆救援的樣式） ---------- */
-#flowSteps{display:contents}
-.rs-line{width:100%;min-width:0;border:var(--bd);border-radius:12px;background:var(--cream);padding:12px 14px;font-size:16px;line-height:1.6;transition:box-shadow .12s,background .12s}
-.rs-line:focus{outline:none;background:var(--paper);box-shadow:4px 4px 0 var(--yellow),4px 4px 0 3px var(--ink)}
-.rs-step.invalid .rs-line{border-color:#B3261E}
-.rs-safety{display:flex;gap:10px;align-items:flex-start;border:2px solid var(--ink);border-radius:12px;padding:12px 14px;background:var(--coral);font-size:14px;line-height:1.6}
-.rs-safety b:first-child{flex:none}
-.chip{overflow-wrap:anywhere}
+
 </style>
 </head>
 <body>
@@ -564,120 +486,13 @@ a.tool-card-btn{text-decoration:none}
       </div>
 
       <div id="toolGrid">
-        <div class="tool-grid" id="cards"><!-- V2.4.2：先放好靜態卡片讓搜尋引擎讀得到，載入後程式會重新產生同樣內容 --><article class="tool-card" id="tool-reply" data-type="reply"><span class="tool-go"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" stroke="#202020" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"></path></svg></span><span class="tool-icon" style="--c:#FFD84D"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M5 7h22v14H14l-6 5v-5H5z" fill="#fff" stroke="#202020" stroke-width="2.8" stroke-linejoin="round"></path><circle cx="11" cy="14" r="1.8" fill="#202020"></circle><circle cx="16" cy="14" r="1.8" fill="#202020"></circle><circle cx="21" cy="14" r="1.8" fill="#202020"></circle></svg></span><h3><a class="tool-card-btn" href="/reply/">高情商回覆救援</a></h3><p>訊息打了又刪？別讓一則訊息消耗你半天的腦容量。</p><span class="tool-tags"><span>已讀壓力</span><span>群組訊息</span><span>客戶回覆</span></span></article><article class="tool-card" id="tool-refuse" data-type="refuse"><span class="tool-go"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" stroke="#202020" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"></path></svg></span><span class="tool-icon" style="--c:#FFAD9F"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M10 15V8a2 2 0 0 1 4 0v6V6a2 2 0 0 1 4 0v8V8a2 2 0 0 1 4 0v10c0 5-3 8-8 8-3 0-5-1.5-6.5-4L5 17a2 2 0 0 1 3.4-2z" fill="#fff" stroke="#202020" stroke-width="2.6" stroke-linejoin="round"></path></svg></span><h3><a class="tool-card-btn" href="/refusal/">不知道怎麼拒絕</a></h3><p>不想答應，不代表你是壞人。</p><span class="tool-tags"><span>借錢</span><span>加班</span><span>推銷</span></span></article><article class="tool-card" id="tool-work" data-type="work"><span class="tool-go"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" stroke="#202020" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"></path></svg></span><span class="tool-icon" style="--c:#C5DFB5"><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="4" y="10" width="24" height="17" rx="3" fill="#fff" stroke="#202020" stroke-width="2.8"></rect><path d="M12 10V7a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v3M4 17h24" stroke="#202020" stroke-width="2.8" fill="none"></path></svg></span><h3><a class="tool-card-btn" href="/workplace/">職場生存指南</a></h3><p>上班已經夠累了，別再讓職場鳥事消耗你。</p><span class="tool-tags"><span>主管交辦</span><span>談加薪</span><span>考慮離職</span></span></article><article class="tool-card" id="tool-love" data-type="love"><span class="tool-go"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" stroke="#202020" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"></path></svg></span><span class="tool-icon" style="--c:#FFAD9F"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 27S4 20 4 12a6 6 0 0 1 12-2 6 6 0 0 1 12 2c0 8-12 15-12 15z" fill="#fff" stroke="#202020" stroke-width="2.8" stroke-linejoin="round"></path><path d="M16 10l-2 6h4l-2 5" stroke="#202020" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"></path></svg></span><h3><a class="tool-card-btn" href="/relationship/">感情問題整理</a></h3><p>先別急著腦補，讓我們把事情想清楚。</p><span class="tool-tags"><span>已讀不回</span><span>曖昧</span><span>冷戰</span></span></article><article class="tool-card" id="tool-choice" data-type="choice"><span class="tool-go"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" stroke="#202020" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"></path></svg></span><span class="tool-icon" style="--c:#FFD84D"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 28V17M16 17L8 8M16 17l8-9" stroke="#202020" stroke-width="2.8" fill="none" stroke-linecap="round"></path><circle cx="7" cy="7" r="4" fill="#fff" stroke="#202020" stroke-width="2.6"></circle><circle cx="25" cy="7" r="4" fill="#fff" stroke="#202020" stroke-width="2.6"></circle></svg></span><h3><a class="tool-card-btn" href="/decision/">選擇困難症</a></h3><p>A 跟 B 想了 47 遍？這次有條理地想。</p><span class="tool-tags"><span>換工作</span><span>搬家</span><span>要不要買</span></span></article><article class="tool-card" id="tool-write" data-type="write"><span class="tool-go"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" stroke="#202020" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"></path></svg></span><span class="tool-icon" style="--c:#C5DFB5"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M6 26l2-7L21 6l5 5-13 13z" fill="#fff" stroke="#202020" stroke-width="2.8" stroke-linejoin="round"></path><path d="M18 9l5 5M6 26h20" stroke="#202020" stroke-width="2.6" stroke-linecap="round"></path></svg></span><h3><a class="tool-card-btn" href="/writing/">幫我寫點東西</a></h3><p>腦袋有想法，文字卻卡住？交給我。</p><span class="tool-tags"><span>LINE 訊息</span><span>Email</span><span>社群貼文</span></span></article></div>
+        <div class="tool-grid" id="cards"><!-- 六大功能卡片：V2.4.3 C 起直接寫在 HTML 裡（搜尋引擎讀得到），要改卡片文字就改這裡 --><article class="tool-card" id="tool-reply" data-type="reply"><span class="tool-go"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" stroke="#202020" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"></path></svg></span><span class="tool-icon" style="--c:#FFD84D"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M5 7h22v14H14l-6 5v-5H5z" fill="#fff" stroke="#202020" stroke-width="2.8" stroke-linejoin="round"></path><circle cx="11" cy="14" r="1.8" fill="#202020"></circle><circle cx="16" cy="14" r="1.8" fill="#202020"></circle><circle cx="21" cy="14" r="1.8" fill="#202020"></circle></svg></span><h3><a class="tool-card-btn" href="/reply/">高情商回覆救援</a></h3><p>訊息打了又刪？別讓一則訊息消耗你半天的腦容量。</p><span class="tool-tags"><span>已讀壓力</span><span>群組訊息</span><span>客戶回覆</span></span></article><article class="tool-card" id="tool-refuse" data-type="refuse"><span class="tool-go"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" stroke="#202020" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"></path></svg></span><span class="tool-icon" style="--c:#FFAD9F"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M10 15V8a2 2 0 0 1 4 0v6V6a2 2 0 0 1 4 0v8V8a2 2 0 0 1 4 0v10c0 5-3 8-8 8-3 0-5-1.5-6.5-4L5 17a2 2 0 0 1 3.4-2z" fill="#fff" stroke="#202020" stroke-width="2.6" stroke-linejoin="round"></path></svg></span><h3><a class="tool-card-btn" href="/refusal/">不知道怎麼拒絕</a></h3><p>不想答應，不代表你是壞人。</p><span class="tool-tags"><span>借錢</span><span>加班</span><span>推銷</span></span></article><article class="tool-card" id="tool-work" data-type="work"><span class="tool-go"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" stroke="#202020" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"></path></svg></span><span class="tool-icon" style="--c:#C5DFB5"><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="4" y="10" width="24" height="17" rx="3" fill="#fff" stroke="#202020" stroke-width="2.8"></rect><path d="M12 10V7a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v3M4 17h24" stroke="#202020" stroke-width="2.8" fill="none"></path></svg></span><h3><a class="tool-card-btn" href="/workplace/">職場生存指南</a></h3><p>上班已經夠累了，別再讓職場鳥事消耗你。</p><span class="tool-tags"><span>主管交辦</span><span>談加薪</span><span>考慮離職</span></span></article><article class="tool-card" id="tool-love" data-type="love"><span class="tool-go"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" stroke="#202020" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"></path></svg></span><span class="tool-icon" style="--c:#FFAD9F"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 27S4 20 4 12a6 6 0 0 1 12-2 6 6 0 0 1 12 2c0 8-12 15-12 15z" fill="#fff" stroke="#202020" stroke-width="2.8" stroke-linejoin="round"></path><path d="M16 10l-2 6h4l-2 5" stroke="#202020" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"></path></svg></span><h3><a class="tool-card-btn" href="/relationship/">感情問題整理</a></h3><p>先別急著腦補，讓我們把事情想清楚。</p><span class="tool-tags"><span>已讀不回</span><span>曖昧</span><span>冷戰</span></span></article><article class="tool-card" id="tool-choice" data-type="choice"><span class="tool-go"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" stroke="#202020" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"></path></svg></span><span class="tool-icon" style="--c:#FFD84D"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 28V17M16 17L8 8M16 17l8-9" stroke="#202020" stroke-width="2.8" fill="none" stroke-linecap="round"></path><circle cx="7" cy="7" r="4" fill="#fff" stroke="#202020" stroke-width="2.6"></circle><circle cx="25" cy="7" r="4" fill="#fff" stroke="#202020" stroke-width="2.6"></circle></svg></span><h3><a class="tool-card-btn" href="/decision/">選擇困難症</a></h3><p>A 跟 B 想了 47 遍？這次有條理地想。</p><span class="tool-tags"><span>換工作</span><span>搬家</span><span>要不要買</span></span></article><article class="tool-card" id="tool-write" data-type="write"><span class="tool-go"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" stroke="#202020" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"></path></svg></span><span class="tool-icon" style="--c:#C5DFB5"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M6 26l2-7L21 6l5 5-13 13z" fill="#fff" stroke="#202020" stroke-width="2.8" stroke-linejoin="round"></path><path d="M18 9l5 5M6 26h20" stroke="#202020" stroke-width="2.6" stroke-linecap="round"></path></svg></span><h3><a class="tool-card-btn" href="/writing/">幫我寫點東西</a></h3><p>腦袋有想法，文字卻卡住？交給我。</p><span class="tool-tags"><span>LINE 訊息</span><span>Email</span><span>社群貼文</span></span></article></div>
         <div class="notice">
           <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="#FFD84D" stroke="#202020" stroke-width="2.5"/><path d="M12 7v6M12 16.5v.5" stroke="#202020" stroke-width="2.8" stroke-linecap="round"/></svg>
           <p><b>先說清楚：</b>這裡是「AI 指令產生工具」，網站本身還沒有直接串接 AI。我們會幫你把問題整理成一段好用的指令，你再複製貼到 ChatGPT（或其他 AI 工具）取得回答。</p>
         </div>
       </div>
 
-      <div id="workspace" class="workspace" hidden>
-        <div class="ws-head" id="wsHead">
-          <div class="tool-icon" id="wsIcon"></div>
-          <div class="ws-title">
-            <h3 id="wsTitle">功能名稱</h3>
-            <p id="wsIntro">說明</p>
-          </div>
-          <button class="btn small white" type="button" id="backTop">
-            <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H6M11 6l-6 6 6 6" stroke="#202020" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            返回功能列表
-          </button>
-        </div>
-
-        <form class="ws-body" id="toolForm" novalidate>
-          <div class="ai-badge"><b>提醒</b><span id="aiBadgeText">這是 AI 指令產生器，不會直接回答你。按下「產生 AI 指令」後，複製指令貼到 ChatGPT 就能得到建議。請不要輸入身分證字號、密碼、地址等個人敏感資料。</span></div>
-
-          <!-- V2.3：02～06 功能的步驟表單由程式產生，每個功能各自獨立 -->
-          <div id="flowSteps"></div>
-
-          <!-- V2.2：高情商回覆救援專用的 6 步驟表單 -->
-          <div class="steps-wrap" id="replySteps" hidden>
-            <div class="rs-privacy">
-              <b>🔒</b>
-              <span>請用「A、主管、他」代替真名，<b>不要輸入真實姓名、電話、帳號、密碼</b>或其他敏感個資。你填的內容只在你的瀏覽器裡組成指令，不會傳到任何伺服器或分析工具。</span>
-            </div>
-
-            <div class="rs-step" id="rsWho">
-              <div class="step-label"><span class="step-num">STEP 01</span>對方是誰？<span class="tag-req">必填</span></div>
-              <div class="chips single" id="whoChips" role="group" aria-label="對方是誰"></div>
-              <input type="text" id="whoOther" maxlength="30" autocomplete="off" placeholder="簡單說一下是誰，例如：房東、前任、學生家長（選填）" hidden aria-label="其他身分說明">
-            </div>
-
-            <div class="rs-step" id="rsMsg">
-              <div class="step-label"><span class="step-num">STEP 02</span>對方說了什麼？<span class="tag-req">必填</span></div>
-              <label for="rsMsgText" class="rs-hint">直接貼上對方的原文最準。不知道怎麼開始？點一個常見情境帶入範例：</label>
-              <div class="chips examples" id="exampleChips" role="group" aria-label="常見情境範例"></div>
-              <textarea id="rsMsgText" maxlength="1500" placeholder="例如：「這週末有空嗎？想約你吃個飯～」"></textarea>
-              <div class="rs-count"><span id="rsMsgCount">0</span> / 1500 字</div>
-            </div>
-
-            <div class="rs-step" id="rsMind">
-              <div class="step-label"><span class="step-num">STEP 03</span>你內心真正的想法？<span class="tag-opt">選填・建議寫</span></div>
-              <label for="rsMindText" class="rs-hint">寫越真實，回覆越像你。AI 只會用你寫的內容，不會幫你編理由。</label>
-              <div class="chips adds" id="mindChips" role="group" aria-label="快速加入常見想法"></div>
-              <textarea id="rsMindText" maxlength="800" placeholder="例如：其實我對他有好感，但這週末要回老家，不想讓他覺得我在拒絕他。"></textarea>
-            </div>
-
-            <div class="rs-step" id="rsGoal">
-              <div class="step-label"><span class="step-num">STEP 04</span>你希望達成什麼目的？<span class="tag-req">必填</span><span class="rs-sub">可複選</span></div>
-              <div class="chips multi" id="goalChips" role="group" aria-label="希望達成的目的（可複選）"></div>
-            </div>
-
-            <div class="rs-step" id="rsStyle">
-              <div class="step-label"><span class="step-num">STEP 05</span>選擇回覆風格<span class="tag-req">必填</span><span class="rs-sub">已預選，可更換</span></div>
-              <div class="chips single" id="styleChips" role="group" aria-label="回覆風格"></div>
-            </div>
-
-            <div class="rs-step" id="rsLen">
-              <div class="step-label"><span class="step-num">STEP 06</span>希望回覆多長？<span class="tag-req">必填</span><span class="rs-sub">已預選，可更換</span></div>
-              <div class="chips single" id="lenChips" role="group" aria-label="回覆長度"></div>
-            </div>
-          </div>
-
-          <div class="form-error" id="formError" role="alert" hidden></div>
-
-          <div class="ws-actions">
-            <button class="btn big" type="submit" id="makeBtn">
-              <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.4 6.6L21 11l-6.6 2.4L12 20l-2.4-6.6L3 11l6.6-2.4z" fill="#202020"/></svg>
-              產生 AI 指令
-            </button>
-            <button class="btn white" type="button" id="exampleBtn">填入完整範例</button>
-            <span class="spacer"></span>
-            <button class="btn white" type="button" id="resetBtn">重新填寫</button>
-          </div>
-        </form>
-
-        <div class="output" id="output" hidden>
-          <div class="output-head">
-            <h4>你的專屬 AI 指令完成了</h4>
-            <span class="tip">可以直接在框框裡修改內容</span>
-          </div>
-          <label for="promptOut" class="tip" style="position:absolute;left:-9999px">產生的 AI 指令</label>
-          <textarea id="promptOut" spellcheck="false"></textarea>
-          <div class="ws-actions">
-            <button class="btn" type="button" id="copyBtn">
-              <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="12" height="13" rx="2" fill="none" stroke="#202020" stroke-width="2.5"/><path d="M16 8V5a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v11a2 2 0 0 0 2 2h2" fill="none" stroke="#202020" stroke-width="2.5"/></svg>
-              <span id="copyLabel">一鍵複製指令</span>
-            </button>
-            <a class="btn ink" id="openGpt" href="https://chatgpt.com/" target="_blank" rel="noopener noreferrer">
-              複製並開啟 ChatGPT
-              <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8" stroke="#FFD84D" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            </a>
-            <span class="spacer"></span>
-            <button class="btn white small" type="button" id="resetBtn2">重新填寫</button>
-            <button class="btn white small" type="button" id="backBtn2">返回功能列表</button>
-          </div>
-          <div class="howto-mini">
-            <div>① 按「一鍵複製指令」</div>
-            <div>② 打開 ChatGPT 對話框</div>
-            <div>③ 貼上、送出，等軍師開講</div>
-          </div>
-          <p class="privacy-line">
-            <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" style="flex:none;margin-top:3px"><path d="M12 2l8 3v6c0 5-3.5 9-8 11-4.5-2-8-6-8-11V5z" fill="#C5DFB5" stroke="#202020" stroke-width="2"/></svg>
-            你填的內容只在這個瀏覽器裡組成指令，不會傳到我們的伺服器或任何分析工具。按「複製並開啟 ChatGPT」只會打開 ChatGPT 首頁，不會自動送出內容；你貼上之後，資料會依該平台的隱私政策處理。
-          </p>
-        </div>
-      </div>
     </div>
   </section>
 
@@ -841,745 +656,33 @@ a.tool-card-btn{text-decoration:none}
     </div>
     <div class="copyright">
       <span>© 2026 AI 人生解答所 Life SOS</span>
-      <span>Version 2.4.3 B</span>
+      <span>Version 2.4.3 C</span>
     </div>
   </div>
 </footer>
 
-<div class="toast" id="toast" role="status" aria-live="polite"></div>
 
 <script>
 (function(){
   "use strict";
 
-  /* ---------- 圖示 ---------- */
-  var ICONS = {
-    reply:'<svg viewBox="0 0 32 32" aria-hidden="true"><path d="M5 7h22v14H14l-6 5v-5H5z" fill="#fff" stroke="#202020" stroke-width="2.8" stroke-linejoin="round"/><circle cx="11" cy="14" r="1.8" fill="#202020"/><circle cx="16" cy="14" r="1.8" fill="#202020"/><circle cx="21" cy="14" r="1.8" fill="#202020"/></svg>',
-    refuse:'<svg viewBox="0 0 32 32" aria-hidden="true"><path d="M10 15V8a2 2 0 0 1 4 0v6V6a2 2 0 0 1 4 0v8V8a2 2 0 0 1 4 0v10c0 5-3 8-8 8-3 0-5-1.5-6.5-4L5 17a2 2 0 0 1 3.4-2z" fill="#fff" stroke="#202020" stroke-width="2.6" stroke-linejoin="round"/></svg>',
-    work:'<svg viewBox="0 0 32 32" aria-hidden="true"><rect x="4" y="10" width="24" height="17" rx="3" fill="#fff" stroke="#202020" stroke-width="2.8"/><path d="M12 10V7a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v3M4 17h24" stroke="#202020" stroke-width="2.8" fill="none"/></svg>',
-    love:'<svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 27S4 20 4 12a6 6 0 0 1 12-2 6 6 0 0 1 12 2c0 8-12 15-12 15z" fill="#fff" stroke="#202020" stroke-width="2.8" stroke-linejoin="round"/><path d="M16 10l-2 6h4l-2 5" stroke="#202020" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>',
-    choice:'<svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 28V17M16 17L8 8M16 17l8-9" stroke="#202020" stroke-width="2.8" fill="none" stroke-linecap="round"/><circle cx="7" cy="7" r="4" fill="#fff" stroke="#202020" stroke-width="2.6"/><circle cx="25" cy="7" r="4" fill="#fff" stroke="#202020" stroke-width="2.6"/></svg>',
-    write:'<svg viewBox="0 0 32 32" aria-hidden="true"><path d="M6 26l2-7L21 6l5 5-13 13z" fill="#fff" stroke="#202020" stroke-width="2.8" stroke-linejoin="round"/><path d="M18 9l5 5M6 26h20" stroke="#202020" stroke-width="2.6" stroke-linecap="round"/></svg>'
-  };
-  var ARROW = '<svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" stroke="#202020" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>';
-
-  /* ---------- 六大功能設定（卡片與標題）----------
-     V2.4.3 B：六大功能都有自己的獨立頁面（href），點卡片會直接前往該頁。
-     下方 FLOWS 與高情商回覆的表單程式暫時保留在首頁當備份，沒有入口、不會顯示，
-     之後抽出共用 CSS / JS 時再一起整理。 */
+  /* V2.4.3 C：首頁程式精簡版。
+     六大功能都已經有自己的獨立頁面，首頁只負責：
+     1. 功能卡片（卡片本身寫在 HTML 裡，點了直接換頁）
+     2. 舊網址轉址（例如 /#tool-reply 自動轉到 /reply/）
+     3. 大腦角色互動、手機選單、頁內平滑捲動
+     原本留在首頁當備份的舊表單程式已移除，完整備份在 V2.4.3 B 的 zip 裡。 */
   var TOOLS = {
-    reply:{
-      name:"高情商回覆救援", card:"高情商回覆救援", color:"#FFD84D", href:"/reply/",
-      desc:"訊息打了又刪？別讓一則訊息消耗你半天的腦容量。",
-      tags:["已讀壓力","群組訊息","客戶回覆"],
-      intro:"訊息打了又刪？別讓一則訊息消耗你半天的腦容量。跟著 6 個步驟點一點，就能拿到一段專屬 AI 指令。"
-    },
-    refuse:{
-      name:"不知道怎麼拒絕", card:"不知道怎麼拒絕", color:"#FFAD9F", href:"/refusal/",
-      desc:"不想答應，不代表你是壞人。",
-      tags:["借錢","加班","推銷"],
-      intro:"不想答應，不代表你是壞人。點選對方是誰、擔心什麼，幫你把拒絕說得清楚又不傷感情。"
-    },
-    work:{
-      name:"職場生存指南", card:"職場生存指南", color:"#C5DFB5", href:"/workplace/",
-      desc:"上班已經夠累了，別再讓職場鳥事消耗你。",
-      tags:["主管交辦","談加薪","考慮離職"],
-      intro:"上班已經夠累了，別再讓職場鳥事消耗你。先看清局勢，再決定怎麼出招。"
-    },
-    love:{
-      name:"感情問題整理", card:"感情問題整理", color:"#FFAD9F", href:"/relationship/",
-      desc:"先別急著腦補，讓我們把事情想清楚。",
-      tags:["已讀不回","曖昧","冷戰"],
-      intro:"先別急著腦補，讓我們把事情想清楚。分清楚事實和猜測，再決定怎麼溝通。"
-    },
-    choice:{
-      name:"選擇困難症", card:"選擇困難症", color:"#FFD84D", href:"/decision/",
-      desc:"A 跟 B 想了 47 遍？這次有條理地想。",
-      tags:["換工作","搬家","要不要買"],
-      intro:"A 跟 B 想了 47 遍？這次有條理地想。把選項、在意的事和風險攤開來比。"
-    },
-    write:{
-      name:"幫我寫點東西", card:"幫我寫點東西", color:"#C5DFB5", href:"/writing/",
-      desc:"腦袋有想法，文字卻卡住？交給我。",
-      tags:["LINE 訊息","Email","社群貼文"],
-      intro:"腦袋有想法，文字卻卡住？交給我。說清楚寫給誰、想達成什麼，拿到可以直接貼上的文字。"
-    }
+    reply:"/reply/", refuse:"/refusal/", work:"/workplace/",
+    love:"/relationship/", choice:"/decision/", write:"/writing/"
   };
-  var ORDER = ["reply","refuse","work","love","choice","write"];
-
-  var state = {tool:null, prompt:""};
-  var BADGE_REPLY = "本站目前提供的是「AI 指令」，不會直接幫你回覆。填完 6 個步驟按「產生 AI 指令」，再複製貼到 ChatGPT，才會拿到 3 種可以直接用的回覆和軍師首選。";
   var $ = function(id){ return document.getElementById(id); };
-
-  /* ---------- 小工具 ---------- */
-  function esc(s){ return String(s).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];}); }
-  var toastTimer;
-  function toast(msg){
-    var t=$("toast"); t.textContent=msg; t.classList.add("show");
-    clearTimeout(toastTimer); toastTimer=setTimeout(function(){t.classList.remove("show");},2200);
-  }
   function scrollToEl(el){ if(el) el.scrollIntoView({behavior:"smooth",block:"start"}); }
-  function pad(n){ return n<10 ? "0"+n : String(n); }
-  function each(list,fn){ Array.prototype.forEach.call(list,fn); }
 
-  /* ---------- V2.3 共用的回答規則 ---------- */
-  var NO_FACT = "不要替我編造理由、立場、承諾或不存在的事實；我沒提到的事不要寫進去。如果需要我補資訊，請用「〔這裡填……〕」這種空格讓我自己填。";
-  function rules(extra){
-    var r=["使用台灣繁體中文和自然口語，像真人說話，不要有 AI 腔或翻譯腔。","避免說教、空泛安慰和過度正式的用語。",NO_FACT,"不要武斷推測任何人的動機；需要解讀時請用「可能」，並保留不同解讀的空間。"];
-    r=r.concat(extra||[]);
-    r.push("如果資訊不足，請明確說出你做了哪些假設，或在最後列出最多 2 個需要我確認的問題。");
-    return "【回答規則】\n"+r.map(function(s){return "- "+s;}).join("\n");
-  }
-  function orNone(v,txt){ return v ? v : (txt || "（我沒有特別說明）"); }
-  function list(arr){ return arr.join("、"); }
-  var ADVISOR = {
-    options:["溫和陪伴","理性直白","嘴砲軍師"],
-    desc:{
-      "溫和陪伴":"溫和陪伴：語氣溫暖，先接住我的情緒，再給建議",
-      "理性直白":"理性直白：直接講重點，條理清楚、不繞圈子",
-      "嘴砲軍師":"嘴砲軍師：先用一兩句幽默吐槽讓我放鬆，再認真給理性建議（吐槽不能針對我或任何人的人格）"
-    }
-  };
-
-  /* ---------- V2.3 五大功能的步驟、範例與指令邏輯 ---------- */
-  var FLOWS = {
-    /* ===== 02 拒絕困難症急救站 ===== */
-    refuse:{
-      gets:"情境分析、三種拒絕話術、軍師首選，以及對方追問時的應對",
-      steps:[
-        {id:"who",type:"single",title:"對方是誰？",req:true,options:["朋友","同事","主管","家人","親戚","另一半","客戶","不熟的人","其他"],other:true,otherPh:"簡單說一下是誰，例如：房東、學長姐（選填）"},
-        {id:"req",type:"text",title:"對方提出了什麼要求？",req:true,examples:true,maxlen:1000,count:true,hint:"把對方怎麼說的寫下來，名字用 A、B 代替。點一個常見情境帶入範例：",ph:"例如：朋友問我能不能先借他三萬，下個月還。"},
-        {id:"why",type:"text",title:"不想答應的原因",req:false,maxlen:600,hint:"不寫也沒關係，沒有理由也有權利拒絕。AI 只會用你寫的原因，不會幫你編。",adds:["時間真的排不開","預算有限","身體很累需要休息","這不是我的責任","上次幫忙沒被珍惜","單純不想"],ph:"例如：這個月房租剛繳完，手邊沒有多餘的錢。"},
-        {id:"fear",type:"multi",title:"你最擔心的後果是？",req:true,options:["對方不開心","關係變差","被說小氣或不合群","影響工作評價","被一直追問","自己會內疚"]},
-        {id:"keep",type:"single",title:"希望和對方維持什麼關係？",req:true,def:"維持原本的好關係",options:["維持原本的好關係","表面和平就好","保持一點距離","關係不重要"]},
-        {id:"firm",type:"single",title:"拒絕要多堅定？",req:true,def:"明確但客氣",options:["委婉，保留空間","明確但客氣","堅定，不再討論"],
-          desc:{"委婉，保留空間":"委婉，保留空間：拒絕這次，但讓對方知道不是針對他","明確但客氣":"明確但客氣：清楚說不，態度保持禮貌","堅定，不再討論":"堅定，不再討論：清楚拒絕，不給「下次再說」等模糊空間，也不提供替代方案"}},
-        {id:"tone",type:"single",title:"回覆語氣",req:true,def:"高情商",options:["溫柔體貼","高情商","幽默化解","冷靜俐落","專業得體"],
-          desc:{"溫柔體貼":"溫柔體貼：語氣溫暖，讓對方感覺被在乎","高情商":"高情商：照顧對方面子，同時清楚表達我的立場","幽默化解":"幽默化解：輕鬆帶點俏皮，但不輕浮、不拿對方開玩笑","冷靜俐落":"冷靜俐落：簡潔直接，不帶情緒","專業得體":"專業得體：適合工作場合，禮貌清楚但不像公文"}}
-      ],
-      examples:[
-        {label:"朋友借錢",v:{who:"朋友",req:"朋友傳訊息說：「最近手頭有點緊，可以先借我三萬嗎？下個月發薪水就還你。」他之前借過一次，拖了半年才還。",fear:["關係變差","被說小氣或不合群"]}},
-        {label:"主管要求加班",v:{who:"主管",req:"主管週五下午問：「這週六可以來公司加班趕一下專案嗎？」我週六早就約好要陪家人。",fear:["影響工作評價"]}},
-        {label:"同事請託",v:{who:"同事",req:"同事又來拜託：「可以幫我整理這份報表嗎？我今天真的忙不過來。」這個月已經第四次了，我自己的工作也做不完。",fear:["關係變差","被一直追問"]}},
-        {label:"親友推銷",v:{who:"親戚",req:"阿姨私訊推薦保健食品：「這個很好喔，你先買一盒試試看，算你便宜。」之前已經拒絕過一次。",fear:["對方不開心","被一直追問"]}},
-        {label:"聚餐邀約",v:{who:"同事",req:"同事在群組約週五下班聚餐唱歌，大家都說好，我那天只想回家休息。",fear:["被說小氣或不合群"]}},
-        {label:"不合理要求",v:{who:"客戶",req:"客戶在合約範圍外要求免費多做兩版設計，還說：「這個很簡單吧，順手幫一下。」",fear:["影響工作評價","關係變差"]}}
-      ],
-      sample:{who:"朋友",req:"朋友傳訊息說：「最近手頭有點緊，可以先借我三萬嗎？下個月發薪水就還你。」他之前借過一次，拖了半年才還。",why:"這個月房租和卡費剛繳完，手邊沒有多餘的錢；上次借他的錢也拖很久才還，我不想再有一樣的壓力。",fear:["關係變差","被說小氣或不合群"],keep:"維持原本的好關係",firm:"明確但客氣",tone:"高情商"},
-      build:function(v,d){
-        var p="你是「AI 人生解答所」的拒絕軍師：外表幽默、內在理性，很懂台灣人說話的分寸。我想拒絕一個要求，但不想變成壞人。請幫我整理界線，並給我可以直接傳送的拒絕說法。\n\n";
-        p+="【我的狀況】\n";
-        p+="・對方是："+v.who+"\n";
-        p+="・對方提出的要求：\n「"+v.req+"」\n";
-        p+="・我不想答應的原因："+orNone(v.why,"（我沒有說明原因。請不要替我編理由；拒絕不一定需要理由，如果話術需要理由，請用〔這裡填你的真實原因〕留空格。）")+"\n";
-        p+="・我最擔心的後果："+list(v.fear)+"\n";
-        p+="・我希望和對方維持的關係："+v.keep+"\n";
-        p+="・拒絕的堅定程度："+d.firm+"\n";
-        p+="・回覆語氣："+d.tone+"\n\n";
-        p+="【請依照以下格式回答】\n";
-        p+="1. 情境與界線分析（3～4 句）：這個要求哪裡讓我為難、我的界線在哪裡、這次拒絕要守住的重點，並說明怎麼降低我擔心的「"+list(v.fear)+"」。\n";
-        p+="2. 三種拒絕話術（可以直接複製傳送）：\n";
-        p+="   - 三種要採取不同的策略（例如：直接明確拒絕、先同理再拒絕、提出我做得到的替代方案），在標題寫出策略名稱。\n";
-        p+="   - 三種都要符合我選的堅定程度「"+v.firm+"」和語氣「"+v.tone+"」。\n";
-        p+="   - 每則話術單獨放一段，不加多餘說明，方便我直接複製；下方用一句話說明適合的時機。\n";
-        p+="3. 軍師首選：從三種話術中推薦一個最符合我目的（希望「"+v.keep+"」、最擔心「"+list(v.fear)+"」）的版本，用 2～3 句說明原因。\n";
-        p+="4. 對方繼續要求時：提供 2 句應對說法（例如對方追問、說「只是小事」、用情緒施壓），語氣和前面一致，不翻臉也不退讓。\n";
-        p+="5. 避免誤解的提醒：指出一種最容易讓對方誤以為「還有機會」或「我在生氣」的說法，並告訴我怎麼避免。\n\n";
-        p+=rules(["替代方案只能是我做得到的事；我沒提到能提供什麼，就用〔〕讓我自己填，不要替我承諾。","不要過度道歉，也不要把拒絕說成我的錯。"]);
-        return p;
-      }
-    },
-
-    /* ===== 03 職場生存指南：V2.4.3 A 起搬到獨立頁面 /workplace/（workplace/index.html），首頁不再重複放一份 ===== */
-
-    /* ===== 04 感情清醒指南 ===== */
-    love:{
-      gets:"感受整理、事實與猜測、不同可能性、要確認的問題、溝通話術和下一步",
-      safety:true,
-      steps:[
-        {id:"rel",type:"single",title:"你們目前的關係",req:true,options:["曖昧中","交往中","同居或已婚","剛分手","單方面喜歡","其他"],other:true,otherPh:"簡單說明一下（選填）"},
-        {id:"story",type:"text",title:"發生了什麼事？",req:true,examples:true,maxlen:1500,count:true,hint:"寫「發生了什麼」比寫「他變了」更有幫助：誰說了什麼、做了什麼、多久了。點一個常見情境帶入範例：",ph:"例如：他昨天已讀我的訊息，到現在快一天都沒回。"},
-        {id:"feel",type:"multi",title:"你現在的感受",req:true,options:["不安","委屈","生氣","難過","失望","焦慮","累了","困惑","還是很在乎"],note:"還有其他感受？可以補一句（選填）"},
-        {id:"care",type:"multi",title:"你最在意的是？",req:true,max:3,options:["對方在不在乎我","這段關係有沒有未來","溝通方式","信任感","相處時間","價值觀落差","我是不是想太多"]},
-        {id:"help",type:"multi",title:"希望得到什麼幫助？",req:true,def:["整理我的想法","教我怎麼開口"],options:["整理我的想法","看清不同可能性","教我怎麼開口","幫我想下一步"]},
-        {id:"voice",type:"single",title:"希望軍師怎麼跟你說話？",req:true,def:"溫和陪伴",options:ADVISOR.options,desc:ADVISOR.desc}
-      ],
-      examples:[
-        {label:"已讀不回",v:{rel:"曖昧中",story:"曖昧對象昨天晚上 8 點已讀我的訊息，到現在快一天都沒回。之前他通常一兩個小時內就會回。",feel:["不安","焦慮"],care:["對方在不在乎我","我是不是想太多"]}},
-        {label:"曖昧不明",v:{rel:"曖昧中",story:"認識三個月，每天聊天，也單獨出去吃過四次飯，但他從來沒說過我們是什麼關係，問他就轉移話題。",feel:["困惑","不安"],care:["這段關係有沒有未來"]}},
-        {label:"情侶吵架",v:{rel:"交往中",story:"因為我忘了回訊息，他說「你每次都這樣」，我覺得被冤枉也回了重話，最後兩個人都很不開心。",feel:["委屈","生氣"],care:["溝通方式"]}},
-        {label:"冷戰",v:{rel:"同居或已婚",story:"吵架後已經三天沒說話，他照常上下班，但回家都不跟我說話，我不知道該不該先開口。",feel:["難過","累了"],care:["溝通方式","對方在不在乎我"]}},
-        {label:"缺乏安全感",v:{rel:"交往中",story:"另一半最近常加班到很晚，訊息也比較少回，我會忍不住一直想他是不是在跟別人聊天。",feel:["不安","焦慮"],care:["信任感","我是不是想太多"]}},
-        {label:"價值觀不同",v:{rel:"交往中",story:"交往兩年，我想五年內存錢買房，他覺得及時行樂比較重要，每次談到錢就不歡而散。",feel:["失望","困惑"],care:["價值觀落差","這段關係有沒有未來"]}},
-        {label:"考慮分手",v:{rel:"交往中",story:"交往四年，最近一年常常吵架，也越來越沒話聊。我在想是不是該分開，但又捨不得。",feel:["累了","還是很在乎"],care:["這段關係有沒有未來"]}}
-      ],
-      sample:{rel:"交往中",story:"交往一年半。最近一個月他回訊息越來越慢，週末也常說要加班，上週我生日他只傳了一句生日快樂，沒有見面。",feel:["不安","委屈","還是很在乎"],feel_note:"有點生氣，但不想一開口就吵架",care:["對方在不在乎我","溝通方式"],help:["整理我的想法","教我怎麼開口"],voice:"溫和陪伴"},
-      build:function(v,d){
-        var p="你是「AI 人生解答所」的感情清醒軍師：外表幽默、內在理性，溫暖但不說教。請陪我把一段感情裡的狀況想清楚，先別急著下結論。\n\n";
-        p+="【我的狀況】\n";
-        p+="・目前的關係："+v.rel+"\n";
-        p+="・發生的事情：\n"+v.story+"\n";
-        p+="・我現在的感受："+list(v.feel)+(v.feel_note?"；"+v.feel_note:"")+"\n";
-        p+="・我最在意的是："+list(v.care)+"\n";
-        p+="・我希望得到的幫助："+list(v.help)+"\n";
-        p+="・你跟我說話的風格："+d.voice+"\n\n";
-        p+="【請依照以下格式回答】\n";
-        p+="1. 整理我的感受：用 2～3 句話說出我現在的感受，以及背後可能的需求。不要空泛安慰。\n";
-        p+="2. 已知事實 vs. 主觀猜測：把我描述的內容分成「已經發生的事實」和「我自己的猜測或解讀」兩部分列出。\n";
-        p+="3. 不同的可能性：列出 2～4 種可能的解讀，每種附上「如果是這樣，通常會看到什麼跡象」。不要判定哪一種一定是真的。\n";
-        p+="4. 需要進一步確認的問題：列出 2～3 個我可以觀察，或直接問對方的問題。\n";
-        p+="5. 溝通建議與話術：建議適合開口的時機，並提供 2～3 句可以直接說的話（用「我」開頭表達感受，避免指責）。\n";
-        p+="6. 可執行的下一步：給我 1～3 個這週就能做的具體行動。我特別需要「"+list(v.help)+"」，請在相關段落多著墨。\n\n";
-        p+=rules([
-          "不要診斷任何人的人格或心理疾病，也不要替對方貼標籤（例如自戀、渣、情緒勒索者），只描述行為和影響。",
-          "不要武斷判定對方愛不愛我、有沒有變心。",
-          "不要替我決定要不要分手；如果我在考慮分手，請幫我整理考量點，把決定權留給我。",
-          "安全優先：如果內容涉及暴力、威脅、跟蹤、控制或任何人身安全疑慮，請先提供安全建議與求助方向（台灣緊急狀況撥 110、家暴或性侵害可撥 113 保護專線、需要心理支持可撥 1925 安心專線），再談溝通。"
-        ]);
-        return p;
-      }
-    },
-
-    /* ===== 05 人生決策分析器 ===== */
-    choice:{
-      gets:"決策目標、選項比較表、短期與長期影響、有條件的建議和決策前確認清單",
-      steps:[
-        {id:"goal",type:"line",title:"你想做什麼決定？",req:true,examples:true,maxlen:80,hint:"一句話說出要決定的事。點一個常見情境帶入範例：",ph:"例如：要不要接受新公司的 offer"},
-        {id:"a",type:"line",title:"選項 A",req:true,maxlen:120,hint:"可以順便寫一兩個特點。",ph:"例如：留在現在的公司，穩定但三年沒加薪"},
-        {id:"b",type:"line",title:"選項 B",req:true,maxlen:120,ph:"例如：跳槽到新公司，月薪多 15%，但要重新適應"},
-        {id:"c",type:"line",title:"選項 C",req:false,maxlen:120,ph:"沒有第三個選項可以留空"},
-        {id:"care",type:"multi",title:"你最重視哪些考量？",req:true,max:3,options:["收入與財務","職涯發展","時間與自由","身心健康","家人與關係","興趣與成就感","穩定與安全","生活便利"],note:"想補充其他考量？（選填）"},
-        {id:"limit",type:"text",title:"預算、時間或其他限制",req:false,maxlen:600,hint:"有寫就會納入分析，沒有可以跳過。",adds:["預算有上限","一個月內要決定","要照顧家人","不能沒有收入"],ph:"例如：每月房租兩萬，存款大約可以撐六個月。"},
-        {id:"risk",type:"multi",title:"你最擔心的風險是？",req:true,options:["收入減少","做錯決定後悔","浪費錢","浪費時間","失去穩定","別人的眼光","能力跟不上"]},
-        {id:"voice",type:"single",title:"希望軍師怎麼跟你說話？",req:true,def:"理性直白",options:ADVISOR.options,desc:ADVISOR.desc}
-      ],
-      examples:[
-        {label:"是否換工作",v:{goal:"要不要接受新公司的 offer",a:"留在現在的公司：穩定、同事好相處，但三年沒加薪",b:"跳槽到新公司：月薪多 15%，但要重新適應、試用期 3 個月",care:["收入與財務","職涯發展","穩定與安全"],risk:["失去穩定","做錯決定後悔"]}},
-        {label:"是否購買商品",v:{goal:"要不要現在買新筆電",a:"現在買 4 萬元的新款",b:"舊筆電再撐一年，先存錢",care:["收入與財務","生活便利"],risk:["浪費錢"]}},
-        {label:"是否搬家",v:{goal:"要不要搬到公司附近住",a:"繼續住家裡：省房租，但通勤單程 1.5 小時",b:"在公司附近租套房：月租約 1.5 萬，通勤 15 分鐘",care:["時間與自由","收入與財務","家人與關係"],risk:["浪費錢","做錯決定後悔"]}},
-        {label:"是否進修",v:{goal:"要不要去讀研究所",a:"辭職全職讀兩年",b:"邊工作邊讀在職專班",c:"先不讀，改上線上課程",care:["職涯發展","收入與財務","時間與自由"],risk:["收入減少","浪費時間"]}},
-        {label:"是否開始副業",v:{goal:"要不要開始經營副業",a:"下班後接設計案，每週投入約 10 小時",b:"先不做副業，專心把本業做好",care:["收入與財務","身心健康","興趣與成就感"],risk:["能力跟不上","浪費時間"]}}
-      ],
-      sample:{goal:"要不要接受新公司的 offer",a:"留在現在的公司：穩定、同事好相處，但三年沒加薪",b:"跳槽到新公司：月薪多 15%，但要重新適應、試用期 3 個月",c:"",care:["職涯發展","收入與財務","穩定與安全"],care_note:"",limit:"每月房租兩萬，存款大約可以撐六個月；新公司要在兩週內回覆。",risk:["失去穩定","做錯決定後悔"],voice:"理性直白"},
-      build:function(v,d){
-        var opts=["A："+v.a,"B："+v.b]; if(v.c) opts.push("C："+v.c);
-        var p="你是「AI 人生解答所」的人生決策軍師：外表幽默、內在理性，擅長把複雜的人生問題變成清楚的選擇題。請幫我有條理地分析一個決定。\n\n";
-        p+="【我的決定】\n";
-        p+="・我想決定的事："+v.goal+"\n";
-        p+="・我的選項：\n"+opts.map(function(o){return "  - "+o;}).join("\n")+"\n";
-        p+="・我最重視的考量（依重要程度排列）："+list(v.care)+(v.care_note?"；另外也在意："+v.care_note:"")+"\n";
-        p+="・預算、時間或其他限制："+orNone(v.limit)+"\n";
-        p+="・我最擔心的風險："+list(v.risk)+"\n";
-        p+="・你跟我說話的風格："+d.voice+"\n\n";
-        p+="【請依照以下格式回答】\n";
-        p+="1. 決策目標：用 1～2 句話整理我真正想解決的問題。\n";
-        p+="2. 選項比較表：用表格比較每個選項，欄位包含「與我重視的考量符合程度」、「主要成本」、「主要風險」。符合程度只用「高／中／低」並附簡短理由，不要使用精確分數或百分比。\n";
-        p+="3. 各選項優缺點：每個選項各列 2～3 個優點與缺點。\n";
-        p+="4. 短期與長期影響：分別說明 3 個月內，以及 1～3 年後可能的影響。\n";
-        p+="5. 可能忽略的風險：提醒我 1～3 個容易忽略的風險或盲點，並回應我最擔心的「"+list(v.risk)+"」。\n";
-        p+="6. 有條件的建議：用「如果……，比較適合選……，因為……」的方式給建議，並說明在什麼條件下答案會改變。\n";
-        p+="7. 決策前確認清單：列出 3～5 個我做決定前應該先確認的事項，用可以打勾的清單呈現。\n\n";
-        p+=rules([
-          "不要捏造數據、市場行情、薪資水準或統計數字；需要外部資訊時，告訴我應該去查什麼、去哪裡查。",
-          "只根據我提供的資訊分析，不要使用缺乏依據的精確評分。",
-          "如果涉及重大醫療、法律或財務決策（例如手術、訴訟、大額投資或借貸），請提醒我諮詢醫師、律師或財務顧問等專業人士。",
-          "最後的決定交給我，不要替我拍板。"
-        ]);
-        return p;
-      }
-    },
-
-    /* ===== 06 文字代筆救援 ===== */
-    write:{
-      gets:"一份可直接使用的完整文字、兩份不同策略的替代版本，以及推薦原因",
-      steps:[
-        {id:"use",type:"single",title:"這段文字的用途",req:true,options:["LINE 訊息","Email","工作通知","客戶回覆","道歉訊息","感謝訊息","社群貼文","其他"],other:true,otherPh:"例如：卡片、自我介紹（選填）"},
-        {id:"reader",type:"single",title:"誰會讀到它？",req:true,options:["朋友","家人","另一半","主管","同事","客戶","社群粉絲","其他"],other:true,otherPh:"例如：房東、老師、全公司（選填）"},
-        {id:"content",type:"text",title:"你想傳達的內容",req:true,examples:true,maxlen:1500,count:true,hint:"用你自己的話寫重點就好，不用修飾。點一個常見情境帶入範例：",ph:"例如：想跟主管說專案會晚一週，原因是廠商延遲交貨。"},
-        {id:"aim",type:"multi",title:"希望達成什麼目的？",req:true,options:["把事情說清楚","讓對方採取行動","修復關係","表達感謝","留下好印象","吸引互動或購買"]},
-        {id:"tone",type:"single",title:"文字語氣",req:true,def:"自然親切",options:["自然親切","專業得體","溫暖真誠","幽默有梗","簡潔俐落","誠懇正式"]},
-        {id:"len",type:"single",title:"文字長度",req:true,def:"適中",options:["精簡","適中","完整"],
-          desc:{"精簡":"精簡：約 50 字以內","適中":"適中：約 100～200 字","完整":"完整：約 300 字左右，把事情說清楚但不囉嗦"}},
-        {id:"keep",type:"text",title:"必須保留的資訊",req:false,maxlen:600,hint:"日期、時間、金額、地點、連結等，會原封不動放進文字裡。",ph:"例如：週六日 12:00 開賣、售價 120 元"}
-      ],
-      examples:[
-        {label:"LINE 訊息",v:{use:"LINE 訊息",reader:"朋友",content:"想約很久沒見的大學朋友下個月聚餐，但太久沒聯絡，不知道怎麼開口才不會太突然。",aim:["讓對方採取行動"]}},
-        {label:"Email",v:{use:"Email",reader:"主管",content:"要跟主管報告專案進度會落後一週，原因是廠商延遲交貨，想說明目前的補救方式。",aim:["把事情說清楚"]}},
-        {label:"工作通知",v:{use:"工作通知",reader:"同事",content:"通知全部門下週三下午要進行系統維護，期間無法登入內部系統，請大家提前存檔。",aim:["把事情說清楚","讓對方採取行動"]}},
-        {label:"客戶回覆",v:{use:"客戶回覆",reader:"客戶",content:"客戶抱怨商品比預計晚三天送達，想誠懇道歉，並說明下次購物可以使用折扣。",aim:["修復關係"]}},
-        {label:"道歉訊息",v:{use:"道歉訊息",reader:"朋友",content:"上週好朋友生日我忘了，隔天才想起來，想好好道歉，不想只丟一句對不起。",aim:["修復關係"]}},
-        {label:"感謝訊息",v:{use:"感謝訊息",reader:"主管",content:"要離職了，想謝謝帶我三年的主管，教了我很多做簡報和跟客戶溝通的方法。",aim:["表達感謝","留下好印象"]}},
-        {label:"社群貼文",v:{use:"社群貼文",reader:"社群粉絲",content:"手作甜點店推出週末限定檸檬塔，一天只做 30 個，想寫得有點幽默、讓人想馬上來買。",aim:["吸引互動或購買"]}}
-      ],
-      sample:{use:"社群貼文",reader:"社群粉絲",content:"手作甜點店推出週末限定檸檬塔，一天只做 30 個，想寫得有點幽默、讓人想馬上來買。",aim:["吸引互動或購買"],tone:"幽默有梗",len:"精簡",keep:"售價 120 元、週六日 12:00 開賣、一天限量 30 個"},
-      build:function(v,d){
-        var p="你是「AI 人生解答所」的文字代筆軍師：很懂台灣人說話的分寸，寫出來的字像真人，不像 AI。請幫我寫一段文字。\n\n";
-        p+="【我的需求】\n";
-        p+="・文字用途："+v.use+"\n";
-        p+="・閱讀對象："+v.reader+"\n";
-        p+="・我想傳達的內容：\n"+v.content+"\n";
-        p+="・希望達成的目的："+list(v.aim)+"\n";
-        p+="・文字語氣："+d.tone+"\n";
-        p+="・文字長度："+d.len+"\n";
-        p+="・必須保留的資訊："+orNone(v.keep,"（沒有）")+"\n\n";
-        p+="【請依照以下格式回答】\n";
-        p+="1. 完整版本（可以直接複製使用）：一份完整、可以直接貼上的文字，不要在文字前後加說明。如果是 Email，請附上主旨。\n";
-        p+="2. 替代版本 A、B：兩份採取不同策略的版本（例如先講結論 vs. 先鋪陳情境、更簡短 vs. 更有溫度），並在標題寫出策略名稱。\n";
-        p+="3. 軍師推薦：從三份中推薦最能達成「"+list(v.aim)+"」的一份，用 2～3 句說明原因，以及什麼情況適合改用其他版本。\n\n";
-        p+=rules([
-          "必須保留的資訊要完整、正確地出現在每一個版本裡，不可改動數字或日期。",
-          "不要自行加入我沒提供的事實（例如日期、金額、名字、承諾、優惠），需要時用〔〕留空格。",
-          "避免冗長、制式的開頭和結尾（例如「希望這封信找到你一切安好」），也不要堆砌驚嘆號和表情符號（社群貼文可以適度使用）。",
-          "格式要符合用途：LINE 訊息像真人聊天、Email 有主旨和適當稱呼、社群貼文可以有吸睛開頭與 hashtag。"
-        ]);
-        return p;
-      }
-    }
-  };
-
-  /* ---------- V2.3 步驟表單引擎：每個功能有自己獨立的畫面與資料，不會互相干擾 ---------- */
-  var ES = {};
-  var PRIVACY_HTML = '<div class="rs-privacy"><b>🔒</b><span>請用「A、主管、他」代替真名，<b>不要輸入真實姓名、電話、帳號、密碼</b>或其他敏感個資。你填的內容只在你的瀏覽器裡組成指令，不會傳到任何伺服器或分析工具。</span></div>';
-  var SAFETY_HTML = '<div class="rs-safety"><b>⚠️</b><span>如果你正面臨暴力、威脅、跟蹤或任何人身安全問題，請先確保自己安全：緊急狀況撥 <b>110</b>，家暴或性侵害可撥 <b>113 保護專線</b>（24 小時）。</span></div>';
-
-  function stepOf(k,id){ var s=null; FLOWS[k].steps.forEach(function(x){ if(x.id===id) s=x; }); return s; }
-  function isChoice(s){ return s.type==="single" || s.type==="multi"; }
-  function freshState(k){
-    var sel={};
-    FLOWS[k].steps.forEach(function(s){
-      if(s.type==="single") sel[s.id]=s.def||"";
-      else if(s.type==="multi") sel[s.id]=s.def?s.def.slice():[];
-    });
-    return {sel:sel, ex:{}};
-  }
-  function stepHTML(k,s,i){
-    var id=k+"_"+s.id, fid=id+"_text", h='<div class="rs-step" id="'+id+'" data-step="'+s.id+'">';
-    var sub="";
-    if(s.def!==undefined) sub+='<span class="rs-sub">已預選，可更換</span>';
-    if(s.type==="multi") sub+='<span class="rs-sub">'+(s.max?'可複選，最多 '+s.max+' 個':'可複選')+'</span>';
-    h+='<div class="step-label"><span class="step-num">STEP '+pad(i+1)+'</span>'+esc(s.title)+(s.req?'<span class="tag-req">必填</span>':'<span class="tag-opt">選填</span>')+sub+'</div>';
-    if(s.hint){
-      h+= isChoice(s) ? '<p class="rs-hint">'+esc(s.hint)+'</p>' : '<label for="'+fid+'" class="rs-hint">'+esc(s.hint)+'</label>';
-    }
-    if(s.examples){
-      h+='<div class="chips examples" role="group" aria-label="常見情境範例">'+FLOWS[k].examples.map(function(x,j){return '<button type="button" class="chip" data-ex="'+j+'">'+esc(x.label)+'</button>';}).join("")+'</div>';
-    }
-    if(isChoice(s)){
-      h+='<div class="chips '+s.type+'" role="group" aria-label="'+esc(s.title)+'">'+s.options.map(function(o){return '<button type="button" class="chip" aria-pressed="false" data-v="'+esc(o)+'">'+esc(o)+'</button>';}).join("")+'</div>';
-      if(s.other) h+='<input type="text" class="rs-line" id="'+id+'_other" maxlength="40" autocomplete="off" hidden placeholder="'+esc(s.otherPh||"簡單說明一下（選填）")+'" aria-label="'+esc(s.title)+'：其他的說明">';
-      if(s.note) h+='<input type="text" class="rs-line" id="'+id+'_note" maxlength="100" autocomplete="off" placeholder="'+esc(s.note)+'" aria-label="'+esc(s.title)+'：補充（選填）">';
-    }else{
-      if(s.adds) h+='<div class="chips adds" role="group" aria-label="快速加入常見內容">'+s.adds.map(function(a){return '<button type="button" class="chip" data-add="'+esc(a)+'">'+esc(a)+'</button>';}).join("")+'</div>';
-      var aria = s.hint ? '' : ' aria-label="'+esc(s.title)+'"';
-      if(s.type==="text") h+='<textarea id="'+fid+'" maxlength="'+s.maxlen+'" placeholder="'+esc(s.ph||"")+'"'+aria+'></textarea>';
-      else h+='<input type="text" class="rs-line" id="'+fid+'" maxlength="'+s.maxlen+'" autocomplete="off" placeholder="'+esc(s.ph||"")+'"'+aria+'>';
-      if(s.count) h+='<div class="rs-count"><span id="'+id+'_count">0</span> / '+s.maxlen+' 字</div>';
-    }
-    return h+'</div>';
-  }
-  function renderFlows(){
-    var box=$("flowSteps"), html="";
-    Object.keys(FLOWS).forEach(function(k){
-      var f=FLOWS[k];
-      html+='<div class="steps-wrap" id="steps_'+k+'" hidden>'+PRIVACY_HTML+(f.safety?SAFETY_HTML:"")+f.steps.map(function(s,i){return stepHTML(k,s,i);}).join("")+'</div>';
-    });
-    box.innerHTML=html;
-    Object.keys(FLOWS).forEach(function(k){
-      ES[k]=freshState(k);
-      bindFlow(k);
-      syncFlow(k);
-    });
-  }
-  function syncFlow(k){
-    var st=ES[k];
-    FLOWS[k].steps.forEach(function(s){
-      var id=k+"_"+s.id;
-      if(isChoice(s)){
-        var vals = s.type==="multi" ? st.sel[s.id] : [st.sel[s.id]];
-        each($(id).querySelectorAll(".chips."+s.type+" .chip"),function(c){
-          c.setAttribute("aria-pressed", String(vals.indexOf(c.getAttribute("data-v"))>-1));
-        });
-        if(s.other) $(id+"_other").hidden = st.sel[s.id]!=="其他";
-      }else if(s.count){
-        $(id+"_count").textContent=$(id+"_text").value.length;
-      }
-    });
-    if(state.tool===k && !$("steps_"+k).querySelector(".rs-step.invalid")) $("formError").hidden=true;
-  }
-  function sameVal(a,b){ return JSON.stringify(a)===JSON.stringify(b); }
-  function useFlowExample(k,i){
-    var f=FLOWS[k], x=f.examples[i], st=ES[k]; if(!x) return;
-    var main=null; f.steps.forEach(function(s){ if(s.examples) main=s; });
-    var mainEl=$(k+"_"+main.id+"_text"), cur=mainEl.value.trim();
-    if(cur && cur!==st.ex[main.id]){ toast("框框裡已經有你寫的內容，想換成範例請先清空"); return; }
-    Object.keys(x.v).forEach(function(id){
-      var s=stepOf(k,id), val=x.v[id]; if(!s) return;
-      if(isChoice(s)){
-        var now=st.sel[id], empty = s.type==="multi" ? !now.length : !now;
-        if(empty || (st.ex[id]!==undefined && sameVal(now,st.ex[id]))){
-          st.sel[id] = s.type==="multi" ? val.slice() : val;
-          st.ex[id] = s.type==="multi" ? val.slice() : val;
-        }
-      }else{
-        var el=$(k+"_"+id+"_text"), now2=el.value.trim();
-        if(!now2 || now2===st.ex[id]){ el.value=val; st.ex[id]=val; }
-      }
-      $(k+"_"+id).classList.remove("invalid");
-    });
-    syncFlow(k);
-    toast("已帶入範例，記得改成你的真實情況喔");
-  }
-  function fillFlowSample(k){
-    var f=FLOWS[k], smp=f.sample, st=freshState(k);
-    f.steps.forEach(function(s){
-      var id=k+"_"+s.id, val=smp[s.id];
-      if(isChoice(s)){
-        if(val!==undefined){ st.sel[s.id] = s.type==="multi" ? val.slice() : val; st.ex[s.id]=st.sel[s.id]; }
-        if(s.other) $(id+"_other").value="";
-        if(s.note) $(id+"_note").value=smp[s.id+"_note"]||"";
-      }else{
-        $(id+"_text").value = val||"";
-        st.ex[s.id]=val||"";
-      }
-      $(id).classList.remove("invalid");
-    });
-    ES[k]=st;
-    syncFlow(k);
-  }
-  function resetFlow(k){
-    ES[k]=freshState(k);
-    each($("steps_"+k).querySelectorAll("textarea,input"),function(el){ el.value=""; });
-    each($("steps_"+k).querySelectorAll(".rs-step.invalid"),function(el){ el.classList.remove("invalid"); });
-    syncFlow(k);
-  }
-  function addFlowText(k,s,text){
-    var ta=$(k+"_"+s.id+"_text"), v=ta.value.trim();
-    if(v.indexOf(text)>-1){ toast("這句已經加過囉"); return; }
-    var next = v ? v+"、"+text : text;
-    if(next.length>s.maxlen){ toast("字數快滿了，先刪掉一些再加"); return; }
-    ta.value=next;
-    $(k+"_"+s.id).classList.remove("invalid");
-    ta.focus();
-  }
-  function bindFlow(k){
-    var box=$("steps_"+k);
-    box.addEventListener("click",function(e){
-      var c=e.target.closest(".chip"); if(!c) return;
-      var stepEl=c.closest(".rs-step"); if(!stepEl) return;
-      var s=stepOf(k,stepEl.getAttribute("data-step")), st=ES[k];
-      if(c.hasAttribute("data-ex")){ useFlowExample(k,+c.getAttribute("data-ex")); return; }
-      if(c.hasAttribute("data-add")){ addFlowText(k,s,c.getAttribute("data-add")); return; }
-      var v=c.getAttribute("data-v");
-      if(s.type==="single"){
-        st.sel[s.id] = (!s.req && st.sel[s.id]===v) ? "" : v;
-      }else{
-        var arr=st.sel[s.id], i=arr.indexOf(v);
-        if(i>-1) arr.splice(i,1);
-        else{
-          if(s.max && arr.length>=s.max){ toast("最多選 "+s.max+" 個，先取消一個再選"); return; }
-          arr.push(v);
-        }
-        arr.sort(function(a,b){ return s.options.indexOf(a)-s.options.indexOf(b); });
-      }
-      if(s.type==="single" ? st.sel[s.id] : st.sel[s.id].length) stepEl.classList.remove("invalid");
-      syncFlow(k);
-      if(s.other && st.sel[s.id]==="其他") $(k+"_"+s.id+"_other").focus();
-    });
-    box.addEventListener("input",function(e){
-      var stepEl=e.target.closest(".rs-step");
-      if(stepEl && e.target.id.slice(-5)==="_text") stepEl.classList.remove("invalid");
-      syncFlow(k);
-    });
-  }
-  function buildFlowPrompt(k){
-    var f=FLOWS[k], st=ES[k], v={}, d={}, missing=[], box=$("steps_"+k);
-    each(box.querySelectorAll(".rs-step.invalid"),function(el){ el.classList.remove("invalid"); });
-    f.steps.forEach(function(s,i){
-      var id=k+"_"+s.id, val, empty;
-      if(s.type==="single"){
-        var raw=st.sel[s.id]; empty=!raw; val=raw;
-        if(raw==="其他" && s.other){ var o=$(id+"_other").value.trim(); val = o ? "其他（"+o+"）" : "其他（我沒有特別說明）"; }
-        d[s.id] = (s.desc && s.desc[raw]) || val;
-      }else if(s.type==="multi"){
-        val=st.sel[s.id].slice(); empty=!val.length;
-        if(s.note) v[s.id+"_note"]=$(id+"_note").value.trim();
-      }else{
-        val=$(id+"_text").value.trim(); empty=!val;
-      }
-      v[s.id]=val;
-      if(s.req && empty){ missing.push("STEP "+pad(i+1)+" "+s.title.replace(/？$/,"")); $(id).classList.add("invalid"); }
-    });
-    if(missing.length){
-      var err=$("formError");
-      err.textContent="還差一點點：請先完成「"+missing.join("」、「")+"」。";
-      err.hidden=false;
-      var first=box.querySelector(".rs-step.invalid");
-      if(first){ scrollToEl(first); var inp=first.querySelector("textarea,input:not([hidden]),.chip"); if(inp) inp.focus({preventScroll:true}); }
-      return null;
-    }
-    $("formError").hidden=true;
-    return f.build(v,d);
-  }
-
-  /* ---------- V2.2 高情商回覆救援 ---------- */
-  var RS = {
-    who:["朋友","同事","主管","家人","另一半","曖昧對象","客戶","不熟的人","其他"],
-    goals:["維持關係","明確拒絕","表達不滿","化解尷尬","設立界線","自然回覆"],
-    goalDesc:{
-      "維持關係":"維持關係，不要讓彼此變尷尬或疏遠",
-      "明確拒絕":"明確拒絕，不要讓對方誤以為還有空間",
-      "表達不滿":"清楚表達我的不滿，但不要變成吵架或人身攻擊",
-      "化解尷尬":"化解尷尬，讓氣氛回到自然",
-      "設立界線":"設立界線，讓對方知道我的底線在哪裡",
-      "自然回覆":"自然回覆，不卑不亢、不要想太多"
-    },
-    styles:["溫柔友善","高情商","幽默自然","冷靜俐落","堅定有界線","專業得體"],
-    styleDesc:{
-      "溫柔友善":"溫柔友善：語氣溫暖、體貼，讓對方感覺被在乎",
-      "高情商":"高情商：有分寸、照顧對方面子，同時清楚表達我的立場",
-      "幽默自然":"幽默自然：輕鬆、有點俏皮，但不輕浮、不拿對方開玩笑",
-      "冷靜俐落":"冷靜俐落：簡潔直接，不帶情緒、不拐彎",
-      "堅定有界線":"堅定有界線：態度客氣但立場清楚，不過度道歉、不留模糊空間",
-      "專業得體":"專業得體：適合工作場合，禮貌清楚，但不要像公文"
-    },
-    lens:["一句話搞定","自然簡短","完整說明"],
-    lenDesc:{
-      "一句話搞定":"一句話搞定：每則回覆只用一句話，大約 25 字以內",
-      "自然簡短":"自然簡短：每則 1～3 句，像平常傳訊息的長度",
-      "完整說明":"完整說明：每則 3～5 句，把想法說清楚，但不囉嗦"
-    },
-    minds:["怕對方不開心","其實有點不爽","不想說謊或找藉口","還沒想好要不要答應","不想再延續這個話題","想拒絕但不想傷感情"],
-    examples:[
-      {label:"曖昧對象約吃飯",who:"曖昧對象",msg:"這週末有空嗎？想約你吃個飯～",goals:["維持關係","自然回覆"]},
-      {label:"主管下班後交辦",who:"主管",msg:"（晚上 10 點傳來）明天早上九點前可以把報告給我嗎？",goals:["維持關係","設立界線"]},
-      {label:"朋友開口借錢",who:"朋友",msg:"最近手頭有點緊，可以先借我兩萬嗎？下個月一定還你",goals:["明確拒絕","維持關係"]},
-      {label:"家人問感情狀況",who:"家人",msg:"你什麼時候要帶對象回來？隔壁的都生第二胎了",goals:["化解尷尬","設立界線"]},
-      {label:"另一半覺得被冷落",who:"另一半",msg:"你最近都很晚才回訊息，是不是根本不在乎我？",goals:["維持關係","化解尷尬"]},
-      {label:"客戶要求降價",who:"客戶",msg:"價格可以再便宜一點嗎？別家報價比你們低不少",goals:["維持關係","設立界線"]},
-      {label:"同事臨時拜託幫忙",who:"同事",msg:"可以幫我看一下這份簡報嗎？今天下班前要交，拜託拜託",goals:["明確拒絕","維持關係"]},
-      {label:"已讀太久想補救",who:"朋友",msg:"（三天前傳的）欸～最近好嗎？好久沒聊了",goals:["化解尷尬","自然回覆"]}
-    ],
-    sample:{who:"曖昧對象",msg:"這週末有空嗎？想約你吃個飯～",mind:"其實我對他有好感，但這週末要回老家，不想讓他覺得我在拒絕他。想改約下週。",goals:["維持關係","自然回覆"],style:"高情商",len:"自然簡短"}
-  };
-  var rs = {who:"", goals:[], style:"高情商", len:"自然簡短", exampleText:""};
-
-  function chipHTML(list, attr){
-    return list.map(function(s){return '<button type="button" class="chip" aria-pressed="false" '+attr+'="'+esc(s)+'">'+esc(s)+'</button>';}).join("");
-  }
-  function renderReplySteps(){
-    $("whoChips").innerHTML=chipHTML(RS.who,"data-v");
-    $("goalChips").innerHTML=chipHTML(RS.goals,"data-v");
-    $("styleChips").innerHTML=chipHTML(RS.styles,"data-v");
-    $("lenChips").innerHTML=chipHTML(RS.lens,"data-v");
-    $("mindChips").innerHTML=RS.minds.map(function(s){return '<button type="button" class="chip" data-add="'+esc(s)+'">'+esc(s)+'</button>';}).join("");
-    $("exampleChips").innerHTML=RS.examples.map(function(x,i){return '<button type="button" class="chip" data-ex="'+i+'">'+esc(x.label)+'</button>';}).join("");
-  }
-  function markChips(groupId, values){
-    Array.prototype.forEach.call($(groupId).querySelectorAll(".chip"),function(c){
-      c.setAttribute("aria-pressed", String(values.indexOf(c.getAttribute("data-v"))>-1));
-    });
-  }
-  function syncReplyUI(){
-    markChips("whoChips",[rs.who]);
-    markChips("goalChips",rs.goals);
-    markChips("styleChips",[rs.style]);
-    markChips("lenChips",[rs.len]);
-    $("whoOther").hidden = rs.who!=="其他";
-    $("rsMsgCount").textContent=$("rsMsgText").value.length;
-    if(!$("replySteps").querySelector(".rs-step.invalid")) $("formError").hidden=true;
-  }
-  function clearReplyInvalid(){
-    ["rsWho","rsMsg","rsGoal"].forEach(function(id){ $(id).classList.remove("invalid"); });
-  }
-  function resetReply(){
-    rs={who:"", goals:[], style:"高情商", len:"自然簡短", exampleText:""};
-    $("rsMsgText").value=""; $("rsMindText").value=""; $("whoOther").value="";
-    clearReplyInvalid();
-    syncReplyUI();
-  }
-  function fillReplyExample(){
-    var s=RS.sample;
-    rs.who=s.who; rs.goals=s.goals.slice(); rs.style=s.style; rs.len=s.len;
-    $("rsMsgText").value=s.msg; rs.exampleText=s.msg;
-    $("rsMindText").value=s.mind; $("whoOther").value="";
-    clearReplyInvalid(); syncReplyUI();
-  }
-  function useExample(i){
-    var x=RS.examples[i]; if(!x) return;
-    var ta=$("rsMsgText"), cur=ta.value.trim();
-    if(cur && cur!==rs.exampleText){
-      toast("框框裡已經有你寫的內容，想換成範例請先清空");
-      return;
-    }
-    ta.value=x.msg; rs.exampleText=x.msg;
-    if(!rs.who) rs.who=x.who;
-    if(!rs.goals.length) rs.goals=x.goals.slice();
-    $("rsMsg").classList.remove("invalid");
-    if(rs.who) $("rsWho").classList.remove("invalid");
-    if(rs.goals.length) $("rsGoal").classList.remove("invalid");
-    syncReplyUI();
-    toast("已帶入範例，記得改成你的真實情況喔");
-  }
-  function addMind(text){
-    var ta=$("rsMindText"), v=ta.value.trim();
-    if(v.indexOf(text)>-1){ toast("這句已經加過囉"); return; }
-    ta.value = v ? v+"、"+text : text;
-    ta.focus();
-  }
-
-  function buildReplyPrompt(){
-    var msg=$("rsMsgText").value.trim(), mind=$("rsMindText").value.trim(), other=$("whoOther").value.trim();
-    var missing=[];
-    clearReplyInvalid();
-    if(!rs.who){ missing.push("STEP 01 對方是誰"); $("rsWho").classList.add("invalid"); }
-    if(!msg){ missing.push("STEP 02 對方說了什麼"); $("rsMsg").classList.add("invalid"); }
-    if(!rs.goals.length){ missing.push("STEP 04 你希望達成的目的"); $("rsGoal").classList.add("invalid"); }
-    if(missing.length){
-      var err=$("formError");
-      err.textContent="還差一點點：請先完成「"+missing.join("」、「")+"」。";
-      err.hidden=false;
-      var first=$("replySteps").querySelector(".rs-step.invalid");
-      if(first){ scrollToEl(first); var inp=first.querySelector("textarea,.chip"); if(inp) inp.focus({preventScroll:true}); }
-      return null;
-    }
-    $("formError").hidden=true;
-    var who = rs.who==="其他" ? (other ? "其他（"+other+"）" : "其他（我沒有特別說明身分）") : rs.who;
-    var p="";
-    p+="你是「AI 人生解答所」的高情商溝通軍師：外表幽默、內在理性，很懂台灣人說話的分寸。請幫我回覆一則讓我卡住的訊息。\n\n";
-    p+="【我的狀況】\n";
-    p+="・對方是：" + who + "\n";
-    p+="・對方傳來的訊息：\n「" + msg + "」\n";
-    p+="・我內心真正的想法：" + (mind || "（我沒有特別說明。請不要自行假設我的感受或理由，需要時先問我。）") + "\n";
-    p+="・我希望達成的目的：\n" + rs.goals.map(function(g){return "  - "+RS.goalDesc[g];}).join("\n") + "\n";
-    p+="・回覆風格：" + RS.styleDesc[rs.style] + "\n";
-    p+="・回覆長度：" + RS.lenDesc[rs.len] + "\n\n";
-    p+="【請依照以下格式回答】\n";
-    p+="1. 處境分析（2～3 句）：簡短說明我目前的處境、這次的溝通目標，以及需要拿捏的重點。\n";
-    p+="2. 三種回覆（可以直接複製傳送）：\n";
-    p+="   - 三種回覆要採取不同的溝通策略（例如：先接住再說明、直接坦白、提出替代方案、輕鬆帶過），並在標題寫出策略名稱。\n";
-    p+="   - 三種都必須符合我選的風格「"+rs.style+"」、長度「"+rs.len+"」，並達成「"+rs.goals.join("、")+"」的目的。\n";
-    p+="   - 每則回覆單獨放一段，不加多餘說明，方便我直接複製。\n";
-    p+="   - 每則回覆下方用一句話說明「適合什麼情境使用」。\n";
-    p+="3. 軍師首選：從三種回覆中，推薦一個最符合我溝通目的「"+rs.goals.join("、")+"」的版本，用 2～3 句說明原因（例如最能達成目的、最不容易被誤會）。\n";
-    p+="4. 後續應對：如果對方繼續追問、施壓或產生誤會，提供一則適當的後續回覆；如果這個情境不太會發生，請直接省略這一段。\n";
-    p+="5. 溝通提醒：給我一項最實用的溝通提醒（一兩句就好）。\n\n";
-    p+="【回覆規則】\n";
-    p+="- 使用台灣繁體中文和自然口語，像真人在傳訊息，不要有 AI 腔或翻譯腔。\n";
-    p+="- 避免說教、空泛安慰和過度正式的用語。\n";
-    p+="- 不要替我編造理由、立場、承諾或不存在的事實；我沒提到的事不要寫進回覆。如果回覆需要理由，請用「〔這裡填你的真實原因〕」這種空格讓我自己補。\n";
-    p+="- 不要武斷推測對方的動機；需要解讀時請用「可能」，並保留不同解讀的空間。\n";
-    p+="- 如果資訊不足，請在處境分析中明確說出你做了哪些假設，或在最後列出最多 2 個需要我確認的問題。";
-    return p;
-  }
-
-  /* ---------- 功能卡片 ---------- */
-  function renderCards(){
-    var html="";
-    ORDER.forEach(function(k){
-      var t=TOOLS[k];
-      html+='<article class="tool-card" id="tool-'+k+'" data-type="'+k+'">'+
-        '<span class="tool-go">'+ARROW+'</span>'+
-        '<span class="tool-icon" style="--c:'+t.color+'">'+ICONS[k]+'</span>'+
-        (t.href ? '<h3><a class="tool-card-btn" href="'+t.href+'">'+esc(t.card)+'</a></h3>' : '<h3><button type="button" class="tool-card-btn">'+esc(t.card)+'</button></h3>')+'<p>'+esc(t.desc)+'</p>'+
-        '<span class="tool-tags">'+t.tags.map(function(g){return '<span>'+esc(g)+'</span>';}).join("")+'</span>'+
-      '</article>';
-    });
-    $("cards").innerHTML=html;
-    var fl="";
-    ORDER.forEach(function(k){ fl+= TOOLS[k].href ? '<li><a href="'+TOOLS[k].href+'">'+esc(TOOLS[k].name)+'</a></li>' : '<li><button type="button" data-open="'+k+'">'+esc(TOOLS[k].name)+'</button></li>'; });
-    $("footerTools").innerHTML=fl;
-  }
-
-  /* ---------- 開啟功能 ---------- */
+  /* ---------- 開啟功能：前往獨立頁面 ---------- */
   function openTool(k,fromHash){
-    var t=TOOLS[k]; if(!t) return;
-    if(t.href){ /* V2.4.3 A／B：已有獨立頁面的功能直接前往該頁 */
-      if(fromHash) window.location.replace(t.href); else window.location.href=t.href;
-      return;
-    }
-    state.tool=k; state.prompt="";
-    $("wsHead").style.setProperty("--c",t.color);
-    $("wsIcon").innerHTML=ICONS[k];
-    $("wsTitle").textContent=t.name;
-    $("wsIntro").textContent=t.intro;
-    var isReply = k==="reply";
-    $("replySteps").hidden = !isReply;
-    Object.keys(FLOWS).forEach(function(x){ $("steps_"+x).hidden = x!==k; });
-    if(isReply){
-      $("aiBadgeText").textContent = BADGE_REPLY;
-      clearReplyInvalid();
-    }else{
-      $("aiBadgeText").textContent = "本站目前提供的是「AI 指令」，不會直接回答你。填完 "+FLOWS[k].steps.length+" 個步驟按「產生 AI 指令」，再複製貼到 ChatGPT，就會拿到"+FLOWS[k].gets+"。";
-      each($("steps_"+k).querySelectorAll(".rs-step.invalid"),function(el){ el.classList.remove("invalid"); });
-    }
-    $("formError").hidden=true;
-    $("promptOut").value="";
-    $("output").hidden=true;
-    $("toolGrid").hidden=true;
-    $("workspace").hidden=false;
-    resetCopyLabel();
-    scrollToEl($("workspace"));
-  }
-
-  function backToList(){
-    $("workspace").hidden=true;
-    $("toolGrid").hidden=false;
-    state.tool=null;
-    if(/^#tool-/.test(window.location.hash) && window.history && history.replaceState) history.replaceState(null,"",window.location.pathname+window.location.search);
-    scrollToEl($("tools"));
-  }
-
-  function resetForm(){
-    if(!state.tool) return;
-    if(state.tool==="reply") resetReply(); else resetFlow(state.tool);
-    state.prompt="";
-    $("promptOut").value="";
-    $("formError").hidden=true;
-    $("output").hidden=true;
-    resetCopyLabel();
-    scrollToEl($("workspace"));
-    toast("已清空，重新來過吧！");
-  }
-
-  function fillExample(){
-    if(!state.tool) return;
-    if(state.tool==="reply") fillReplyExample(); else fillFlowSample(state.tool);
-    $("formError").hidden=true;
-    toast("已填入完整範例，按「產生 AI 指令」試試看");
-  }
-
-  /* ---------- 產生指令 ---------- */
-  function buildPrompt(){
-    if(state.tool==="reply") return buildReplyPrompt();
-    return buildFlowPrompt(state.tool);
-  }
-
-  function generate(e){
-    e.preventDefault();
-    var p=buildPrompt(); if(!p) return;
-    state.prompt=p;
-    $("promptOut").value=p;
-    $("output").hidden=false;
-    resetCopyLabel();
-    scrollToEl($("output"));
-  }
-
-  /* ---------- 複製 ---------- */
-  function resetCopyLabel(){ $("copyLabel").textContent="一鍵複製指令"; }
-  function copyPrompt(){
-    var ta=$("promptOut"), text=ta.value;
-    function fallback(){
-      ta.focus(); ta.select();
-      var ok=false; try{ ok=document.execCommand("copy"); }catch(_){ ok=false; }
-      return ok;
-    }
-    function done(ok){
-      if(ok){ $("copyLabel").textContent="已複製！"; toast("已複製，去 ChatGPT 貼上吧！"); }
-      else{ ta.focus(); ta.select(); toast("瀏覽器不讓自動複製，已幫你選取文字，請手動複製"); }
-    }
-    if(navigator.clipboard && navigator.clipboard.writeText){
-      navigator.clipboard.writeText(text).then(function(){done(true);},function(){done(fallback());});
-    }else{ done(fallback()); }
+    var href=TOOLS[k]; if(!href) return;
+    if(fromHash) window.location.replace(href); else window.location.href=href;
   }
 
   /* ---------- 大腦角色 ---------- */
@@ -1601,46 +704,10 @@ a.tool-card-btn{text-decoration:none}
   }
 
   /* ---------- 綁定事件 ---------- */
-  renderCards();
-  renderReplySteps();
-  renderFlows();
-  function singlePick(groupId,key,clearId){
-    $(groupId).addEventListener("click",function(e){
-      var c=e.target.closest(".chip"); if(!c) return;
-      rs[key]=c.getAttribute("data-v");
-      if(clearId) $(clearId).classList.remove("invalid");
-      syncReplyUI();
-      if(key==="who" && rs.who==="其他") $("whoOther").focus();
-    });
-  }
-  singlePick("whoChips","who","rsWho");
-  singlePick("styleChips","style");
-  singlePick("lenChips","len");
-  $("goalChips").addEventListener("click",function(e){
-    var c=e.target.closest(".chip"); if(!c) return;
-    var v=c.getAttribute("data-v"), i=rs.goals.indexOf(v);
-    if(i>-1) rs.goals.splice(i,1); else rs.goals.push(v);
-    rs.goals.sort(function(a,b){return RS.goals.indexOf(a)-RS.goals.indexOf(b);});
-    if(rs.goals.length) $("rsGoal").classList.remove("invalid");
-    syncReplyUI();
-  });
-  $("exampleChips").addEventListener("click",function(e){ var c=e.target.closest("[data-ex]"); if(c) useExample(+c.dataset.ex); });
-  $("mindChips").addEventListener("click",function(e){ var c=e.target.closest("[data-add]"); if(c) addMind(c.dataset.add); });
-  $("rsMsgText").addEventListener("input",function(){ $("rsMsg").classList.remove("invalid"); syncReplyUI(); });
   $("cards").addEventListener("click",function(e){
-    if(e.target.closest("a")) return; /* 有獨立頁面的卡片是真正的連結，讓瀏覽器自己換頁 */
+    if(e.target.closest("a")) return; /* 卡片標題是真正的連結，讓瀏覽器自己換頁 */
     var c=e.target.closest(".tool-card"); if(c) openTool(c.dataset.type);
   });
-  $("footerTools").addEventListener("click",function(e){ var b=e.target.closest("[data-open]"); if(b) openTool(b.dataset.open); });
-  $("toolForm").addEventListener("submit",generate);
-  $("exampleBtn").addEventListener("click",fillExample);
-  $("resetBtn").addEventListener("click",resetForm);
-  $("resetBtn2").addEventListener("click",resetForm);
-  $("backTop").addEventListener("click",backToList);
-  $("backBtn2").addEventListener("click",backToList);
-  $("copyBtn").addEventListener("click",copyPrompt);
-  $("openGpt").addEventListener("click",function(){ copyPrompt(); });
-  $("promptOut").addEventListener("input",resetCopyLabel);
   $("brainBtn").addEventListener("click",pokeBrain);
   $("menuBtn").addEventListener("click",function(){ toggleMenu(); });
 
@@ -1653,11 +720,10 @@ a.tool-card-btn{text-decoration:none}
     if(a.dataset.scroll==="top") window.scrollTo({top:0,behavior:"smooth"}); else scrollToEl(target);
   });
 
-  /* ---------- V2.4.3 A：網址帶 #tool-功能代號 時，直接打開該功能 ----------
-     V2.4.3 B：六大功能都有獨立頁面了，舊連結（例如 /#tool-reply）會自動轉到新網址（/reply/）。 */
+  /* ---------- 舊網址轉址：/#tool-功能代號 → 該功能的獨立頁面 ---------- */
   function openFromHash(){
     var m=/^#tool-([a-z]+)$/.exec(window.location.hash);
-    if(m && TOOLS[m[1]] && state.tool!==m[1]) openTool(m[1],true);
+    if(m && TOOLS[m[1]]) openTool(m[1],true);
   }
   window.addEventListener("hashchange",openFromHash);
   openFromHash();
