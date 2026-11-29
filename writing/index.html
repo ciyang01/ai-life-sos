@@ -1,0 +1,1350 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>AI 文案生成器｜免費 AI 寫作工具：Email、貼文、訊息都能寫</title>
+<meta name="description" content="腦袋有想法卻寫不出來？用免費 AI 寫作工具「幫我寫點東西」，選擇用途、對象和語氣，產生專屬 AI 指令，快速寫出 Email、LINE 訊息與社群文案。">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://ai-life-sos.vercel.app/writing/">
+<meta name="theme-color" content="#FFD84D">
+<!-- 社群分享（Open Graph / Twitter Card）。目前尚無公開的分享圖片，因此暫不設定 og:image -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AI 人生解答所 LIFE SOS">
+<meta property="og:title" content="AI 文案生成器｜免費 AI 寫作工具：Email、貼文、訊息都能寫">
+<meta property="og:description" content="腦袋有想法卻寫不出來？用免費 AI 寫作工具「幫我寫點東西」，選擇用途、對象和語氣，產生專屬 AI 指令，快速寫出 Email、LINE 訊息與社群文案。">
+<meta property="og:url" content="https://ai-life-sos.vercel.app/writing/">
+<meta property="og:locale" content="zh_TW">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="AI 文案生成器｜免費 AI 寫作工具：Email、貼文、訊息都能寫">
+<meta name="twitter:description" content="腦袋有想法卻寫不出來？用免費 AI 寫作工具「幫我寫點東西」，選擇用途、對象和語氣，產生專屬 AI 指令，快速寫出 Email、LINE 訊息與社群文案。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect x='3' y='3' width='58' height='58' rx='16' fill='%23FFD84D' stroke='%23202020' stroke-width='5'/%3E%3Ccircle cx='24' cy='30' r='6' fill='%23202020'/%3E%3Ccircle cx='42' cy='30' r='6' fill='%23202020'/%3E%3Cpath d='M22 44 q10 7 20 0' stroke='%23202020' stroke-width='5' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Space+Grotesk:wght@500;700&display=swap">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://ai-life-sos.vercel.app/writing/#webpage",
+      "url": "https://ai-life-sos.vercel.app/writing/",
+      "name": "AI 文案生成器｜免費 AI 寫作工具：Email、貼文、訊息都能寫",
+      "description": "腦袋有想法卻寫不出來？用免費 AI 寫作工具「幫我寫點東西」，選擇用途、對象和語氣，產生專屬 AI 指令，快速寫出 Email、LINE 訊息與社群文案。",
+      "inLanguage": "zh-Hant-TW",
+      "isPartOf": {
+        "@type": "WebSite",
+        "@id": "https://ai-life-sos.vercel.app/#website",
+        "name": "AI 人生解答所",
+        "url": "https://ai-life-sos.vercel.app/"
+      },
+      "breadcrumb": {
+        "@id": "https://ai-life-sos.vercel.app/writing/#breadcrumb"
+      },
+      "mainEntity": {
+        "@id": "https://ai-life-sos.vercel.app/writing/#app"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://ai-life-sos.vercel.app/writing/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "首頁",
+          "item": "https://ai-life-sos.vercel.app/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "幫我寫點東西",
+          "item": "https://ai-life-sos.vercel.app/writing/"
+        }
+      ]
+    },
+    {
+      "@type": "WebApplication",
+      "@id": "https://ai-life-sos.vercel.app/writing/#app",
+      "name": "AI 寫作工具：幫我寫點東西",
+      "url": "https://ai-life-sos.vercel.app/writing/",
+      "description": "免費的 AI 指令產生工具：選擇文字用途、閱讀對象、想傳達的內容、目的、語氣與長度，產生一段專屬 AI 寫作指令，複製貼到 ChatGPT 等 AI 工具，取得可直接使用的 Email、LINE 訊息或社群文案。網站本身不直接產生 AI 回答。",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "All",
+      "browserRequirements": "需要支援 JavaScript 的網頁瀏覽器",
+      "inLanguage": "zh-Hant-TW",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "TWD"
+      },
+      "featureList": [
+        "LINE 訊息",
+        "Email",
+        "工作通知",
+        "客戶回覆",
+        "道歉訊息",
+        "感謝訊息",
+        "社群貼文"
+      ],
+      "isPartOf": {
+        "@id": "https://ai-life-sos.vercel.app/#website"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://ai-life-sos.vercel.app/writing/#faq",
+      "inLanguage": "zh-Hant-TW",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "AI 寫作工具可以幫我寫哪些東西？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "「幫我寫點東西」適合各種日常和工作上的短文字，例如 LINE 訊息、Email、工作通知、客戶回覆、道歉訊息、感謝訊息和社群貼文。找不到符合的用途，也可以選「其他」，例如卡片、自我介紹。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "AI 生成的文案可以直接使用嗎？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "可以當作很好的草稿，但建議送出或發布前再檢查一次，尤其是日期、金額、名字和承諾等內容。我們的 AI 指令會要求 AI 保留你列出的資訊、不要自行加入不存在的事實，需要你補充的地方會用〔〕留空格。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "怎麼讓 AI 寫的文字比較不像 AI？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "給 AI 越具體的資訊越好：寫給誰、想達成什麼、想要的語氣和長度。也可以請 AI 避免制式的開頭和結尾，少用驚嘆號。本頁工具產生的指令已經包含這些要求，還會一次提供三個不同版本讓你挑選。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Email 主旨要怎麼寫？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "主旨直接寫出重點和需要對方做的事，例如「【請協助確認】週五會議時間」或「【進度更新】A 專案延後一週交付」。避免只寫「你好」「有件事想請教」，讓對方一看主旨就知道內容和急迫程度。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "社群貼文要怎麼寫才會有人看？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "第一句最重要，可以用問題、反差、數字或幽默開頭，讓人停下來；中間把關鍵資訊寫清楚；結尾給一個明確的行動，例如留言、分享或購買方式。在工具裡選「社群貼文」和「吸引互動或購買」，AI 會依這個方向幫你寫。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "幫我寫點東西需要付費嗎？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不需要。幫我寫點東西目前完全免費，也不用註冊。本站提供的是「AI 指令」，不會在網站裡直接產生 AI 回答；你把指令複製貼到 ChatGPT、Claude、Gemini 等 AI 聊天工具使用即可，這些 AI 平台本身是否收費，依各平台的規定為準。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "我輸入的內容會被網站儲存嗎？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不會。你填的內容只在你自己的瀏覽器裡組成 AI 指令，不會傳到本站的伺服器；本站沒有會員、沒有資料庫，也沒有安裝分析追蹤工具，重新整理頁面後內容就會清空。按「複製並開啟 ChatGPT」只會打開 ChatGPT 首頁，不會自動送出你的內容；你貼上之後，內容會依照該平台的隱私政策處理。建議用「A」「他」代替真名，也不要輸入身分證字號、電話、密碼等敏感資料。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<style>
+/* V2.4.3 B：功能獨立頁。樣式完整沿用職場生存指南頁（V2.4.3 A），最下方是 V2.4.3 B 的共用補充樣式。 */
+:root{
+  --cream:#FFF9ED;
+  --yellow:#FFD84D;
+  --ink:#202020;
+  --coral:#FFAD9F;
+  --mint:#C5DFB5;
+  --paper:#FFFFFF;
+  --muted:#5B554A;
+  --soft-yellow:#FFF0B3;
+  --display:"Space Grotesk","Noto Sans TC",system-ui,-apple-system,"PingFang TC","Microsoft JhengHei",sans-serif;
+  --body:"Noto Sans TC",system-ui,-apple-system,"PingFang TC","Microsoft JhengHei",sans-serif;
+  --bd:3px solid var(--ink);
+  --r:18px;
+  --sh:5px 5px 0 var(--ink);
+  --sh-lg:8px 8px 0 var(--ink);
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--cream);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.7;-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:60;background:var(--cream)}
+h1,h2,h3{font-family:var(--display);line-height:1.2;margin:0;text-wrap:balance;letter-spacing:-.01em}
+p{margin:0}
+a{color:inherit}
+button,input,select,textarea{font:inherit;color:var(--ink)}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.container{max-width:1120px;margin-inline:auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+section[id],#workspace,#output{scroll-margin-top:84px}
+
+/* ---------- Buttons ---------- */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:10px 20px;border:var(--bd);border-radius:14px;background:var(--yellow);box-shadow:var(--sh);font-weight:900;font-size:16px;text-decoration:none;cursor:pointer;transition:transform .12s ease,box-shadow .12s ease;white-space:nowrap}
+.btn:hover{transform:translate(-2px,-2px);box-shadow:7px 7px 0 var(--ink)}
+.btn:active{transform:translate(3px,3px);box-shadow:2px 2px 0 var(--ink)}
+.btn.white{background:var(--paper)}
+.btn.coral{background:var(--coral)}
+.btn.mint{background:var(--mint)}
+.btn.ink{background:var(--ink);color:var(--yellow)}
+.btn.small{min-height:40px;padding:6px 14px;font-size:14px;box-shadow:3px 3px 0 var(--ink)}
+.btn svg{flex:none}
+
+/* ---------- Header ---------- */
+.site-header{position:sticky;top:env(safe-area-inset-top,0px);z-index:50;background:var(--cream);border-bottom:var(--bd)}
+.nav-row{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:68px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none}
+.logo-mark{width:40px;height:40px;flex:none}
+.logo-text{display:flex;flex-direction:column;line-height:1.1}
+.logo-text strong{font-size:18px;font-weight:900}
+.logo-text small{font-family:var(--display);font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase}
+.main-nav{display:flex;align-items:center;gap:6px}
+.main-nav a{text-decoration:none;font-weight:700;font-size:15px;padding:8px 12px;border-radius:10px;border:2px solid transparent}
+.main-nav a:hover{border-color:var(--ink);background:var(--paper)}
+.main-nav .btn{margin-left:8px;font-size:15px}
+.menu-btn{display:none;width:46px;height:46px;border:var(--bd);border-radius:12px;background:var(--yellow);box-shadow:3px 3px 0 var(--ink);cursor:pointer;align-items:center;justify-content:center}
+.menu-btn span{display:block;width:20px;height:3px;background:var(--ink);border-radius:2px;position:relative}
+.menu-btn span::before,.menu-btn span::after{content:"";position:absolute;left:0;width:20px;height:3px;background:var(--ink);border-radius:2px;transition:transform .2s}
+.menu-btn span::before{top:-7px}.menu-btn span::after{top:7px}
+.menu-btn[aria-expanded="true"] span{background:transparent}
+.menu-btn[aria-expanded="true"] span::before{transform:translateY(7px) rotate(45deg)}
+.menu-btn[aria-expanded="true"] span::after{transform:translateY(-7px) rotate(-45deg)}
+
+/* ---------- Hero ---------- */
+.hero{padding-block:56px 40px}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center}
+.hero-copy{min-width:0}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;background:var(--paper);border:var(--bd);border-radius:999px;padding:5px 14px;font-family:var(--display);font-weight:700;font-size:13px;letter-spacing:.08em;box-shadow:3px 3px 0 var(--ink)}
+.eyebrow i{width:10px;height:10px;border-radius:50%;background:var(--coral);border:2px solid var(--ink);display:block}
+.hero h1{font-size:clamp(40px,6.6vw,76px);font-weight:900;margin:22px 0 18px;letter-spacing:-.03em;line-height:1.12}
+.hl{position:relative;display:inline-block;z-index:0}
+.hl::after{content:"";position:absolute;left:-4px;right:-4px;bottom:.08em;height:.38em;background:var(--yellow);z-index:-1;border-radius:6px;transform:rotate(-1.5deg)}
+.hero-sub{font-size:18px;color:var(--muted);max-width:32em;margin-bottom:28px}
+.hero-sub b{color:var(--ink)}
+.hero-cta{display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+.btn.big{min-height:58px;padding:12px 28px;font-size:18px;border-radius:16px}
+.hero-meta{display:flex;flex-wrap:wrap;gap:8px 16px;margin-top:22px;font-size:14px;font-weight:700}
+.hero-meta span{display:inline-flex;align-items:center;gap:6px}
+.hero-meta span::before{content:"";width:14px;height:14px;border:2px solid var(--ink);border-radius:4px;background:var(--mint)}
+
+.mascot-wrap{position:relative;min-width:0;display:flex;flex-direction:column;align-items:center}
+.bubble{position:relative;align-self:stretch;background:var(--paper);border:var(--bd);border-radius:18px;box-shadow:var(--sh);padding:12px 16px;font-weight:700;font-size:16px;margin-bottom:12px;min-height:56px;display:flex;align-items:center;gap:10px}
+.bubble::after{content:"";position:absolute;left:50%;bottom:-14px;width:22px;height:22px;background:var(--paper);border-right:var(--bd);border-bottom:var(--bd);transform:translateX(-50%) rotate(45deg)}
+.bubble small{font-family:var(--display);font-size:11px;letter-spacing:.1em;background:var(--coral);border:2px solid var(--ink);border-radius:6px;padding:1px 6px;flex:none}
+.brain-btn{border:0;background:none;padding:0;cursor:pointer;width:100%;max-width:440px;border-radius:24px}
+.brain-btn svg{width:100%;height:auto;display:block;overflow:visible}
+.poke-hint{font-size:13px;font-weight:700;color:var(--muted);margin-top:4px}
+.float{animation:float 4s ease-in-out infinite;transform-origin:center}
+.steam path{animation:steam 2.4s ease-in-out infinite;transform-box:fill-box;transform-origin:center bottom}
+.steam path:nth-child(2){animation-delay:.6s}.steam path:nth-child(3){animation-delay:1.2s}
+.spin{animation:spin 1.4s linear infinite;transform-box:fill-box;transform-origin:center}
+.note-a{animation:wobble 3s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+.note-b{animation:wobble 3.4s ease-in-out infinite reverse;transform-box:fill-box;transform-origin:center}
+.drop{animation:drop 2s ease-in infinite;transform-box:fill-box}
+.brain-btn.poked .float{animation:shake .45s ease}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+@keyframes steam{0%{opacity:0;transform:translateY(8px) scale(.8)}40%{opacity:1}100%{opacity:0;transform:translateY(-18px) scale(1.15)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes wobble{0%,100%{transform:rotate(-4deg)}50%{transform:rotate(4deg)}}
+@keyframes drop{0%{opacity:0;transform:translateY(-6px)}30%{opacity:1}100%{opacity:0;transform:translateY(22px)}}
+@keyframes shake{0%,100%{transform:rotate(0)}25%{transform:rotate(-6deg)}50%{transform:rotate(5deg)}75%{transform:rotate(-3deg)}}
+
+/* ---------- Ticker ---------- */
+.ticker{background:var(--ink);color:var(--yellow);border-block:var(--bd);overflow:hidden;padding-block:12px}
+.ticker-track{display:flex;gap:36px;width:max-content;animation:ticker 28s linear infinite;font-family:var(--display);font-weight:700;font-size:17px;white-space:nowrap}
+.ticker-track span{display:inline-flex;align-items:center;gap:36px}
+.ticker-track span::after{content:"✦";color:var(--coral)}
+@keyframes ticker{to{transform:translateX(-50%)}}
+
+/* ---------- Sections ---------- */
+.section{padding-block:72px}
+.section-head{display:flex;justify-content:space-between;align-items:flex-end;gap:16px 24px;flex-wrap:wrap;margin-bottom:32px}
+.section-head > div{min-width:0}
+.kicker{display:inline-block;font-family:var(--display);font-weight:700;font-size:13px;letter-spacing:.14em;text-transform:uppercase;background:var(--yellow);border:2px solid var(--ink);border-radius:8px;padding:2px 10px;margin-bottom:12px}
+.section h2{font-size:clamp(28px,4.2vw,44px);font-weight:900}
+.section-lead{color:var(--muted);max-width:34em;margin-top:10px}
+
+/* ---------- Tool grid ---------- */
+.tool-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.tool-card{position:relative;display:flex;flex-direction:column;gap:10px;text-align:left;background:var(--paper);border:var(--bd);border-radius:var(--r);box-shadow:var(--sh);padding:22px;cursor:pointer;transition:transform .15s ease,box-shadow .15s ease}
+.tool-card:hover{transform:translate(-3px,-3px);box-shadow:var(--sh-lg)}
+.tool-card:active{transform:translate(2px,2px);box-shadow:2px 2px 0 var(--ink)}
+.tool-icon{width:56px;height:56px;border:var(--bd);border-radius:14px;display:grid;place-items:center;background:var(--c,var(--yellow))}
+.tool-icon svg{width:30px;height:30px}
+.tool-card h3{font-size:21px;font-weight:900;margin-top:4px}
+.tool-card p{color:var(--muted);font-size:15px}
+.tool-tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:6px}
+.tool-tags span{font-size:12px;font-weight:700;border:2px solid var(--ink);border-radius:999px;padding:1px 9px;background:var(--cream)}
+.tool-go{position:absolute;top:20px;right:20px;width:36px;height:36px;border:2px solid var(--ink);border-radius:50%;display:grid;place-items:center;background:var(--cream);transition:transform .15s}
+.tool-card:hover .tool-go{transform:rotate(-45deg);background:var(--yellow)}
+/* V2.4.2：卡片改為 article，標題內的按鈕延伸覆蓋整張卡片，整張卡片仍可點 */
+.tool-card-btn{background:none;border:0;padding:0;margin:0;font:inherit;color:inherit;text-align:left;cursor:pointer}
+.tool-card-btn::after{content:"";position:absolute;inset:0;border-radius:inherit;z-index:1}
+.tool-card-btn:focus-visible{outline:none}
+.tool-card:focus-within{outline:3px solid var(--ink);outline-offset:3px}
+.notice{display:flex;gap:12px;align-items:flex-start;background:var(--soft-yellow);border:var(--bd);border-radius:14px;padding:14px 16px;margin-top:28px;font-size:15px}
+.notice svg{flex:none;margin-top:2px}
+
+/* ---------- Workspace ---------- */
+.workspace{background:var(--paper);border:var(--bd);border-radius:24px;box-shadow:var(--sh-lg);overflow:hidden}
+.ws-head{background:var(--c,var(--yellow));border-bottom:var(--bd);padding:20px 24px;display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+.ws-head .tool-icon{background:var(--paper)}
+.ws-title{flex:1 1 240px;min-width:0}
+.ws-title h3{font-size:clamp(22px,3vw,28px);font-weight:900}
+.ws-title p{font-size:15px}
+.ws-body{padding:24px;display:grid;gap:26px}
+.ai-badge{display:flex;gap:10px;align-items:flex-start;border:2px dashed var(--ink);border-radius:12px;padding:12px 14px;background:var(--cream);font-size:14px}
+.ai-badge b{background:var(--ink);color:var(--yellow);border-radius:6px;padding:0 6px;font-size:12px;letter-spacing:.06em;flex:none;margin-top:2px}
+.step-block{display:grid;gap:12px}
+.step-label{display:flex;align-items:center;gap:10px;font-weight:900;font-size:18px}
+.step-num{width:30px;height:30px;flex:none;border:2px solid var(--ink);border-radius:50%;display:grid;place-items:center;background:var(--yellow);font-family:var(--display);font-size:15px}
+.step-label small{font-weight:500;font-size:14px;color:var(--muted)}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chip{border:2px solid var(--ink);border-radius:999px;background:var(--paper);padding:7px 15px;font-weight:700;font-size:15px;cursor:pointer;box-shadow:2px 2px 0 var(--ink);transition:transform .1s,background .1s}
+.chip:hover{background:var(--soft-yellow)}
+.chip[aria-pressed="true"]{background:var(--ink);color:var(--yellow);transform:translate(2px,2px);box-shadow:none}
+.fields{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.field{display:grid;gap:6px;min-width:0}
+.field.full{grid-column:1/-1}
+.field label{font-weight:700;font-size:15px}
+.field label em{font-style:normal;color:#B3261E;margin-left:4px}
+.field label span{font-weight:500;color:var(--muted);font-size:13px;margin-left:6px}
+.field input,.field select,.field textarea{width:100%;border:var(--bd);border-radius:12px;background:var(--cream);padding:12px 14px;font-size:16px;transition:box-shadow .12s,background .12s}
+.field textarea{min-height:120px;resize:vertical;line-height:1.6}
+.field input:focus,.field select:focus,.field textarea:focus{outline:none;background:var(--paper);box-shadow:4px 4px 0 var(--yellow),4px 4px 0 3px var(--ink)}
+.field .tip{font-size:13px;color:var(--muted)}
+.field.invalid input,.field.invalid textarea,.field.invalid select{border-color:#B3261E;background:#FFF1EE}
+.form-error{background:var(--coral);border:var(--bd);border-radius:12px;padding:10px 14px;font-weight:700}
+.ws-actions{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.ws-actions .spacer{flex:1}
+.output{border-top:var(--bd);background:var(--soft-yellow);padding:24px;display:grid;gap:16px}
+.output-head{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.output-head h4{margin:0;font-family:var(--display);font-size:20px;font-weight:900}
+.output textarea{width:100%;min-height:300px;border:var(--bd);border-radius:14px;background:var(--paper);padding:16px;font-size:15px;line-height:1.75;resize:vertical}
+.output .tip{font-size:14px;color:var(--muted)}
+.howto-mini{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;font-size:14px;font-weight:700}
+.howto-mini div{background:var(--paper);border:2px solid var(--ink);border-radius:12px;padding:10px 12px}
+.privacy-line{font-size:13px;color:var(--muted);display:flex;gap:8px;align-items:flex-start}
+
+/* ---------- Steps ---------- */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;counter-reset:s}
+.step-card{background:var(--paper);border:var(--bd);border-radius:var(--r);box-shadow:var(--sh);padding:24px;display:grid;gap:12px;align-content:start}
+.step-card:nth-child(1){background:var(--yellow)}
+.step-card:nth-child(2){background:var(--coral)}
+.step-card:nth-child(3){background:var(--mint)}
+.step-big{font-family:var(--display);font-size:56px;font-weight:700;line-height:1;-webkit-text-stroke:2px var(--ink);color:var(--paper)}
+.step-card h3{font-size:22px;font-weight:900}
+.step-card p{font-size:15px}
+.step-card svg{width:64px;height:64px}
+
+/* ---------- FAQ ---------- */
+.faq-list{display:grid;gap:14px;max-width:820px}
+.faq-list details{background:var(--paper);border:var(--bd);border-radius:16px;box-shadow:4px 4px 0 var(--ink)}
+.faq-list summary{list-style:none;cursor:pointer;padding:16px 56px 16px 20px;font-weight:900;font-size:17px;position:relative}
+.faq-list summary::-webkit-details-marker{display:none}
+.faq-list summary::after{content:"+";position:absolute;right:16px;top:50%;transform:translateY(-50%);width:30px;height:30px;border:2px solid var(--ink);border-radius:50%;display:grid;place-items:center;font-family:var(--display);font-size:20px;background:var(--yellow);transition:transform .2s}
+.faq-list details[open] summary::after{content:"−";background:var(--mint)}
+.faq-list details p{padding:0 20px 18px;color:var(--muted)}
+
+/* ---------- Shop ---------- */
+.shop{background:var(--mint);border-block:var(--bd)}
+.shop-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.product{background:var(--paper);border:var(--bd);border-radius:var(--r);box-shadow:var(--sh);padding:20px;display:grid;gap:10px;align-content:start;position:relative}
+.product .badge{justify-self:start;font-size:12px;font-weight:900;border:2px solid var(--ink);border-radius:999px;padding:1px 10px;background:var(--coral)}
+.product h3{font-size:19px;font-weight:900}
+.product p{font-size:14px;color:var(--muted)}
+.product .ptype{font-family:var(--display);font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase}
+.product-cover{height:96px;border:2px solid var(--ink);border-radius:12px;background:var(--cream);display:grid;place-items:center;overflow:hidden}
+.product-cover svg{height:80px;width:auto}
+.stamp{display:inline-flex;align-items:center;gap:10px;background:var(--ink);color:var(--yellow);border-radius:12px;padding:8px 16px;font-weight:900;transform:rotate(-2deg)}
+.shop-note{margin-top:26px;font-weight:700}
+
+/* ---------- Footer ---------- */
+.site-footer{background:var(--ink);color:var(--cream);padding-block:48px 28px}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:32px}
+.footer-grid > div{min-width:0}
+.site-footer .logo-text strong{color:var(--cream)}
+.site-footer .logo-text small{color:var(--yellow)}
+.footer-tag{margin-top:14px;color:#D9D2C3;max-width:26em}
+.site-footer h2{margin:0 0 12px;line-height:1.7;font-weight:700;font-family:var(--display);color:var(--yellow);font-size:14px;letter-spacing:.14em;text-transform:uppercase}
+.footer-links{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.footer-links a,.footer-links button{color:var(--cream);text-decoration:none;background:none;border:0;padding:0;cursor:pointer;font-size:15px;text-align:left}
+.footer-links a:hover,.footer-links button:hover{color:var(--yellow);text-decoration:underline}
+.privacy-box{margin-top:36px;border:2px solid var(--cream);border-radius:14px;padding:14px 16px;font-size:14px;color:#D9D2C3;display:grid;gap:4px}
+.privacy-box strong{color:var(--yellow)}
+.copyright{margin-top:24px;font-size:13px;color:#A8A196;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+
+/* ---------- Toast ---------- */
+.toast{position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom,0px));transform:translate(-50%,140%);background:var(--ink);color:var(--yellow);border:3px solid var(--ink);border-radius:14px;padding:12px 20px;font-weight:900;box-shadow:4px 4px 0 var(--yellow);z-index:80;transition:transform .25s ease,visibility .25s;visibility:hidden;max-width:calc(100% - 32px);text-align:center}
+.toast.show{transform:translate(-50%,0);visibility:visible}
+
+/* ---------- Responsive ---------- */
+@media (max-width:960px){
+  .tool-grid{grid-template-columns:repeat(2,1fr)}
+  .shop-grid{grid-template-columns:repeat(2,1fr)}
+  .hero-grid{grid-template-columns:1fr;gap:28px}
+  .mascot-wrap{max-width:460px;margin-inline:auto;width:100%}
+}
+@media (max-width:820px){
+  .menu-btn{display:inline-flex}
+  .main-nav{position:absolute;left:0;right:0;top:100%;background:var(--cream);border-bottom:var(--bd);flex-direction:column;align-items:stretch;gap:4px;padding:12px max(16px,env(safe-area-inset-right,0px)) 18px max(16px,env(safe-area-inset-left,0px));display:none}
+  .main-nav.open{display:flex}
+  .main-nav a{font-size:17px;padding:12px}
+  .main-nav .btn{margin:8px 0 0}
+  .steps{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .footer-grid > div:first-child{grid-column:1/-1}
+}
+@media (max-width:620px){
+  .hero{padding-block:32px 28px}
+  .hero-sub{font-size:16px}
+  .section{padding-block:52px}
+  .tool-grid{grid-template-columns:1fr;gap:16px}
+  .tool-card{padding:18px}
+  .fields{grid-template-columns:1fr}
+  .ws-body,.output{padding:18px}
+  .ws-head{padding:16px 18px}
+  .howto-mini{grid-template-columns:1fr}
+  .ws-actions .btn{flex:1 1 auto}
+  .ws-actions .spacer{display:none}
+  .hero-cta .btn{flex:1 1 auto}
+}
+@media (max-width:440px){
+  .shop-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .logo-text strong{font-size:16px}
+}
+
+/* ---------- V2.1 手機版優化（只在 620px 以下生效，桌面版不受影響） ---------- */
+.only-mobile{display:none}
+@media (max-width:620px){
+  .only-desktop{display:none}
+  .only-mobile{display:inline}
+  /* 主視覺縮短 */
+  .hero{padding-block:20px 22px}
+  .hero-grid{gap:18px}
+  .eyebrow{font-size:12px;padding:4px 12px;letter-spacing:.06em}
+  .hero h1{font-size:clamp(32px,9.6vw,40px);margin:14px 0 10px;line-height:1.15}
+  .hero-sub{font-size:16px;line-height:1.65;margin-bottom:18px;color:#4A453C}
+  .hero-cta{gap:12px}
+  .hero-cta .btn.big{min-height:54px;padding:10px 16px;font-size:17px}
+  .hero-meta{margin-top:14px;gap:6px 14px;font-size:14px}
+  /* 大腦吉祥物縮小：改成「大腦＋對話泡泡」左右並排 */
+  .mascot-wrap{display:grid;grid-template-columns:clamp(118px,36vw,150px) minmax(0,1fr);grid-template-areas:"brain bubble" "brain hint";align-items:center;column-gap:16px;row-gap:4px;max-width:none}
+  .brain-btn{grid-area:brain;max-width:none;min-height:48px}
+  .bubble{grid-area:bubble;align-self:end;margin:0;font-size:15px;line-height:1.5;padding:10px 12px;min-height:0;box-shadow:4px 4px 0 var(--ink);flex-wrap:wrap;gap:6px}
+  .bubble::after{left:-9px;bottom:auto;top:50%;width:16px;height:16px;border-right:0;border-bottom:var(--bd);border-left:var(--bd);transform:translateY(-50%) rotate(45deg)}
+  .bubble span{min-width:0;overflow-wrap:anywhere}
+  .poke-hint{grid-area:hint;align-self:start;margin:6px 0 0;font-size:13px}
+  /* 跑馬燈與功能區更靠近 */
+  .ticker{padding-block:8px}
+  .ticker-track{font-size:15px}
+  #tools.section{padding-top:26px}
+  #tools .section-head{margin-bottom:18px}
+  .section h2{font-size:28px}
+  .section-lead{font-size:15px;margin-top:6px}
+  .kicker{margin-bottom:8px}
+  /* 功能卡片：圖示在左、文字在右，更緊湊 */
+  .tool-grid{gap:14px}
+  .tool-card{display:grid;grid-template-columns:48px minmax(0,1fr);column-gap:14px;row-gap:4px;padding:16px 16px 14px;align-items:start}
+  .tool-card .tool-icon{grid-row:1/3;width:48px;height:48px;border-radius:12px}
+  .tool-card .tool-icon svg{width:26px;height:26px}
+  .tool-card h3{font-size:19px;margin:2px 40px 0 0}
+  .tool-card p{font-size:15px;line-height:1.6}
+  .tool-card .tool-tags{grid-column:1/-1;padding-top:6px}
+  .tool-go{top:14px;right:14px;width:32px;height:32px}
+  /* 按鈕與點擊範圍 */
+  .btn.small{min-height:44px}
+  .chip{min-height:44px;padding:8px 15px}
+  .faq-list summary{min-height:56px;display:flex;align-items:center}
+  .footer-links a,.footer-links button{display:inline-block;padding:6px 0}
+  .site-footer .footer-links{gap:2px}
+}
+@media (max-width:360px){
+  .hero-cta .btn.big{font-size:16px;padding-inline:12px}
+  .mascot-wrap{column-gap:12px}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+
+/* ---------- V2.2 高情商回覆救援（只影響第一個功能的表單） ---------- */
+.steps-wrap{display:grid;gap:26px}
+.rs-step{display:grid;gap:12px;border:var(--bd);border-radius:16px;background:var(--paper);padding:18px;box-shadow:4px 4px 0 var(--ink)}
+.rs-step .step-label{font-size:17px;flex-wrap:wrap;row-gap:4px}
+.rs-step .step-num{width:auto;min-width:30px;padding:0 8px;border-radius:999px;font-size:13px;letter-spacing:.04em}
+.tag-req,.tag-opt{display:inline-block;font-size:12px;font-weight:900;border:2px solid var(--ink);border-radius:999px;padding:0 8px;line-height:20px}
+.tag-req{background:var(--coral)}
+.tag-opt{background:var(--paper);color:var(--muted);border-color:var(--muted)}
+.rs-hint{font-size:14px;color:var(--muted);margin:-4px 0 0}
+.chips.examples .chip{border-style:dashed;box-shadow:none;background:var(--cream);font-size:14px}
+.chips.examples .chip:hover{background:var(--soft-yellow)}
+.chips.adds .chip{font-size:14px;box-shadow:none;background:var(--cream)}
+.chips.adds .chip::before{content:"＋";margin-right:2px}
+.rs-step textarea,.rs-step input[type=text]{width:100%;border:var(--bd);border-radius:12px;background:var(--cream);padding:12px 14px;font-size:16px;line-height:1.6;transition:box-shadow .12s,background .12s}
+.rs-step textarea{min-height:110px;resize:vertical}
+.rs-step textarea:focus,.rs-step input[type=text]:focus{outline:none;background:var(--paper);box-shadow:4px 4px 0 var(--yellow),4px 4px 0 3px var(--ink)}
+.rs-step.invalid{border-color:#B3261E;background:#FFF1EE}
+.rs-step.invalid textarea{border-color:#B3261E}
+.rs-sub{font-size:13px;font-weight:700;color:var(--muted)}
+.rs-count{font-size:13px;color:var(--muted);text-align:right}
+.rs-privacy{display:flex;gap:10px;align-items:flex-start;border:2px solid var(--ink);border-radius:12px;padding:12px 14px;background:var(--mint);font-size:14px;line-height:1.6}
+.rs-privacy b{flex:none}
+.chips.multi .chip[aria-pressed="true"]::before{content:"✓ "}
+@media (max-width:620px){
+  .rs-step{padding:14px;gap:10px;box-shadow:3px 3px 0 var(--ink)}
+  .rs-step .step-label{font-size:16px}
+  .chips{gap:8px}
+  .chips.single .chip,.chips.multi .chip{flex:1 1 auto;justify-content:center;text-align:center}
+}
+
+/* ---------- V2.3 五大功能步驟表單（沿用高情商回覆救援的樣式） ---------- */
+#flowSteps{display:contents}
+.rs-line{width:100%;min-width:0;border:var(--bd);border-radius:12px;background:var(--cream);padding:12px 14px;font-size:16px;line-height:1.6;transition:box-shadow .12s,background .12s}
+.rs-line:focus{outline:none;background:var(--paper);box-shadow:4px 4px 0 var(--yellow),4px 4px 0 3px var(--ink)}
+.rs-step.invalid .rs-line{border-color:#B3261E}
+.rs-safety{display:flex;gap:10px;align-items:flex-start;border:2px solid var(--ink);border-radius:12px;padding:12px 14px;background:var(--coral);font-size:14px;line-height:1.6}
+.rs-safety b:first-child{flex:none}
+.chip{overflow-wrap:anywhere}
+
+/* ---------- V2.4.3 A 職場生存指南頁專用 ---------- */
+.breadcrumb{padding-top:18px}
+.breadcrumb ol{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;align-items:center;gap:4px 8px;font-size:14px;font-weight:700}
+.breadcrumb li{display:inline-flex;align-items:center;gap:8px;min-width:0}
+.breadcrumb li+li::before{content:"›";font-family:var(--display);font-size:18px;line-height:1;color:var(--muted)}
+.breadcrumb a{text-decoration:none;border-bottom:2px solid var(--ink);padding:6px 0 1px}
+.breadcrumb a:hover{background:var(--yellow)}
+.breadcrumb [aria-current]{color:var(--muted)}
+.page-hero{padding-block:28px 40px}
+.page-hero .hero-grid{grid-template-columns:1.25fr .75fr}
+.page-hero h1{font-size:clamp(32px,4.6vw,54px);font-weight:900;margin:18px 0 16px;letter-spacing:-.02em;line-height:1.18}
+.page-hero .hero-sub{max-width:34em}
+.case-art{width:100%;max-width:340px;margin-inline:auto;display:block;height:auto;overflow:visible}
+.tool-section{padding-top:44px}
+.tool-section .workspace{margin-top:4px}
+a.btn{color:var(--ink)}
+a.btn.ink{color:var(--yellow)}
+.guide{display:grid;gap:22px}
+.guide-block{background:var(--paper);border:var(--bd);border-radius:var(--r);box-shadow:var(--sh);padding:28px;display:grid;gap:14px}
+.guide-block h2{font-size:clamp(24px,3.2vw,32px);font-weight:900}
+.guide-block h3{font-size:19px;font-weight:900;margin-top:6px}
+.guide-block p,.guide-block li{color:#3F3A31}
+.guide-block ul,.guide-block ol{margin:0;padding-left:1.4em;display:grid;gap:8px}
+.guide-block strong{color:var(--ink)}
+.guide-num{justify-self:start;font-family:var(--display);font-weight:700;font-size:13px;letter-spacing:.12em;border:2px solid var(--ink);border-radius:8px;padding:1px 10px;background:var(--c,var(--yellow))}
+.say{border:2px solid var(--ink);border-left-width:8px;border-radius:12px;background:var(--cream);padding:12px 16px;font-weight:700;color:var(--ink)}
+.say small{display:block;font-family:var(--display);font-size:12px;letter-spacing:.1em;color:var(--muted);font-weight:700;margin-bottom:2px}
+.law-note{display:flex;gap:10px;align-items:flex-start;border:2px dashed var(--ink);border-radius:12px;background:var(--soft-yellow);padding:12px 14px;font-size:15px}
+.law-note b{flex:none}
+.script-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:4px}
+.script-card{border:var(--bd);border-radius:16px;background:var(--cream);padding:18px;display:grid;gap:10px;align-content:start;box-shadow:4px 4px 0 var(--ink)}
+.script-card:nth-child(3n+1){background:#FFF6CF}
+.script-card:nth-child(3n+2){background:#FFE9E4}
+.script-card:nth-child(3n){background:#EAF4E3}
+.script-card h3{margin:0;font-size:18px}
+.script-card .say{background:var(--paper)}
+.script-card .tip-line{font-size:14px;color:var(--muted)}
+.howto-steps{list-style:none;padding:0!important;counter-reset:hs}
+.howto-steps li{counter-increment:hs;position:relative;padding-left:48px;min-height:36px}
+.howto-steps li::before{content:counter(hs);position:absolute;left:0;top:0;width:34px;height:34px;border:2px solid var(--ink);border-radius:50%;display:grid;place-items:center;background:var(--yellow);font-family:var(--display);font-weight:700;color:var(--ink)}
+.guide-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:6px}
+.related-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.related-grid .tool-card{cursor:pointer}
+a.tool-card-btn{text-decoration:none}
+.related-grid .tool-card .go-text{font-size:14px;font-weight:900;margin-top:auto;padding-top:6px;text-decoration:underline;text-underline-offset:3px}
+@media (max-width:960px){
+  .page-hero .hero-grid{grid-template-columns:1fr}
+  .case-art{max-width:300px}
+  .related-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:620px){
+  .page-hero{padding-block:16px 24px}
+  .page-hero h1{font-size:clamp(28px,8.2vw,36px);margin:12px 0 10px}
+  .case-art{max-width:200px;margin-top:-6px}
+  .tool-section{padding-top:28px}
+  .guide-block{padding:20px 18px;box-shadow:4px 4px 0 var(--ink)}
+  .script-grid{grid-template-columns:1fr}
+  .related-grid{grid-template-columns:1fr;gap:16px}
+  .related-grid .tool-card .go-text{grid-column:1/-1}
+  .breadcrumb{padding-top:12px}
+  .breadcrumb a{display:inline-block;padding:10px 0 2px}
+  .guide-cta .btn{flex:1 1 auto}
+}
+
+/* ---------- V2.4.3 B 功能獨立頁共用補充 ---------- */
+.guide-block ul.pain-list{list-style:none;padding-left:0;gap:10px}
+.pain-list li{position:relative;padding:10px 14px 10px 46px;border:2px solid var(--ink);border-radius:12px;background:var(--cream)}
+.pain-list li::before{content:"!";position:absolute;left:12px;top:10px;width:24px;height:24px;border:2px solid var(--ink);border-radius:50%;background:var(--yellow);font-family:var(--display);font-weight:700;font-size:14px;line-height:20px;text-align:center;color:var(--ink)}
+.guide-block p a:not(.btn),.guide-block li a:not(.btn),.law-note a,.faq-list a{color:var(--ink);font-weight:700;text-decoration:underline;text-underline-offset:3px}
+
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav-row">
+    <a class="logo" href="/" aria-label="AI 人生解答所 回到首頁">
+      <svg class="logo-mark" viewBox="0 0 64 64" aria-hidden="true"><rect x="3" y="3" width="58" height="58" rx="16" fill="#FFD84D" stroke="#202020" stroke-width="5"/><circle cx="24" cy="30" r="6" fill="#202020"/><circle cx="42" cy="30" r="6" fill="#202020"/><path d="M22 44 q10 7 20 0" stroke="#202020" stroke-width="5" fill="none" stroke-linecap="round"/></svg>
+      <span class="logo-text"><strong>AI 人生解答所</strong><small>Life SOS</small></span>
+    </a>
+    <button class="menu-btn" id="menuBtn" type="button" aria-label="開啟選單" aria-expanded="false" aria-controls="mainNav"><span></span></button>
+    <nav class="main-nav" id="mainNav" aria-label="主要選單">
+      <a href="/#tools">六大功能</a>
+      <a href="/#how">使用教學</a>
+      <a href="/#faq">常見問題</a>
+      <a href="/#shop">人生外掛商店</a>
+      <a class="btn small" href="#tool" data-scroll="tool">開始使用</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <div class="container">
+    <nav class="breadcrumb" aria-label="麵包屑導覽">
+      <ol>
+        <li><a href="/">首頁</a></li>
+        <li><span aria-current="page">幫我寫點東西</span></li>
+      </ol>
+    </nav>
+  </div>
+
+  <!-- ========== 頁面主標題 ========== -->
+  <section class="hero page-hero">
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <span class="eyebrow"><i></i>LIFE SOS｜幫我寫點東西</span>
+        <h1>文字卡住寫不出來？<br>免費 AI 寫作工具<span class="hl">幫我寫點東西</span></h1>
+        <p class="hero-sub">Email 開頭想了半小時、社群貼文擠不出梗、道歉訊息怎麼寫都不對？說清楚寫給誰、想達成什麼，剩下交給 AI。</p>
+        <div class="hero-cta">
+          <a class="btn big" href="#tool" data-scroll="tool">
+            <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" stroke="#202020" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            開始寫點東西
+          </a>
+          <a class="btn big white" href="#scripts" data-scroll="scripts">先看文案範例</a>
+        </div>
+        <div class="hero-meta"><span>免費使用</span><span>本站免註冊</span><span>內容不會上傳</span></div>
+      </div>
+      <svg class="case-art" viewBox="0 0 360 300" role="img" aria-label="一本拿著鉛筆、滿頭大汗的綠色筆記本角色，腳邊有揉成一團的廢紙，旁邊貼著「寫不出來…」「Email 開頭？」「文案沒梗」的便利貼">
+        <g class="note-a">
+          <rect x="2" y="22" width="108" height="52" rx="6" fill="#FFD84D" stroke="#202020" stroke-width="3" transform="rotate(-8 56 48)"/>
+          <text x="56" y="54" text-anchor="middle" font-size="16" font-weight="900" fill="#202020" transform="rotate(-8 56 48)">寫不出來…</text>
+        </g>
+        <g class="note-b">
+          <rect x="242" y="12" width="112" height="52" rx="6" fill="#FFAD9F" stroke="#202020" stroke-width="3" transform="rotate(7 298 38)"/>
+          <text x="298" y="44" text-anchor="middle" font-size="15" font-weight="900" fill="#202020" transform="rotate(7 298 38)">Email 開頭？</text>
+        </g>
+        <g class="float">
+          <path d="M146 256 l-4 18 M214 256 l4 18" stroke="#202020" stroke-width="6" stroke-linecap="round"/>
+          <ellipse cx="136" cy="276" rx="15" ry="6.5" fill="#202020"/><ellipse cx="224" cy="276" rx="15" ry="6.5" fill="#202020"/>
+          <rect x="98" y="78" width="164" height="180" rx="18" fill="#C5DFB5" stroke="#202020" stroke-width="6"/>
+          <rect x="122" y="96" width="122" height="52" rx="8" fill="#FFF9ED" stroke="#202020" stroke-width="3.5"/>
+          <path d="M134 114 h70 M134 130 h46" stroke="#202020" stroke-width="3.5" stroke-linecap="round"/>
+          <g fill="#FFF9ED" stroke="#202020" stroke-width="3.5">
+            <circle cx="98" cy="110" r="8"/><circle cx="98" cy="146" r="8"/><circle cx="98" cy="182" r="8"/><circle cx="98" cy="218" r="8"/>
+          </g>
+          <circle cx="154" cy="182" r="14" fill="#FFFFFF" stroke="#202020" stroke-width="4"/>
+          <circle cx="210" cy="182" r="14" fill="#FFFFFF" stroke="#202020" stroke-width="4"/>
+          <circle cx="158" cy="178" r="6" fill="#202020"/><circle cx="214" cy="178" r="6" fill="#202020"/>
+          <path d="M140 162 l26 4 M198 166 l26 -4" stroke="#202020" stroke-width="4.5" stroke-linecap="round"/>
+          <path d="M168 222 h28" stroke="#202020" stroke-width="5" stroke-linecap="round"/>
+          <ellipse cx="132" cy="210" rx="9" ry="5.5" fill="#FF8A78"/><ellipse cx="234" cy="210" rx="9" ry="5.5" fill="#FF8A78"/>
+          <path d="M262 190 q22 -6 30 -30" stroke="#202020" stroke-width="6" fill="none" stroke-linecap="round"/>
+          <g transform="rotate(30 300 130)">
+            <rect x="290" y="78" width="22" height="86" rx="3" fill="#FFD84D" stroke="#202020" stroke-width="4"/>
+            <rect x="290" y="70" width="22" height="16" rx="4" fill="#FFAD9F" stroke="#202020" stroke-width="4"/>
+            <path d="M290 164 l11 22 l11 -22z" fill="#FFF9ED" stroke="#202020" stroke-width="4" stroke-linejoin="round"/>
+          </g>
+          <path class="drop" d="M84 70 q9 13 0 20 q-9 -7 0 -20z" fill="#FFFFFF" stroke="#202020" stroke-width="3"/>
+        </g>
+        <g>
+          <circle cx="44" cy="262" r="20" fill="#FFFFFF" stroke="#202020" stroke-width="3.5"/>
+          <path d="M28 258 l8 -6 l6 8 l8 -7 l6 7 M32 270 l7 -5 l6 6 l7 -5" stroke="#202020" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="82" cy="276" r="13" fill="#FFFFFF" stroke="#202020" stroke-width="3"/>
+          <path d="M74 274 l5 -4 l4 5 l5 -4" stroke="#202020" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+        </g>
+        <g class="note-a">
+          <rect x="256" y="222" width="98" height="48" rx="6" fill="#FFFFFF" stroke="#202020" stroke-width="3" transform="rotate(-5 305 246)"/>
+          <text x="305" y="252" text-anchor="middle" font-size="16" font-weight="900" fill="#202020" transform="rotate(-5 305 246)">文案沒梗</text>
+        </g>
+      </svg>
+    </div>
+  </section>
+
+  <div class="ticker" aria-hidden="true">
+    <div class="ticker-track">
+      <span>Email 開頭卡了半小時</span><span>社群貼文沒梗</span><span>道歉訊息不知道怎麼寫</span><span>離職感謝信</span><span>工作通知要寫清楚</span><span>文案擠不出來</span>
+      <span>Email 開頭卡了半小時</span><span>社群貼文沒梗</span><span>道歉訊息不知道怎麼寫</span><span>離職感謝信</span><span>工作通知要寫清楚</span><span>文案擠不出來</span>
+    </div>
+  </div>
+
+  <!-- ========== 互動工具（完整移植自首頁 V2.4.3 A） ========== -->
+  <section class="section tool-section" id="tool" aria-labelledby="toolHeading">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <span class="kicker">免費 AI 工具</span>
+          <h2 id="toolHeading">把想說的話整理成一段 AI 寫作指令</h2>
+          <p class="section-lead"><span class="only-desktop">7 個步驟大部分用點的就好。填完按「產生 AI 指令」，複製貼到 ChatGPT，就能拿到一份可以直接使用的完整文字、兩份不同策略的替代版本和推薦原因。</span><span class="only-mobile">7 個步驟大多用點的，填完複製貼到 ChatGPT 就好。</span></p>
+        </div>
+      </div>
+
+      <div id="workspace" class="workspace">
+        <div class="ws-head" id="wsHead" style="--c:#C5DFB5">
+          <div class="tool-icon" id="wsIcon"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M6 26l2-7L21 6l5 5-13 13z" fill="#fff" stroke="#202020" stroke-width="2.8" stroke-linejoin="round"/><path d="M18 9l5 5M6 26h20" stroke="#202020" stroke-width="2.6" stroke-linecap="round"/></svg></div>
+          <div class="ws-title">
+            <h3 id="wsTitle">幫我寫點東西</h3>
+            <p id="wsIntro">腦袋有想法，文字卻卡住？交給我。說清楚寫給誰、想達成什麼，拿到可以直接貼上的文字。</p>
+          </div>
+          <a class="btn small white" href="/#tools" id="backTop">
+            <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H6M11 6l-6 6 6 6" stroke="#202020" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            返回功能列表
+          </a>
+        </div>
+
+        <form class="ws-body" id="toolForm" novalidate>
+          <div class="ai-badge"><b>提醒</b><span id="aiBadgeText">本站目前提供的是「AI 指令」，不會直接回答你。填完 7 個步驟按「產生 AI 指令」，再複製貼到 ChatGPT，就會拿到一份可直接使用的完整文字、兩份不同策略的替代版本，以及推薦原因。</span></div>
+
+          <div id="flowSteps"><div class="steps-wrap" id="steps_write"><div class="rs-privacy"><b>🔒</b><span>請用「A、主管、他」代替真名，<b>不要輸入真實姓名、電話、帳號、密碼</b>或其他敏感個資。你填的內容只在你的瀏覽器裡組成指令，不會傳到任何伺服器或分析工具。</span></div><div class="rs-step" id="write_use" data-step="use"><div class="step-label"><span class="step-num">STEP 01</span>這段文字的用途<span class="tag-req">必填</span></div><div class="chips single" role="group" aria-label="這段文字的用途"><button type="button" class="chip" aria-pressed="false" data-v="LINE 訊息">LINE 訊息</button><button type="button" class="chip" aria-pressed="false" data-v="Email">Email</button><button type="button" class="chip" aria-pressed="false" data-v="工作通知">工作通知</button><button type="button" class="chip" aria-pressed="false" data-v="客戶回覆">客戶回覆</button><button type="button" class="chip" aria-pressed="false" data-v="道歉訊息">道歉訊息</button><button type="button" class="chip" aria-pressed="false" data-v="感謝訊息">感謝訊息</button><button type="button" class="chip" aria-pressed="false" data-v="社群貼文">社群貼文</button><button type="button" class="chip" aria-pressed="false" data-v="其他">其他</button></div><input type="text" class="rs-line" id="write_use_other" maxlength="40" autocomplete="off" hidden="" placeholder="例如：卡片、自我介紹（選填）" aria-label="這段文字的用途：其他的說明"></div><div class="rs-step" id="write_reader" data-step="reader"><div class="step-label"><span class="step-num">STEP 02</span>誰會讀到它？<span class="tag-req">必填</span></div><div class="chips single" role="group" aria-label="誰會讀到它？"><button type="button" class="chip" aria-pressed="false" data-v="朋友">朋友</button><button type="button" class="chip" aria-pressed="false" data-v="家人">家人</button><button type="button" class="chip" aria-pressed="false" data-v="另一半">另一半</button><button type="button" class="chip" aria-pressed="false" data-v="主管">主管</button><button type="button" class="chip" aria-pressed="false" data-v="同事">同事</button><button type="button" class="chip" aria-pressed="false" data-v="客戶">客戶</button><button type="button" class="chip" aria-pressed="false" data-v="社群粉絲">社群粉絲</button><button type="button" class="chip" aria-pressed="false" data-v="其他">其他</button></div><input type="text" class="rs-line" id="write_reader_other" maxlength="40" autocomplete="off" hidden="" placeholder="例如：房東、老師、全公司（選填）" aria-label="誰會讀到它？：其他的說明"></div><div class="rs-step" id="write_content" data-step="content"><div class="step-label"><span class="step-num">STEP 03</span>你想傳達的內容<span class="tag-req">必填</span></div><label for="write_content_text" class="rs-hint">用你自己的話寫重點就好，不用修飾。點一個常見情境帶入範例：</label><div class="chips examples" role="group" aria-label="常見情境範例"><button type="button" class="chip" data-ex="0">LINE 訊息</button><button type="button" class="chip" data-ex="1">Email</button><button type="button" class="chip" data-ex="2">工作通知</button><button type="button" class="chip" data-ex="3">客戶回覆</button><button type="button" class="chip" data-ex="4">道歉訊息</button><button type="button" class="chip" data-ex="5">感謝訊息</button><button type="button" class="chip" data-ex="6">社群貼文</button></div><textarea id="write_content_text" maxlength="1500" placeholder="例如：想跟主管說專案會晚一週，原因是廠商延遲交貨。"></textarea><div class="rs-count"><span id="write_content_count">0</span> / 1500 字</div></div><div class="rs-step" id="write_aim" data-step="aim"><div class="step-label"><span class="step-num">STEP 04</span>希望達成什麼目的？<span class="tag-req">必填</span><span class="rs-sub">可複選</span></div><div class="chips multi" role="group" aria-label="希望達成什麼目的？"><button type="button" class="chip" aria-pressed="false" data-v="把事情說清楚">把事情說清楚</button><button type="button" class="chip" aria-pressed="false" data-v="讓對方採取行動">讓對方採取行動</button><button type="button" class="chip" aria-pressed="false" data-v="修復關係">修復關係</button><button type="button" class="chip" aria-pressed="false" data-v="表達感謝">表達感謝</button><button type="button" class="chip" aria-pressed="false" data-v="留下好印象">留下好印象</button><button type="button" class="chip" aria-pressed="false" data-v="吸引互動或購買">吸引互動或購買</button></div></div><div class="rs-step" id="write_tone" data-step="tone"><div class="step-label"><span class="step-num">STEP 05</span>文字語氣<span class="tag-req">必填</span><span class="rs-sub">已預選，可更換</span></div><div class="chips single" role="group" aria-label="文字語氣"><button type="button" class="chip" aria-pressed="true" data-v="自然親切">自然親切</button><button type="button" class="chip" aria-pressed="false" data-v="專業得體">專業得體</button><button type="button" class="chip" aria-pressed="false" data-v="溫暖真誠">溫暖真誠</button><button type="button" class="chip" aria-pressed="false" data-v="幽默有梗">幽默有梗</button><button type="button" class="chip" aria-pressed="false" data-v="簡潔俐落">簡潔俐落</button><button type="button" class="chip" aria-pressed="false" data-v="誠懇正式">誠懇正式</button></div></div><div class="rs-step" id="write_len" data-step="len"><div class="step-label"><span class="step-num">STEP 06</span>文字長度<span class="tag-req">必填</span><span class="rs-sub">已預選，可更換</span></div><div class="chips single" role="group" aria-label="文字長度"><button type="button" class="chip" aria-pressed="false" data-v="精簡">精簡</button><button type="button" class="chip" aria-pressed="true" data-v="適中">適中</button><button type="button" class="chip" aria-pressed="false" data-v="完整">完整</button></div></div><div class="rs-step" id="write_keep" data-step="keep"><div class="step-label"><span class="step-num">STEP 07</span>必須保留的資訊<span class="tag-opt">選填</span></div><label for="write_keep_text" class="rs-hint">日期、時間、金額、地點、連結等，會原封不動放進文字裡。</label><textarea id="write_keep_text" maxlength="600" placeholder="例如：週六日 12:00 開賣、售價 120 元"></textarea></div></div></div>
+
+          <div class="form-error" id="formError" role="alert" hidden></div>
+
+          <div class="ws-actions">
+            <button class="btn big" type="submit" id="makeBtn">
+              <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.4 6.6L21 11l-6.6 2.4L12 20l-2.4-6.6L3 11l6.6-2.4z" fill="#202020"/></svg>
+              產生 AI 指令
+            </button>
+            <button class="btn white" type="button" id="exampleBtn">填入完整範例</button>
+            <span class="spacer"></span>
+            <button class="btn white" type="button" id="resetBtn">重新填寫</button>
+          </div>
+        </form>
+
+        <div class="output" id="output" hidden>
+          <div class="output-head">
+            <h4>你的專屬 AI 指令完成了</h4>
+            <span class="tip">可以直接在框框裡修改內容</span>
+          </div>
+          <label for="promptOut" class="tip" style="position:absolute;left:-9999px">產生的 AI 指令</label>
+          <textarea id="promptOut" spellcheck="false"></textarea>
+          <div class="ws-actions">
+            <button class="btn" type="button" id="copyBtn">
+              <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="12" height="13" rx="2" fill="none" stroke="#202020" stroke-width="2.5"/><path d="M16 8V5a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v11a2 2 0 0 0 2 2h2" fill="none" stroke="#202020" stroke-width="2.5"/></svg>
+              <span id="copyLabel">一鍵複製指令</span>
+            </button>
+            <a class="btn ink" id="openGpt" href="https://chatgpt.com/" target="_blank" rel="noopener noreferrer">
+              複製並開啟 ChatGPT
+              <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8" stroke="#FFD84D" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+            <span class="spacer"></span>
+            <button class="btn white small" type="button" id="resetBtn2">重新填寫</button>
+            <a class="btn white small" href="/#tools" id="backBtn2">返回功能列表</a>
+          </div>
+          <div class="howto-mini">
+            <div>① 按「一鍵複製指令」</div>
+            <div>② 打開 ChatGPT 對話框</div>
+            <div>③ 貼上、送出，等軍師開講</div>
+          </div>
+          <p class="privacy-line">
+            <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" style="flex:none;margin-top:3px"><path d="M12 2l8 3v6c0 5-3.5 9-8 11-4.5-2-8-6-8-11V5z" fill="#C5DFB5" stroke="#202020" stroke-width="2"/></svg>
+            你填的內容只在這個瀏覽器裡組成指令，不會傳到我們的伺服器或任何分析工具。按「複製並開啟 ChatGPT」只會打開 ChatGPT 首頁，不會自動送出內容；你貼上之後，資料會依該平台的隱私政策處理。
+          </p>
+        </div>
+      </div>
+
+      <div class="notice">
+        <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="#FFD84D" stroke="#202020" stroke-width="2.5"/><path d="M12 7v6M12 16.5v.5" stroke="#202020" stroke-width="2.8" stroke-linecap="round"/></svg>
+        <p><b>先說清楚：</b>這裡是「AI 指令產生工具」，網站本身還沒有直接串接 AI。我們會幫你把想寫的內容整理成一段好用的寫作指令，你再複製貼到 ChatGPT（或其他 AI 工具）取得文字。AI 寫出來的內容請自己再檢查一次，尤其是日期、金額和名字。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SEO 指南內容 ========== -->
+  <section class="section" id="guide" style="padding-top:24px" aria-label="幫我寫點東西使用指南">
+    <div class="container guide">
+
+      <article class="guide-block" id="pain">
+        <span class="guide-num">GUIDE 01</span>
+        <h2>腦袋有想法，字卻擠不出來？</h2>
+        <ul class="pain-list">
+          <li><strong>開頭卡最久：</strong>一封 Email 光是第一句就想了半小時。</li>
+          <li><strong>寫出來不像自己：</strong>不是太生硬，就是太隨便，怎麼改都怪怪的。</li>
+          <li><strong>直接問 AI，結果很有 AI 味：</strong>一堆制式開頭、驚嘆號和用不到的形容詞。</li>
+          <li><strong>重要資訊被改掉：</strong>日期、金額、時間被 AI 自己「優化」了。</li>
+        </ul>
+        <h3>幫我寫點東西可以幫你做什麼？</h3>
+        <p>選擇文字用途和閱讀對象，用自己的話寫下想傳達的重點，再挑目的、語氣和長度。工具會整理成一段 AI 寫作指令，請 AI 給你<strong>一份可以直接使用的完整版本、兩份不同策略的替代版本，以及推薦原因</strong>。你列出的日期、金額等資訊，會要求 AI 原封不動保留。</p>
+      </article>
+
+      <article class="guide-block" id="keys" style="--c:var(--coral)">
+        <span class="guide-num">GUIDE 02</span>
+        <h2>讓 AI 文案生成更好用的 4 個關鍵</h2>
+        <p>AI 寫得好不好，很大一部分取決於你給它的資訊。下次用 AI 寫作工具前，先準備好這四件事：</p>
+        <h3>說清楚寫給誰</h3>
+        <p>寫給主管、客戶、朋友或粉絲，用字和分寸完全不同。對象越具體，AI 越能抓到語氣。</p>
+        <h3>只設定一到兩個主要目的</h3>
+        <p>「把事情說清楚」和「吸引購買」需要的寫法不一樣。目的太多，文字就容易失焦。</p>
+        <h3>指定語氣和長度</h3>
+        <p>同樣的內容，「簡潔俐落」和「溫暖真誠」寫出來的感覺差很多。先決定你要哪一種。</p>
+        <h3>列出不能改的資訊</h3>
+        <p>日期、時間、金額、地點、連結這些資訊，最好另外列出來，並要求 AI 不可以改動。</p>
+      </article>
+
+      <article class="guide-block" id="types" style="--c:var(--mint)">
+        <span class="guide-num">GUIDE 03</span>
+        <h2>不同用途的寫作重點</h2>
+        <h3>LINE 訊息</h3>
+        <p>像真人聊天，句子短、口語化，一則訊息講一件事。重要的事可以分成兩則傳。</p>
+        <h3>Email</h3>
+        <p>主旨直接寫出重點，例如「【進度更新】A 專案延後一週交付」；內文先講結論，再補充原因和下一步。</p>
+        <h3>社群貼文</h3>
+        <p>第一句就要讓人停下來，可以用問題、反差或數字開頭；結尾加一個明確的行動，例如留言、分享或購買方式。</p>
+        <h3>道歉與感謝</h3>
+        <p>具體說出是哪件事，比一句「對不起」「謝謝」更有誠意；道歉時也可以說明接下來會怎麼做。</p>
+      </article>
+
+      <article class="guide-block" id="scripts" style="--c:var(--coral)">
+        <span class="guide-num">GUIDE 04</span>
+        <h2>常見寫作情境及文案範例</h2>
+        <p>下面是幾個常見情境的參考寫法，〔〕裡的內容請換成你自己的資訊。想要更貼近你需求、還有多個版本可以挑的文字，可以用上方的工具產生專屬 AI 指令。</p>
+        <div class="script-grid">
+          <section class="script-card">
+            <h3>約很久沒見的朋友</h3>
+            <p class="say"><small>LINE 訊息</small>「欸～好久沒見了！最近突然想到我們以前常去的那間店，下個月要不要找一天一起吃個飯？」</p>
+            <p class="tip-line">用一個共同回憶開頭，邀約就不會顯得突然。</p>
+          </section>
+          <section class="script-card">
+            <h3>跟主管報告進度延遲</h3>
+            <p class="say"><small>Email 主旨</small>【進度更新】〔專案名稱〕預計延後一週交付</p>
+            <p class="say"><small>內文開頭</small>「〔主管稱呼〕您好，跟您報告〔專案名稱〕的進度：因為廠商延遲交貨，預計會延後一週，目前的補救方式如下。」</p>
+            <p class="tip-line">先講結論和影響，再說原因和補救方式，主管最快掌握狀況。</p>
+          </section>
+          <section class="script-card">
+            <h3>商品晚到，向客戶道歉</h3>
+            <p class="say"><small>客戶回覆</small>「非常抱歉，這次商品比預計晚了三天才送到，讓您久等了。我們已經和物流確認原因，下次訂購時可以使用〔折扣內容〕，謝謝您的包容。」</p>
+            <p class="tip-line">說出具體延遲多久、做了什麼處理，比只說「造成不便敬請見諒」更有誠意。</p>
+          </section>
+          <section class="script-card">
+            <h3>離職前謝謝主管</h3>
+            <p class="say"><small>感謝訊息</small>「這三年謝謝您的照顧。從怎麼做簡報到怎麼跟客戶溝通，都是您一點一點教我的，這些我會一直帶著。」</p>
+            <p class="tip-line">舉出一兩件具體的事，感謝會更真誠、更讓人記得。</p>
+          </section>
+          <section class="script-card">
+            <h3>甜點店週末限定貼文</h3>
+            <p class="say"><small>社群貼文</small>「檸檬塔只做 30 個，因為師傅說再多他會哭🍋 週六日 12:00 開賣，一顆 120 元，賣完就真的沒了。」</p>
+            <p class="tip-line">幽默開頭、清楚資訊、明確的限量感，讓人想馬上行動。</p>
+          </section>
+          <section class="script-card">
+            <h3>系統維護工作通知</h3>
+            <p class="say"><small>工作通知</small>「各位同仁好：〔日期〕下午 2:00～5:00 進行系統維護，期間無法登入內部系統，請大家提前存檔。如有問題請聯絡〔窗口〕。」</p>
+            <p class="tip-line">時間、影響範圍、要做什麼、找誰，四個資訊一次給齊。</p>
+          </section>
+        </div>
+      </article>
+
+      <article class="guide-block" id="howto" style="--c:var(--mint)">
+        <span class="guide-num">GUIDE 05</span>
+        <h2>如何使用 AI 寫作工具「幫我寫點東西」？</h2>
+        <ol class="howto-steps">
+          <li><strong>選擇文字用途和閱讀對象：</strong>例如「Email」＋「主管」。找不到符合的，可以選「其他」再補一句說明。</li>
+          <li><strong>用自己的話寫下想傳達的內容：</strong>寫重點就好，不用修飾。不知道怎麼寫，可以點常見情境帶入範例再修改。</li>
+          <li><strong>選擇目的、語氣和長度，列出必須保留的資訊：</strong>語氣和長度已經預選好，可以依你的需求更換。</li>
+          <li><strong>產生 AI 指令並複製：</strong>按「產生 AI 指令」，再按「一鍵複製指令」或「複製並開啟 ChatGPT」，貼到 ChatGPT、Claude、Gemini 等 AI 工具送出。</li>
+        </ol>
+        <p>AI 會回覆一份可以直接使用的完整版本、兩份不同策略的替代版本，以及推薦原因。送出或發布前，記得再檢查一次日期、金額和名字。</p>
+        <div class="guide-cta">
+          <a class="btn" href="#tool" data-scroll="tool">開始使用 AI 寫作工具</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ========== FAQ ========== -->
+  <section class="section" id="faq" style="padding-top:24px">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <span class="kicker">常見問題</span>
+          <h2>AI 寫作常見問題</h2>
+        </div>
+      </div>
+      <div class="faq-list">
+        <details open>
+          <summary>AI 寫作工具可以幫我寫哪些東西？</summary>
+          <p>「幫我寫點東西」適合各種日常和工作上的短文字，例如 LINE 訊息、Email、工作通知、客戶回覆、道歉訊息、感謝訊息和社群貼文。找不到符合的用途，也可以選「其他」，例如卡片、自我介紹。</p>
+        </details>
+        <details>
+          <summary>AI 生成的文案可以直接使用嗎？</summary>
+          <p>可以當作很好的草稿，但建議送出或發布前再檢查一次，尤其是日期、金額、名字和承諾等內容。我們的 AI 指令會要求 AI 保留你列出的資訊、不要自行加入不存在的事實，需要你補充的地方會用〔〕留空格。</p>
+        </details>
+        <details>
+          <summary>怎麼讓 AI 寫的文字比較不像 AI？</summary>
+          <p>給 AI 越具體的資訊越好：寫給誰、想達成什麼、想要的語氣和長度。也可以請 AI 避免制式的開頭和結尾，少用驚嘆號。本頁工具產生的指令已經包含這些要求，還會一次提供三個不同版本讓你挑選。</p>
+        </details>
+        <details>
+          <summary>Email 主旨要怎麼寫？</summary>
+          <p>主旨直接寫出重點和需要對方做的事，例如「【請協助確認】週五會議時間」或「【進度更新】A 專案延後一週交付」。避免只寫「你好」「有件事想請教」，讓對方一看主旨就知道內容和急迫程度。</p>
+        </details>
+        <details>
+          <summary>社群貼文要怎麼寫才會有人看？</summary>
+          <p>第一句最重要，可以用問題、反差、數字或幽默開頭，讓人停下來；中間把關鍵資訊寫清楚；結尾給一個明確的行動，例如留言、分享或購買方式。在工具裡選「社群貼文」和「吸引互動或購買」，AI 會依這個方向幫你寫。</p>
+        </details>
+        <details>
+          <summary>幫我寫點東西需要付費嗎？</summary>
+          <p>不需要。幫我寫點東西目前完全免費，也不用註冊。本站提供的是「AI 指令」，不會在網站裡直接產生 AI 回答；你把指令複製貼到 ChatGPT、Claude、Gemini 等 AI 聊天工具使用即可，這些 AI 平台本身是否收費，依各平台的規定為準。</p>
+        </details>
+        <details>
+          <summary>我輸入的內容會被網站儲存嗎？</summary>
+          <p>不會。你填的內容只在你自己的瀏覽器裡組成 AI 指令，不會傳到本站的伺服器；本站沒有會員、沒有資料庫，也沒有安裝分析追蹤工具，重新整理頁面後內容就會清空。按「複製並開啟 ChatGPT」只會打開 ChatGPT 首頁，不會自動送出你的內容；你貼上之後，內容會依照該平台的隱私政策處理。建議用「A」「他」代替真名，也不要輸入身分證字號、電話、密碼等敏感資料。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 相關工具 ========== -->
+  <section class="section" id="related" style="padding-top:24px">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <span class="kicker">相關工具</span>
+          <h2>其他可能幫得上忙的工具</h2>
+          <p class="section-lead">要寫的文字常常是回覆訊息、拒絕別人，或處理職場溝通。點下面的卡片，就能前往該工具的專屬頁面。</p>
+        </div>
+      </div>
+      <div class="related-grid">
+        <article class="tool-card">
+          <span class="tool-go"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" stroke="#202020" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          <span class="tool-icon" style="--c:#FFD84D"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M5 7h22v14H14l-6 5v-5H5z" fill="#fff" stroke="#202020" stroke-width="2.8" stroke-linejoin="round"/><circle cx="11" cy="14" r="1.8" fill="#202020"/><circle cx="16" cy="14" r="1.8" fill="#202020"/><circle cx="21" cy="14" r="1.8" fill="#202020"/></svg></span>
+          <h3><a class="tool-card-btn" href="/reply/">高情商回覆救援</a></h3>
+          <p>主管、客戶、曖昧對象的訊息打了又刪？幫你想出三種得體的回覆。</p>
+          <span class="tool-tags"><span>訊息怎麼回</span><span>已讀壓力</span><span>客戶回覆</span></span>
+        </article>
+        <article class="tool-card">
+          <span class="tool-go"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" stroke="#202020" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          <span class="tool-icon" style="--c:#FFAD9F"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M10 15V8a2 2 0 0 1 4 0v6V6a2 2 0 0 1 4 0v8V8a2 2 0 0 1 4 0v10c0 5-3 8-8 8-3 0-5-1.5-6.5-4L5 17a2 2 0 0 1 3.4-2z" fill="#fff" stroke="#202020" stroke-width="2.6" stroke-linejoin="round"/></svg></span>
+          <h3><a class="tool-card-btn" href="/refusal/">不知道怎麼拒絕</a></h3>
+          <p>借錢、加班、同事請託，把「不」說得清楚又不傷感情。</p>
+          <span class="tool-tags"><span>委婉拒絕</span><span>借錢</span><span>加班</span></span>
+        </article>
+        <article class="tool-card">
+          <span class="tool-go"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" stroke="#202020" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          <span class="tool-icon" style="--c:#C5DFB5"><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="4" y="10" width="24" height="17" rx="3" fill="#fff" stroke="#202020" stroke-width="2.8"/><path d="M12 10V7a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v3M4 17h24" stroke="#202020" stroke-width="2.8" fill="none"/></svg></span>
+          <h3><a class="tool-card-btn" href="/workplace/">職場生存指南</a></h3>
+          <p>主管難搞、同事甩鍋？先看清局勢，再決定怎麼出招。</p>
+          <span class="tool-tags"><span>主管交辦</span><span>談加薪</span><span>考慮離職</span></span>
+        </article>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- ========== FOOTER ========== -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a class="logo" href="/">
+          <svg class="logo-mark" viewBox="0 0 64 64" aria-hidden="true"><rect x="3" y="3" width="58" height="58" rx="16" fill="#FFD84D" stroke="#FFF9ED" stroke-width="5"/><circle cx="24" cy="30" r="6" fill="#202020"/><circle cx="42" cy="30" r="6" fill="#202020"/><path d="M22 44 q10 7 20 0" stroke="#202020" stroke-width="5" fill="none" stroke-linecap="round"/></svg>
+          <span class="logo-text"><strong>AI 人生解答所</strong><small>Life SOS</small></span>
+        </a>
+        <p class="footer-tag">人生很難，還好可以問 AI。<br>把複雜的人生問題，變成簡單的選擇題。</p>
+      </div>
+      <div>
+        <h2>六大功能</h2>
+        <ul class="footer-links">
+          <li><a href="/reply/">高情商回覆救援</a></li>
+          <li><a href="/refusal/">不知道怎麼拒絕</a></li>
+          <li><a href="/workplace/">職場生存指南</a></li>
+          <li><a href="/relationship/">感情問題整理</a></li>
+          <li><a href="/decision/">選擇困難症</a></li>
+          <li><a href="/writing/" aria-current="page">幫我寫點東西</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>網站導覽</h2>
+        <ul class="footer-links">
+          <li><a href="/">回到首頁</a></li>
+          <li><a href="/#how">使用教學</a></li>
+          <li><a href="#faq" data-scroll="faq">寫作常見問題</a></li>
+          <li><a href="/#shop">人生外掛商店</a></li>
+          <li><a href="#top" data-scroll="top">回到頂端</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="privacy-box">
+      <strong>隱私提醒</strong>
+      <span>本網站不設會員、不使用資料庫，也沒有安裝分析追蹤工具。你輸入的內容只在你的瀏覽器中產生指令，不會上傳到任何伺服器（網站只會向 Google Fonts 載入字型，不包含你輸入的內容）。請勿輸入身分證字號、密碼、銀行帳號、地址等敏感個資。AI 建議僅供參考，醫療、法律、財務等重大問題請諮詢專業人士。</span>
+    </div>
+    <div class="copyright">
+      <span>© 2026 AI 人生解答所 Life SOS</span>
+      <span>Version 2.4.3 B</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+/* V2.4.3 B：「幫我寫點東西」獨立頁的程式。
+   步驟、範例、預設值、必填檢查與 AI 指令內容，都是從首頁 V2.4.3 A 原封不動搬過來的，
+   表單引擎與職場生存指南頁（V2.4.3 A）相同。這一頁不需要首頁的程式就能獨立運作。 */
+(function(){
+  "use strict";
+
+  var state = {tool:"write", prompt:""};
+  var $ = function(id){ return document.getElementById(id); };
+
+  /* ---------- 小工具 ---------- */
+  function esc(s){ return String(s).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];}); }
+  var toastTimer;
+  function toast(msg){
+    var t=$("toast"); t.textContent=msg; t.classList.add("show");
+    clearTimeout(toastTimer); toastTimer=setTimeout(function(){t.classList.remove("show");},2200);
+  }
+  function scrollToEl(el){ if(el) el.scrollIntoView({behavior:"smooth",block:"start"}); }
+  function pad(n){ return n<10 ? "0"+n : String(n); }
+  function each(list,fn){ Array.prototype.forEach.call(list,fn); }
+
+  /* ---------- V2.3 共用的回答規則 ---------- */
+  var NO_FACT = "不要替我編造理由、立場、承諾或不存在的事實；我沒提到的事不要寫進去。如果需要我補資訊，請用「〔這裡填……〕」這種空格讓我自己填。";
+  function rules(extra){
+    var r=["使用台灣繁體中文和自然口語，像真人說話，不要有 AI 腔或翻譯腔。","避免說教、空泛安慰和過度正式的用語。",NO_FACT,"不要武斷推測任何人的動機；需要解讀時請用「可能」，並保留不同解讀的空間。"];
+    r=r.concat(extra||[]);
+    r.push("如果資訊不足，請明確說出你做了哪些假設，或在最後列出最多 2 個需要我確認的問題。");
+    return "【回答規則】\n"+r.map(function(s){return "- "+s;}).join("\n");
+  }
+  function orNone(v,txt){ return v ? v : (txt || "（我沒有特別說明）"); }
+  function list(arr){ return arr.join("、"); }
+  var ADVISOR = {
+    options:["溫和陪伴","理性直白","嘴砲軍師"],
+    desc:{
+      "溫和陪伴":"溫和陪伴：語氣溫暖，先接住我的情緒，再給建議",
+      "理性直白":"理性直白：直接講重點，條理清楚、不繞圈子",
+      "嘴砲軍師":"嘴砲軍師：先用一兩句幽默吐槽讓我放鬆，再認真給理性建議（吐槽不能針對我或任何人的人格）"
+    }
+  };
+
+  var FLOWS = {
+    /* ===== 06 幫我寫點東西（原：文字代筆救援） ===== */
+    write:{
+      gets:"一份可直接使用的完整文字、兩份不同策略的替代版本，以及推薦原因",
+      steps:[
+        {id:"use",type:"single",title:"這段文字的用途",req:true,options:["LINE 訊息","Email","工作通知","客戶回覆","道歉訊息","感謝訊息","社群貼文","其他"],other:true,otherPh:"例如：卡片、自我介紹（選填）"},
+        {id:"reader",type:"single",title:"誰會讀到它？",req:true,options:["朋友","家人","另一半","主管","同事","客戶","社群粉絲","其他"],other:true,otherPh:"例如：房東、老師、全公司（選填）"},
+        {id:"content",type:"text",title:"你想傳達的內容",req:true,examples:true,maxlen:1500,count:true,hint:"用你自己的話寫重點就好，不用修飾。點一個常見情境帶入範例：",ph:"例如：想跟主管說專案會晚一週，原因是廠商延遲交貨。"},
+        {id:"aim",type:"multi",title:"希望達成什麼目的？",req:true,options:["把事情說清楚","讓對方採取行動","修復關係","表達感謝","留下好印象","吸引互動或購買"]},
+        {id:"tone",type:"single",title:"文字語氣",req:true,def:"自然親切",options:["自然親切","專業得體","溫暖真誠","幽默有梗","簡潔俐落","誠懇正式"]},
+        {id:"len",type:"single",title:"文字長度",req:true,def:"適中",options:["精簡","適中","完整"],
+          desc:{"精簡":"精簡：約 50 字以內","適中":"適中：約 100～200 字","完整":"完整：約 300 字左右，把事情說清楚但不囉嗦"}},
+        {id:"keep",type:"text",title:"必須保留的資訊",req:false,maxlen:600,hint:"日期、時間、金額、地點、連結等，會原封不動放進文字裡。",ph:"例如：週六日 12:00 開賣、售價 120 元"}
+      ],
+      examples:[
+        {label:"LINE 訊息",v:{use:"LINE 訊息",reader:"朋友",content:"想約很久沒見的大學朋友下個月聚餐，但太久沒聯絡，不知道怎麼開口才不會太突然。",aim:["讓對方採取行動"]}},
+        {label:"Email",v:{use:"Email",reader:"主管",content:"要跟主管報告專案進度會落後一週，原因是廠商延遲交貨，想說明目前的補救方式。",aim:["把事情說清楚"]}},
+        {label:"工作通知",v:{use:"工作通知",reader:"同事",content:"通知全部門下週三下午要進行系統維護，期間無法登入內部系統，請大家提前存檔。",aim:["把事情說清楚","讓對方採取行動"]}},
+        {label:"客戶回覆",v:{use:"客戶回覆",reader:"客戶",content:"客戶抱怨商品比預計晚三天送達，想誠懇道歉，並說明下次購物可以使用折扣。",aim:["修復關係"]}},
+        {label:"道歉訊息",v:{use:"道歉訊息",reader:"朋友",content:"上週好朋友生日我忘了，隔天才想起來，想好好道歉，不想只丟一句對不起。",aim:["修復關係"]}},
+        {label:"感謝訊息",v:{use:"感謝訊息",reader:"主管",content:"要離職了，想謝謝帶我三年的主管，教了我很多做簡報和跟客戶溝通的方法。",aim:["表達感謝","留下好印象"]}},
+        {label:"社群貼文",v:{use:"社群貼文",reader:"社群粉絲",content:"手作甜點店推出週末限定檸檬塔，一天只做 30 個，想寫得有點幽默、讓人想馬上來買。",aim:["吸引互動或購買"]}}
+      ],
+      sample:{use:"社群貼文",reader:"社群粉絲",content:"手作甜點店推出週末限定檸檬塔，一天只做 30 個，想寫得有點幽默、讓人想馬上來買。",aim:["吸引互動或購買"],tone:"幽默有梗",len:"精簡",keep:"售價 120 元、週六日 12:00 開賣、一天限量 30 個"},
+      build:function(v,d){
+        var p="你是「AI 人生解答所」的文字代筆軍師：很懂台灣人說話的分寸，寫出來的字像真人，不像 AI。請幫我寫一段文字。\n\n";
+        p+="【我的需求】\n";
+        p+="・文字用途："+v.use+"\n";
+        p+="・閱讀對象："+v.reader+"\n";
+        p+="・我想傳達的內容：\n"+v.content+"\n";
+        p+="・希望達成的目的："+list(v.aim)+"\n";
+        p+="・文字語氣："+d.tone+"\n";
+        p+="・文字長度："+d.len+"\n";
+        p+="・必須保留的資訊："+orNone(v.keep,"（沒有）")+"\n\n";
+        p+="【請依照以下格式回答】\n";
+        p+="1. 完整版本（可以直接複製使用）：一份完整、可以直接貼上的文字，不要在文字前後加說明。如果是 Email，請附上主旨。\n";
+        p+="2. 替代版本 A、B：兩份採取不同策略的版本（例如先講結論 vs. 先鋪陳情境、更簡短 vs. 更有溫度），並在標題寫出策略名稱。\n";
+        p+="3. 軍師推薦：從三份中推薦最能達成「"+list(v.aim)+"」的一份，用 2～3 句說明原因，以及什麼情況適合改用其他版本。\n\n";
+        p+=rules([
+          "必須保留的資訊要完整、正確地出現在每一個版本裡，不可改動數字或日期。",
+          "不要自行加入我沒提供的事實（例如日期、金額、名字、承諾、優惠），需要時用〔〕留空格。",
+          "避免冗長、制式的開頭和結尾（例如「希望這封信找到你一切安好」），也不要堆砌驚嘆號和表情符號（社群貼文可以適度使用）。",
+          "格式要符合用途：LINE 訊息像真人聊天、Email 有主旨和適當稱呼、社群貼文可以有吸睛開頭與 hashtag。"
+        ]);
+        return p;
+      }
+    }
+  };
+
+  /* ---------- V2.3 步驟表單引擎：每個功能有自己獨立的畫面與資料，不會互相干擾 ---------- */
+  var ES = {};
+  var PRIVACY_HTML = '<div class="rs-privacy"><b>🔒</b><span>請用「A、主管、他」代替真名，<b>不要輸入真實姓名、電話、帳號、密碼</b>或其他敏感個資。你填的內容只在你的瀏覽器裡組成指令，不會傳到任何伺服器或分析工具。</span></div>';
+  var SAFETY_HTML = '<div class="rs-safety"><b>⚠️</b><span>如果你正面臨暴力、威脅、跟蹤或任何人身安全問題，請先確保自己安全：緊急狀況撥 <b>110</b>，家暴或性侵害可撥 <b>113 保護專線</b>（24 小時）。</span></div>';
+
+  function stepOf(k,id){ var s=null; FLOWS[k].steps.forEach(function(x){ if(x.id===id) s=x; }); return s; }
+  function isChoice(s){ return s.type==="single" || s.type==="multi"; }
+  function freshState(k){
+    var sel={};
+    FLOWS[k].steps.forEach(function(s){
+      if(s.type==="single") sel[s.id]=s.def||"";
+      else if(s.type==="multi") sel[s.id]=s.def?s.def.slice():[];
+    });
+    return {sel:sel, ex:{}};
+  }
+  function stepHTML(k,s,i){
+    var id=k+"_"+s.id, fid=id+"_text", h='<div class="rs-step" id="'+id+'" data-step="'+s.id+'">';
+    var sub="";
+    if(s.def!==undefined) sub+='<span class="rs-sub">已預選，可更換</span>';
+    if(s.type==="multi") sub+='<span class="rs-sub">'+(s.max?'可複選，最多 '+s.max+' 個':'可複選')+'</span>';
+    h+='<div class="step-label"><span class="step-num">STEP '+pad(i+1)+'</span>'+esc(s.title)+(s.req?'<span class="tag-req">必填</span>':'<span class="tag-opt">選填</span>')+sub+'</div>';
+    if(s.hint){
+      h+= isChoice(s) ? '<p class="rs-hint">'+esc(s.hint)+'</p>' : '<label for="'+fid+'" class="rs-hint">'+esc(s.hint)+'</label>';
+    }
+    if(s.examples){
+      h+='<div class="chips examples" role="group" aria-label="常見情境範例">'+FLOWS[k].examples.map(function(x,j){return '<button type="button" class="chip" data-ex="'+j+'">'+esc(x.label)+'</button>';}).join("")+'</div>';
+    }
+    if(isChoice(s)){
+      h+='<div class="chips '+s.type+'" role="group" aria-label="'+esc(s.title)+'">'+s.options.map(function(o){return '<button type="button" class="chip" aria-pressed="false" data-v="'+esc(o)+'">'+esc(o)+'</button>';}).join("")+'</div>';
+      if(s.other) h+='<input type="text" class="rs-line" id="'+id+'_other" maxlength="40" autocomplete="off" hidden placeholder="'+esc(s.otherPh||"簡單說明一下（選填）")+'" aria-label="'+esc(s.title)+'：其他的說明">';
+      if(s.note) h+='<input type="text" class="rs-line" id="'+id+'_note" maxlength="100" autocomplete="off" placeholder="'+esc(s.note)+'" aria-label="'+esc(s.title)+'：補充（選填）">';
+    }else{
+      if(s.adds) h+='<div class="chips adds" role="group" aria-label="快速加入常見內容">'+s.adds.map(function(a){return '<button type="button" class="chip" data-add="'+esc(a)+'">'+esc(a)+'</button>';}).join("")+'</div>';
+      var aria = s.hint ? '' : ' aria-label="'+esc(s.title)+'"';
+      if(s.type==="text") h+='<textarea id="'+fid+'" maxlength="'+s.maxlen+'" placeholder="'+esc(s.ph||"")+'"'+aria+'></textarea>';
+      else h+='<input type="text" class="rs-line" id="'+fid+'" maxlength="'+s.maxlen+'" autocomplete="off" placeholder="'+esc(s.ph||"")+'"'+aria+'>';
+      if(s.count) h+='<div class="rs-count"><span id="'+id+'_count">0</span> / '+s.maxlen+' 字</div>';
+    }
+    return h+'</div>';
+  }
+  function renderFlows(){
+    var box=$("flowSteps"), html="";
+    Object.keys(FLOWS).forEach(function(k){
+      var f=FLOWS[k];
+      html+='<div class="steps-wrap" id="steps_'+k+'" hidden>'+PRIVACY_HTML+(f.safety?SAFETY_HTML:"")+f.steps.map(function(s,i){return stepHTML(k,s,i);}).join("")+'</div>';
+    });
+    box.innerHTML=html;
+    Object.keys(FLOWS).forEach(function(k){
+      ES[k]=freshState(k);
+      bindFlow(k);
+      syncFlow(k);
+    });
+  }
+  function syncFlow(k){
+    var st=ES[k];
+    FLOWS[k].steps.forEach(function(s){
+      var id=k+"_"+s.id;
+      if(isChoice(s)){
+        var vals = s.type==="multi" ? st.sel[s.id] : [st.sel[s.id]];
+        each($(id).querySelectorAll(".chips."+s.type+" .chip"),function(c){
+          c.setAttribute("aria-pressed", String(vals.indexOf(c.getAttribute("data-v"))>-1));
+        });
+        if(s.other) $(id+"_other").hidden = st.sel[s.id]!=="其他";
+      }else if(s.count){
+        $(id+"_count").textContent=$(id+"_text").value.length;
+      }
+    });
+    if(state.tool===k && !$("steps_"+k).querySelector(".rs-step.invalid")) $("formError").hidden=true;
+  }
+  function sameVal(a,b){ return JSON.stringify(a)===JSON.stringify(b); }
+  function useFlowExample(k,i){
+    var f=FLOWS[k], x=f.examples[i], st=ES[k]; if(!x) return;
+    var main=null; f.steps.forEach(function(s){ if(s.examples) main=s; });
+    var mainEl=$(k+"_"+main.id+"_text"), cur=mainEl.value.trim();
+    if(cur && cur!==st.ex[main.id]){ toast("框框裡已經有你寫的內容，想換成範例請先清空"); return; }
+    Object.keys(x.v).forEach(function(id){
+      var s=stepOf(k,id), val=x.v[id]; if(!s) return;
+      if(isChoice(s)){
+        var now=st.sel[id], empty = s.type==="multi" ? !now.length : !now;
+        if(empty || (st.ex[id]!==undefined && sameVal(now,st.ex[id]))){
+          st.sel[id] = s.type==="multi" ? val.slice() : val;
+          st.ex[id] = s.type==="multi" ? val.slice() : val;
+        }
+      }else{
+        var el=$(k+"_"+id+"_text"), now2=el.value.trim();
+        if(!now2 || now2===st.ex[id]){ el.value=val; st.ex[id]=val; }
+      }
+      $(k+"_"+id).classList.remove("invalid");
+    });
+    syncFlow(k);
+    toast("已帶入範例，記得改成你的真實情況喔");
+  }
+  function fillFlowSample(k){
+    var f=FLOWS[k], smp=f.sample, st=freshState(k);
+    f.steps.forEach(function(s){
+      var id=k+"_"+s.id, val=smp[s.id];
+      if(isChoice(s)){
+        if(val!==undefined){ st.sel[s.id] = s.type==="multi" ? val.slice() : val; st.ex[s.id]=st.sel[s.id]; }
+        if(s.other) $(id+"_other").value="";
+        if(s.note) $(id+"_note").value=smp[s.id+"_note"]||"";
+      }else{
+        $(id+"_text").value = val||"";
+        st.ex[s.id]=val||"";
+      }
+      $(id).classList.remove("invalid");
+    });
+    ES[k]=st;
+    syncFlow(k);
+  }
+  function resetFlow(k){
+    ES[k]=freshState(k);
+    each($("steps_"+k).querySelectorAll("textarea,input"),function(el){ el.value=""; });
+    each($("steps_"+k).querySelectorAll(".rs-step.invalid"),function(el){ el.classList.remove("invalid"); });
+    syncFlow(k);
+  }
+  function addFlowText(k,s,text){
+    var ta=$(k+"_"+s.id+"_text"), v=ta.value.trim();
+    if(v.indexOf(text)>-1){ toast("這句已經加過囉"); return; }
+    var next = v ? v+"、"+text : text;
+    if(next.length>s.maxlen){ toast("字數快滿了，先刪掉一些再加"); return; }
+    ta.value=next;
+    $(k+"_"+s.id).classList.remove("invalid");
+    ta.focus();
+  }
+  function bindFlow(k){
+    var box=$("steps_"+k);
+    box.addEventListener("click",function(e){
+      var c=e.target.closest(".chip"); if(!c) return;
+      var stepEl=c.closest(".rs-step"); if(!stepEl) return;
+      var s=stepOf(k,stepEl.getAttribute("data-step")), st=ES[k];
+      if(c.hasAttribute("data-ex")){ useFlowExample(k,+c.getAttribute("data-ex")); return; }
+      if(c.hasAttribute("data-add")){ addFlowText(k,s,c.getAttribute("data-add")); return; }
+      var v=c.getAttribute("data-v");
+      if(s.type==="single"){
+        st.sel[s.id] = (!s.req && st.sel[s.id]===v) ? "" : v;
+      }else{
+        var arr=st.sel[s.id], i=arr.indexOf(v);
+        if(i>-1) arr.splice(i,1);
+        else{
+          if(s.max && arr.length>=s.max){ toast("最多選 "+s.max+" 個，先取消一個再選"); return; }
+          arr.push(v);
+        }
+        arr.sort(function(a,b){ return s.options.indexOf(a)-s.options.indexOf(b); });
+      }
+      if(s.type==="single" ? st.sel[s.id] : st.sel[s.id].length) stepEl.classList.remove("invalid");
+      syncFlow(k);
+      if(s.other && st.sel[s.id]==="其他") $(k+"_"+s.id+"_other").focus();
+    });
+    box.addEventListener("input",function(e){
+      var stepEl=e.target.closest(".rs-step");
+      if(stepEl && e.target.id.slice(-5)==="_text") stepEl.classList.remove("invalid");
+      syncFlow(k);
+    });
+  }
+  function buildFlowPrompt(k){
+    var f=FLOWS[k], st=ES[k], v={}, d={}, missing=[], box=$("steps_"+k);
+    each(box.querySelectorAll(".rs-step.invalid"),function(el){ el.classList.remove("invalid"); });
+    f.steps.forEach(function(s,i){
+      var id=k+"_"+s.id, val, empty;
+      if(s.type==="single"){
+        var raw=st.sel[s.id]; empty=!raw; val=raw;
+        if(raw==="其他" && s.other){ var o=$(id+"_other").value.trim(); val = o ? "其他（"+o+"）" : "其他（我沒有特別說明）"; }
+        d[s.id] = (s.desc && s.desc[raw]) || val;
+      }else if(s.type==="multi"){
+        val=st.sel[s.id].slice(); empty=!val.length;
+        if(s.note) v[s.id+"_note"]=$(id+"_note").value.trim();
+      }else{
+        val=$(id+"_text").value.trim(); empty=!val;
+      }
+      v[s.id]=val;
+      if(s.req && empty){ missing.push("STEP "+pad(i+1)+" "+s.title.replace(/？$/,"")); $(id).classList.add("invalid"); }
+    });
+    if(missing.length){
+      var err=$("formError");
+      err.textContent="還差一點點：請先完成「"+missing.join("」、「")+"」。";
+      err.hidden=false;
+      var first=box.querySelector(".rs-step.invalid");
+      if(first){ scrollToEl(first); var inp=first.querySelector("textarea,input:not([hidden]),.chip"); if(inp) inp.focus({preventScroll:true}); }
+      return null;
+    }
+    $("formError").hidden=true;
+    return f.build(v,d);
+  }
+
+  /* ---------- 按鈕功能 ---------- */
+  function resetForm(){
+    resetFlow("write");
+    state.prompt="";
+    $("promptOut").value="";
+    $("formError").hidden=true;
+    $("output").hidden=true;
+    resetCopyLabel();
+    scrollToEl($("workspace"));
+    toast("已清空，重新來過吧！");
+  }
+  function fillExample(){
+    fillFlowSample("write");
+    $("formError").hidden=true;
+    toast("已填入完整範例，按「產生 AI 指令」試試看");
+  }
+  function generate(e){
+    e.preventDefault();
+    var p=buildFlowPrompt("write"); if(!p) return;
+    state.prompt=p;
+    $("promptOut").value=p;
+    $("output").hidden=false;
+    resetCopyLabel();
+    scrollToEl($("output"));
+  }
+
+  /* ---------- 複製 ---------- */
+  function resetCopyLabel(){ $("copyLabel").textContent="一鍵複製指令"; }
+  function copyPrompt(){
+    var ta=$("promptOut"), text=ta.value;
+    function fallback(){
+      ta.focus(); ta.select();
+      var ok=false; try{ ok=document.execCommand("copy"); }catch(_){ ok=false; }
+      return ok;
+    }
+    function done(ok){
+      if(ok){ $("copyLabel").textContent="已複製！"; toast("已複製，去 ChatGPT 貼上吧！"); }
+      else{ ta.focus(); ta.select(); toast("瀏覽器不讓自動複製，已幫你選取文字，請手動複製"); }
+    }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(function(){done(true);},function(){done(fallback());});
+    }else{ done(fallback()); }
+  }
+
+  /* ---------- 選單 ---------- */
+  function toggleMenu(force){
+    var nav=$("mainNav"), btn=$("menuBtn");
+    var open = typeof force==="boolean" ? force : !nav.classList.contains("open");
+    nav.classList.toggle("open",open);
+    btn.setAttribute("aria-expanded",String(open));
+    btn.setAttribute("aria-label",open?"關閉選單":"開啟選單");
+  }
+
+  /* ---------- 綁定事件 ---------- */
+  renderFlows();
+  $("steps_write").hidden=false;
+  $("toolForm").addEventListener("submit",generate);
+  $("exampleBtn").addEventListener("click",fillExample);
+  $("resetBtn").addEventListener("click",resetForm);
+  $("resetBtn2").addEventListener("click",resetForm);
+  $("copyBtn").addEventListener("click",copyPrompt);
+  $("openGpt").addEventListener("click",function(){ copyPrompt(); });
+  $("promptOut").addEventListener("input",resetCopyLabel);
+  $("menuBtn").addEventListener("click",function(){ toggleMenu(); });
+  /* 手機選單：點了前往首頁的連結後也把選單收起來 */
+  $("mainNav").addEventListener("click",function(e){ if(e.target.closest("a")) toggleMenu(false); });
+
+  document.addEventListener("click",function(e){
+    var a=e.target.closest("[data-scroll]"); if(!a) return;
+    var target = a.dataset.scroll==="top" ? document.body : $(a.dataset.scroll);
+    if(!target) return;
+    e.preventDefault();
+    toggleMenu(false);
+    if(a.dataset.scroll==="top") window.scrollTo({top:0,behavior:"smooth"}); else scrollToEl(target);
+  });
+})();
+</script>
+</body>
+</html>
