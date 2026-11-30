@@ -29,6 +29,8 @@
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
+<!-- V2.4.4：分析 Cookie 同意 + GA4（G-WHVZME7DSW）。同意前不會載入 Google 的程式 -->
+<script src="/assets/js/lifesos.js" defer></script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Space+Grotesk:wght@500;700&display=swap">
@@ -154,7 +156,7 @@
           "name": "我輸入的內容會被網站儲存嗎？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "不會。你填的內容只在你自己的瀏覽器裡組成 AI 指令，不會傳到本站的伺服器；本站沒有會員、沒有資料庫，也沒有安裝分析追蹤工具，重新整理頁面後內容就會清空。按「複製並開啟 ChatGPT」只會打開 ChatGPT 首頁，不會自動送出你的內容；你貼上之後，內容會依照該平台的隱私政策處理。建議用「A」「他」代替真名，也不要輸入身分證字號、電話、密碼等敏感資料。"
+            "text": "不會。你填的內容只在你自己的瀏覽器裡組成 AI 指令，不會傳到本站的伺服器；本站沒有會員、沒有資料庫，重新整理頁面後內容就會清空。如果你同意分析 Cookie，本站只會用 Google Analytics 匿名統計頁面瀏覽與按鈕點擊等使用狀況，絕不會傳送你輸入的文字或產生的指令。按「複製並開啟 ChatGPT」只會打開 ChatGPT 首頁，不會自動送出你的內容；你貼上之後，內容會依照該平台的隱私政策處理。建議用「A」「他」代替真名，也不要輸入身分證字號、電話、密碼等敏感資料。"
           }
         }
       ]
@@ -593,6 +595,10 @@ a.tool-card-btn{text-decoration:none}
 .pain-list li::before{content:"!";position:absolute;left:12px;top:10px;width:24px;height:24px;border:2px solid var(--ink);border-radius:50%;background:var(--yellow);font-family:var(--display);font-weight:700;font-size:14px;line-height:20px;text-align:center;color:var(--ink)}
 .guide-block p a:not(.btn),.guide-block li a:not(.btn),.law-note a,.faq-list a{color:var(--ink);font-weight:700;text-decoration:underline;text-underline-offset:3px}
 
+/* V2.4.4：頁尾隱私連結 */
+.privacy-links{display:flex;flex-wrap:wrap;gap:2px 20px;margin-top:4px}
+.privacy-links a{display:inline-block;padding:6px 0;color:var(--yellow);font-weight:700;text-decoration:underline;text-underline-offset:3px}
+.privacy-links a:hover{color:var(--cream)}
 </style>
 </head>
 <body>
@@ -930,7 +936,7 @@ a.tool-card-btn{text-decoration:none}
         </details>
         <details>
           <summary>我輸入的內容會被網站儲存嗎？</summary>
-          <p>不會。你填的內容只在你自己的瀏覽器裡組成 AI 指令，不會傳到本站的伺服器；本站沒有會員、沒有資料庫，也沒有安裝分析追蹤工具，重新整理頁面後內容就會清空。按「複製並開啟 ChatGPT」只會打開 ChatGPT 首頁，不會自動送出你的內容；你貼上之後，內容會依照該平台的隱私政策處理。建議用「A」「他」代替真名，也不要輸入身分證字號、電話、密碼等敏感資料。</p>
+          <p>不會。你填的內容只在你自己的瀏覽器裡組成 AI 指令，不會傳到本站的伺服器；本站沒有會員、沒有資料庫，重新整理頁面後內容就會清空。如果你同意分析 Cookie，本站只會用 Google Analytics 匿名統計頁面瀏覽與按鈕點擊等使用狀況，絕不會傳送你輸入的文字或產生的指令。按「複製並開啟 ChatGPT」只會打開 ChatGPT 首頁，不會自動送出你的內容；你貼上之後，內容會依照該平台的隱私政策處理。建議用「A」「他」代替真名，也不要輸入身分證字號、電話、密碼等敏感資料。</p>
         </details>
       </div>
     </div>
@@ -1008,11 +1014,12 @@ a.tool-card-btn{text-decoration:none}
     </div>
     <div class="privacy-box">
       <strong>隱私提醒</strong>
-      <span>本網站不設會員、不使用資料庫，也沒有安裝分析追蹤工具。你輸入的內容只在你的瀏覽器中產生指令，不會上傳到任何伺服器（網站只會向 Google Fonts 載入字型，不包含你輸入的內容）。請勿輸入身分證字號、密碼、銀行帳號、地址等敏感個資。AI 建議僅供參考，醫療、法律、財務等重大問題請諮詢專業人士。</span>
+      <span>本網站不設會員、不使用資料庫。你輸入的內容只在你的瀏覽器中產生指令，不會上傳到任何伺服器，也不會傳給任何分析工具。經你同意後，網站才會啟用 Google Analytics 分析 Cookie，匿名統計瀏覽頁面與按鈕點擊次數（例如「產生 AI 指令」被按了幾次）等使用狀況，用來改善網站；不同意也能正常使用所有功能。網站也會向 Google Fonts 載入字型（不包含你輸入的內容）。請勿輸入身分證字號、密碼、銀行帳號、地址等敏感個資。AI 建議僅供參考，醫療、法律、財務等重大問題請諮詢專業人士。</span>
+      <span class="privacy-links"><a href="/privacy/">隱私權與 Cookie 說明</a><a href="/privacy/#cookie-settings" data-consent-open>分析 Cookie 設定</a></span>
     </div>
     <div class="copyright">
       <span>© 2026 AI 人生解答所 Life SOS</span>
-      <span>Version 2.4.3 C</span>
+      <span>Version 2.4.4</span>
     </div>
   </div>
 </footer>
@@ -1037,6 +1044,31 @@ a.tool-card-btn{text-decoration:none}
     clearTimeout(toastTimer); toastTimer=setTimeout(function(){t.classList.remove("show");},2200);
   }
   function scrollToEl(el){ if(el) el.scrollIntoView({behavior:"smooth",block:"start"}); }
+
+  /* ---------- V2.4.4：GA4 匿名事件 ----------
+     只送「固定的事件名稱＋功能代號」，絕不送輸入內容。
+     沒同意、被封鎖或出錯時什麼都不做，不影響任何功能。 */
+  var TOOL_NAME="reply";
+  var TOOL_PATHS={"/reply/":"reply","/refusal/":"refusal","/workplace/":"workplace","/relationship/":"relationship","/decision/":"decision","/writing/":"writing"};
+  function track(name,extra){
+    try{
+      var p={}; if(TOOL_NAME) p.tool_name=TOOL_NAME;
+      if(extra) for(var k in extra) p[k]=extra[k];
+      return !!(window.LifeSOSAnalytics && window.LifeSOSAnalytics.track(name,p));
+    }catch(_){ return false; }
+  }
+  function bindShopAndCards(){
+    document.addEventListener("click",function(e){
+      try{
+        var a=e.target.closest("a"); if(!a) return;
+        var href=a.getAttribute("href")||"";
+        if(href==="#shop"||href==="/#shop"){ track("shop_click",{link_location: a.closest("footer") ? "footer" : "header"}); return; }
+        if(a.classList.contains("tool-card-btn") && TOOL_PATHS[href]){
+          track("tool_select",{tool_name:TOOL_PATHS[href], link_location: a.closest(".related-grid") ? "related" : "home_card"});
+        }
+      }catch(_){}
+    });
+  }
   function pad(n){ return n<10 ? "0"+n : String(n); }
   function each(list,fn){ Array.prototype.forEach.call(list,fn); }
 
@@ -1137,6 +1169,7 @@ a.tool-card-btn{text-decoration:none}
     if(rs.who) $("rsWho").classList.remove("invalid");
     if(rs.goals.length) $("rsGoal").classList.remove("invalid");
     syncReplyUI();
+    track("example_fill",{example_type:"scenario"});
     toast("已帶入範例，記得改成你的真實情況喔");
   }
   function addMind(text){
@@ -1201,11 +1234,13 @@ a.tool-card-btn{text-decoration:none}
     resetCopyLabel();
     scrollToEl($("workspace"));
     toast("已清空，重新來過吧！");
+    track("tool_reset");
   }
   function fillExample(){
     fillReplyExample();
     $("formError").hidden=true;
     toast("已填入完整範例，按「產生 AI 指令」試試看");
+    track("example_fill",{example_type:"full"});
   }
   function generate(e){
     e.preventDefault();
@@ -1213,13 +1248,14 @@ a.tool-card-btn{text-decoration:none}
     state.prompt=p;
     $("promptOut").value=p;
     $("output").hidden=false;
+    track("prompt_generate");
     resetCopyLabel();
     scrollToEl($("output"));
   }
 
   /* ---------- 複製 ---------- */
   function resetCopyLabel(){ $("copyLabel").textContent="一鍵複製指令"; }
-  function copyPrompt(){
+  function copyPrompt(src){
     var ta=$("promptOut"), text=ta.value;
     function fallback(){
       ta.focus(); ta.select();
@@ -1227,7 +1263,7 @@ a.tool-card-btn{text-decoration:none}
       return ok;
     }
     function done(ok){
-      if(ok){ $("copyLabel").textContent="已複製！"; toast("已複製，去 ChatGPT 貼上吧！"); }
+      if(ok){ track("prompt_copy",{copy_source: src==="open_chatgpt" ? "open_chatgpt" : "copy_button"}); $("copyLabel").textContent="已複製！"; toast("已複製，去 ChatGPT 貼上吧！"); }
       else{ ta.focus(); ta.select(); toast("瀏覽器不讓自動複製，已幫你選取文字，請手動複製"); }
     }
     if(navigator.clipboard && navigator.clipboard.writeText){
@@ -1271,11 +1307,23 @@ a.tool-card-btn{text-decoration:none}
   $("mindChips").addEventListener("click",function(e){ var c=e.target.closest("[data-add]"); if(c) addMind(c.dataset.add); });
   $("rsMsgText").addEventListener("input",function(){ $("rsMsg").classList.remove("invalid"); syncReplyUI(); });
   $("toolForm").addEventListener("submit",generate);
+  /* V2.4.4：第一次操作表單（點選項、打字、按按鈕）→ tool_start，每頁只送一次 */
+  (function(){
+    var f=$("toolForm");
+    function first(e){
+      if(e.type==="click" && !(e.target.closest && e.target.closest("button,.chip,input,textarea,select,label"))) return;
+      if(track("tool_start")){ f.removeEventListener("click",first,true); f.removeEventListener("input",first,true); }
+    }
+    f.addEventListener("click",first,true);
+    f.addEventListener("input",first,true);
+  })();
+  bindShopAndCards();
+
   $("exampleBtn").addEventListener("click",fillExample);
   $("resetBtn").addEventListener("click",resetForm);
   $("resetBtn2").addEventListener("click",resetForm);
-  $("copyBtn").addEventListener("click",copyPrompt);
-  $("openGpt").addEventListener("click",function(){ copyPrompt(); });
+  $("copyBtn").addEventListener("click",function(){ copyPrompt("copy_button"); });
+  $("openGpt").addEventListener("click",function(){ track("chatgpt_open"); copyPrompt("open_chatgpt"); });
   $("promptOut").addEventListener("input",resetCopyLabel);
   $("menuBtn").addEventListener("click",function(){ toggleMenu(); });
   /* 手機選單：點了前往首頁的連結後也把選單收起來 */
